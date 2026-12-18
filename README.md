@@ -49,3 +49,9 @@ Node.js 18 이상에서 `npm test` 실행. 외부 패키지 설치 불필요.
 - Meaning hint toggle; no part-of-speech hint before answering.
 - Form-first conjugation notes; chapter accordion on home and records; inline example audio; calendar and navigation styling.
 - Browser/device visual QA pending.
+
+## v0.4
+- 문법 노트: 대표 문장 분석, 품사별 공식, 1G 9개 어미별 변화, 예외 및 예문. 기존 4개 문법 ID 유지.
+- SVG 아이콘 및 예문별 TTS 재생/정지 상태.
+- 설정 > 앱 설치 / 바로가기 추가: 지원 브라우저에서는 설치 프롬프트, 그 외에는 수동 설치 안내. iOS Safari 공유 > 홈 화면에 추가. HTTPS(GitHub Pages) 또는 localhost 필요. 기존 서비스 워커 캐시 v4.
+- 실제 기기 설치 및 음성 재생은 별도 확인 필요. 기존 localStorage 키 유지. 설치 환경에 따라 저장소가 분리될 수 있으므로 설치 전 JSON 백업 권장.

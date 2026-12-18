@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {rulesFor,endings} from '../notes.js';import {labels} from '../conjugation.js';
+test('all forms cover nine godan endings',()=>{for(const f of Object.keys(labels)){const g=rulesFor(f).find(x=>x.title==='1G 동사');assert.deepEqual(g.rows.map(r=>r.word.slice(-1)),endings);assert.ok(g.rows.every(r=>r.answers.length&&r.rule));}});
+test('te examples and exceptions',()=>{const g=rulesFor('te').find(x=>x.title==='1G 동사');assert.deepEqual(g.rows.map(r=>r.answers[0]),['会って','待って','帰って','死んで','飲んで','遊んで','書いて','急いで','話して']);assert.equal(g.exceptions[0].answers[0],'行って');});
