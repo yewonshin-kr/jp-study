@@ -72,3 +72,6 @@ Node.js 18 이상에서 `npm test` 실행. 외부 패키지 설치 불필요.
 - ARINOKOTOBA branding and approved icon (180/192/512 px).
 - Retains v0.6 home, curriculum and training layout; storage key unchanged.
 - Existing installed shortcuts may retain the old icon/name until reinstalled. Back up learning records first.
+
+## v0.8
+- 어미 변화표 목차 및 상세 화면, 기본형 의미, 전체 커리큘럼 진입 버튼 명확화.
