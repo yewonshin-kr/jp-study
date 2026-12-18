@@ -1,0 +1,4331 @@
+[
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1",
+      "v2"
+    ],
+    "words": [
+      "帰る",
+      "変える"
+    ],
+    "readings": [
+      "かえる",
+      "かえる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v5",
+      "v6"
+    ],
+    "words": [
+      "切る",
+      "着る"
+    ],
+    "readings": [
+      "きる",
+      "きる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v10",
+      "v9"
+    ],
+    "words": [
+      "いる",
+      "要る"
+    ],
+    "readings": [
+      "いる",
+      "いる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v21",
+      "v22"
+    ],
+    "words": [
+      "会う",
+      "合う"
+    ],
+    "readings": [
+      "あう",
+      "あう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v26",
+      "v27"
+    ],
+    "words": [
+      "話す",
+      "離す"
+    ],
+    "readings": [
+      "はなす",
+      "はなす"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v43",
+      "v45",
+      "v46"
+    ],
+    "words": [
+      "厚い",
+      "暑い",
+      "熱い"
+    ],
+    "readings": [
+      "あつい",
+      "あつい",
+      "あつい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v47",
+      "v48"
+    ],
+    "words": [
+      "暖かい",
+      "温かい"
+    ],
+    "readings": [
+      "あたたかい",
+      "あたたかい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v73",
+      "v74"
+    ],
+    "words": [
+      "正確",
+      "性格"
+    ],
+    "readings": [
+      "せいかく",
+      "せいかく"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v314",
+      "v81"
+    ],
+    "words": [
+      "疲労",
+      "拾う"
+    ],
+    "readings": [
+      "ひろう",
+      "ひろう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v310",
+      "v88"
+    ],
+    "words": [
+      "治す",
+      "直す"
+    ],
+    "readings": [
+      "なおす",
+      "なおす"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v589",
+      "v89"
+    ],
+    "words": [
+      "経つ",
+      "立つ"
+    ],
+    "readings": [
+      "たつ",
+      "たつ"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v116",
+      "v1233"
+    ],
+    "words": [
+      "折る",
+      "おる"
+    ],
+    "readings": [
+      "おる",
+      "おる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v139",
+      "v811"
+    ],
+    "words": [
+      "ようやく",
+      "要約"
+    ],
+    "readings": [
+      "ようやく",
+      "ようやく"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1276",
+      "v140"
+    ],
+    "words": [
+      "すでに",
+      "既に"
+    ],
+    "readings": [
+      "すでに",
+      "すでに"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v144",
+      "vx0088"
+    ],
+    "words": [
+      "上げる",
+      "揚げる"
+    ],
+    "readings": [
+      "あげる",
+      "あげる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v148",
+      "vx0229",
+      "vx0231"
+    ],
+    "words": [
+      "移る",
+      "映る",
+      "写る"
+    ],
+    "readings": [
+      "うつる",
+      "うつる",
+      "うつる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v149",
+      "vx0230",
+      "vx0232"
+    ],
+    "words": [
+      "移す",
+      "映す",
+      "写す"
+    ],
+    "readings": [
+      "うつす",
+      "うつす",
+      "うつす"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v154",
+      "v591"
+    ],
+    "words": [
+      "伸びる",
+      "延びる"
+    ],
+    "readings": [
+      "のびる",
+      "のびる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v155",
+      "v592"
+    ],
+    "words": [
+      "伸ばす",
+      "延ばす"
+    ],
+    "readings": [
+      "のばす",
+      "のばす"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v229",
+      "vx0225"
+    ],
+    "words": [
+      "記事",
+      "生地"
+    ],
+    "readings": [
+      "きじ",
+      "きじ"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v238",
+      "v239",
+      "vx0251"
+    ],
+    "words": [
+      "回答",
+      "解答",
+      "解凍"
+    ],
+    "readings": [
+      "かいとう",
+      "かいとう",
+      "かいとう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v240",
+      "v640"
+    ],
+    "words": [
+      "尋ねる",
+      "訪ねる"
+    ],
+    "readings": [
+      "たずねる",
+      "たずねる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v256",
+      "v706"
+    ],
+    "words": [
+      "減少",
+      "現象"
+    ],
+    "readings": [
+      "げんしょう",
+      "げんしょう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v257",
+      "v567"
+    ],
+    "words": [
+      "肯定",
+      "工程"
+    ],
+    "readings": [
+      "こうてい",
+      "こうてい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v286",
+      "v287"
+    ],
+    "words": [
+      "意外",
+      "以外"
+    ],
+    "readings": [
+      "いがい",
+      "いがい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v288",
+      "v289",
+      "v988"
+    ],
+    "words": [
+      "対象",
+      "対照",
+      "対称"
+    ],
+    "readings": [
+      "たいしょう",
+      "たいしょう",
+      "たいしょう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1019",
+      "v309"
+    ],
+    "words": [
+      "直る",
+      "治る"
+    ],
+    "readings": [
+      "なおる",
+      "なおる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v330",
+      "v331"
+    ],
+    "words": [
+      "資格",
+      "視覚"
+    ],
+    "readings": [
+      "しかく",
+      "しかく"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v339",
+      "v340"
+    ],
+    "words": [
+      "易しい",
+      "優しい"
+    ],
+    "readings": [
+      "やさしい",
+      "やさしい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v344",
+      "v345"
+    ],
+    "words": [
+      "望む",
+      "臨む"
+    ],
+    "readings": [
+      "のぞむ",
+      "のぞむ"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v348",
+      "v349",
+      "v355"
+    ],
+    "words": [
+      "意志",
+      "意思",
+      "医師"
+    ],
+    "readings": [
+      "いし",
+      "いし",
+      "いし"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v371",
+      "v372"
+    ],
+    "words": [
+      "選択",
+      "洗濯"
+    ],
+    "readings": [
+      "せんたく",
+      "せんたく"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v373",
+      "v374",
+      "v375"
+    ],
+    "words": [
+      "選考",
+      "専攻",
+      "先行"
+    ],
+    "readings": [
+      "せんこう",
+      "せんこう",
+      "せんこう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v397",
+      "v398"
+    ],
+    "words": [
+      "向上",
+      "工場"
+    ],
+    "readings": [
+      "こうじょう",
+      "こうじょう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v399",
+      "v400"
+    ],
+    "words": [
+      "維持",
+      "意地"
+    ],
+    "readings": [
+      "いじ",
+      "いじ"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v404",
+      "v405"
+    ],
+    "words": [
+      "要件",
+      "用件"
+    ],
+    "readings": [
+      "ようけん",
+      "ようけん"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v433",
+      "v434"
+    ],
+    "words": [
+      "起こる",
+      "怒る"
+    ],
+    "readings": [
+      "おこる",
+      "おこる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v443",
+      "v444"
+    ],
+    "words": [
+      "容量",
+      "要領"
+    ],
+    "readings": [
+      "ようりょう",
+      "ようりょう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v445",
+      "v446",
+      "v447",
+      "v448"
+    ],
+    "words": [
+      "量る",
+      "測る",
+      "計る",
+      "図る"
+    ],
+    "readings": [
+      "はかる",
+      "はかる",
+      "はかる",
+      "はかる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v463",
+      "v464",
+      "v465"
+    ],
+    "words": [
+      "後悔",
+      "公開",
+      "航海"
+    ],
+    "readings": [
+      "こうかい",
+      "こうかい",
+      "こうかい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v467",
+      "v468"
+    ],
+    "words": [
+      "検討",
+      "見当"
+    ],
+    "readings": [
+      "けんとう",
+      "けんとう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v470",
+      "v471"
+    ],
+    "words": [
+      "誤る",
+      "謝る"
+    ],
+    "readings": [
+      "あやまる",
+      "あやまる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v493",
+      "v494"
+    ],
+    "words": [
+      "責める",
+      "攻める"
+    ],
+    "readings": [
+      "せめる",
+      "せめる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v501",
+      "v502"
+    ],
+    "words": [
+      "指示",
+      "支持"
+    ],
+    "readings": [
+      "しじ",
+      "しじ"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v503",
+      "v504"
+    ],
+    "words": [
+      "指導",
+      "始動"
+    ],
+    "readings": [
+      "しどう",
+      "しどう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v518",
+      "v519"
+    ],
+    "words": [
+      "強制",
+      "矯正"
+    ],
+    "readings": [
+      "きょうせい",
+      "きょうせい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v522",
+      "v523"
+    ],
+    "words": [
+      "交替",
+      "後退"
+    ],
+    "readings": [
+      "こうたい",
+      "こうたい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v526",
+      "v527"
+    ],
+    "words": [
+      "協力",
+      "強力"
+    ],
+    "readings": [
+      "きょうりょく",
+      "きょうりょく"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v531",
+      "v532"
+    ],
+    "words": [
+      "贈る",
+      "送る"
+    ],
+    "readings": [
+      "おくる",
+      "おくる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v541",
+      "v598"
+    ],
+    "words": [
+      "依頼",
+      "以来"
+    ],
+    "readings": [
+      "いらい",
+      "いらい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v555",
+      "v556"
+    ],
+    "words": [
+      "勧める",
+      "薦める"
+    ],
+    "readings": [
+      "すすめる",
+      "すすめる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v564",
+      "v565",
+      "v566",
+      "v572"
+    ],
+    "words": [
+      "過程",
+      "家庭",
+      "仮定",
+      "課程"
+    ],
+    "readings": [
+      "かてい",
+      "かてい",
+      "かてい",
+      "かてい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v570",
+      "v571"
+    ],
+    "words": [
+      "終了",
+      "修了"
+    ],
+    "readings": [
+      "しゅうりょう",
+      "しゅうりょう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v581",
+      "v582"
+    ],
+    "words": [
+      "期間",
+      "機関"
+    ],
+    "readings": [
+      "きかん",
+      "きかん"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v584",
+      "v585",
+      "v586"
+    ],
+    "words": [
+      "期限",
+      "機嫌",
+      "起源"
+    ],
+    "readings": [
+      "きげん",
+      "きげん",
+      "きげん"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v612",
+      "v613"
+    ],
+    "words": [
+      "再開",
+      "再会"
+    ],
+    "readings": [
+      "さいかい",
+      "さいかい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v615",
+      "v616"
+    ],
+    "words": [
+      "絶える",
+      "耐える"
+    ],
+    "readings": [
+      "たえる",
+      "たえる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v623",
+      "v624"
+    ],
+    "words": [
+      "機会",
+      "機械"
+    ],
+    "readings": [
+      "きかい",
+      "きかい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v625",
+      "v626"
+    ],
+    "words": [
+      "契機",
+      "景気"
+    ],
+    "readings": [
+      "けいき",
+      "けいき"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v645",
+      "v646"
+    ],
+    "words": [
+      "動機",
+      "同期"
+    ],
+    "readings": [
+      "どうき",
+      "どうき"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v647",
+      "v648"
+    ],
+    "words": [
+      "同情",
+      "道場"
+    ],
+    "readings": [
+      "どうじょう",
+      "どうじょう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v649",
+      "v650"
+    ],
+    "words": [
+      "発生",
+      "発声"
+    ],
+    "readings": [
+      "はっせい",
+      "はっせい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v653",
+      "v654"
+    ],
+    "words": [
+      "故障",
+      "胡椒"
+    ],
+    "readings": [
+      "こしょう",
+      "こしょう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v663",
+      "v664",
+      "v665"
+    ],
+    "words": [
+      "効果",
+      "硬貨",
+      "高価"
+    ],
+    "readings": [
+      "こうか",
+      "こうか",
+      "こうか"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v674",
+      "v675"
+    ],
+    "words": [
+      "完成",
+      "感性"
+    ],
+    "readings": [
+      "かんせい",
+      "かんせい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v676",
+      "v677"
+    ],
+    "words": [
+      "反映",
+      "繁栄"
+    ],
+    "readings": [
+      "はんえい",
+      "はんえい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v678",
+      "v679"
+    ],
+    "words": [
+      "現れる",
+      "表れる"
+    ],
+    "readings": [
+      "あらわれる",
+      "あらわれる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v689",
+      "v690"
+    ],
+    "words": [
+      "使用",
+      "仕様"
+    ],
+    "readings": [
+      "しよう",
+      "しよう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v708",
+      "v709"
+    ],
+    "words": [
+      "仮説",
+      "仮設"
+    ],
+    "readings": [
+      "かせつ",
+      "かせつ"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v710",
+      "v711"
+    ],
+    "words": [
+      "資料",
+      "試料"
+    ],
+    "readings": [
+      "しりょう",
+      "しりょう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v724",
+      "v725"
+    ],
+    "words": [
+      "想像",
+      "創造"
+    ],
+    "readings": [
+      "そうぞう",
+      "そうぞう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v732",
+      "v733"
+    ],
+    "words": [
+      "仮想",
+      "火葬"
+    ],
+    "readings": [
+      "かそう",
+      "かそう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v749",
+      "v750"
+    ],
+    "words": [
+      "感覚",
+      "間隔"
+    ],
+    "readings": [
+      "かんかく",
+      "かんかく"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v756",
+      "vx0008"
+    ],
+    "words": [
+      "似る",
+      "煮る"
+    ],
+    "readings": [
+      "にる",
+      "にる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v765",
+      "v766"
+    ],
+    "words": [
+      "放送",
+      "包装"
+    ],
+    "readings": [
+      "ほうそう",
+      "ほうそう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v772",
+      "v773"
+    ],
+    "words": [
+      "公表",
+      "好評"
+    ],
+    "readings": [
+      "こうひょう",
+      "こうひょう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v775",
+      "v776"
+    ],
+    "words": [
+      "伝統",
+      "電灯"
+    ],
+    "readings": [
+      "でんとう",
+      "でんとう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v777",
+      "v778"
+    ],
+    "words": [
+      "掲示",
+      "刑事"
+    ],
+    "readings": [
+      "けいじ",
+      "けいじ"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v781",
+      "v782",
+      "v783"
+    ],
+    "words": [
+      "確信",
+      "核心",
+      "革新"
+    ],
+    "readings": [
+      "かくしん",
+      "かくしん",
+      "かくしん"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v805",
+      "v806"
+    ],
+    "words": [
+      "意義",
+      "異議"
+    ],
+    "readings": [
+      "いぎ",
+      "いぎ"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v836",
+      "v837"
+    ],
+    "words": [
+      "除く",
+      "覗く"
+    ],
+    "readings": [
+      "のぞく",
+      "のぞく"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v846",
+      "v847"
+    ],
+    "words": [
+      "特徴",
+      "特長"
+    ],
+    "readings": [
+      "とくちょう",
+      "とくちょう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v868",
+      "v869"
+    ],
+    "words": [
+      "結構",
+      "決行"
+    ],
+    "readings": [
+      "けっこう",
+      "けっこう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v893",
+      "v894"
+    ],
+    "words": [
+      "機能",
+      "昨日"
+    ],
+    "readings": [
+      "きのう",
+      "きのう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v895",
+      "v896"
+    ],
+    "words": [
+      "価値",
+      "勝ち"
+    ],
+    "readings": [
+      "かち",
+      "かち"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v899",
+      "v900"
+    ],
+    "words": [
+      "同様",
+      "動揺"
+    ],
+    "readings": [
+      "どうよう",
+      "どうよう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v902",
+      "v903"
+    ],
+    "words": [
+      "下降",
+      "加工"
+    ],
+    "readings": [
+      "かこう",
+      "かこう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v907",
+      "v908"
+    ],
+    "words": [
+      "変換",
+      "返還"
+    ],
+    "readings": [
+      "へんかん",
+      "へんかん"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v911",
+      "v912"
+    ],
+    "words": [
+      "傾向",
+      "蛍光"
+    ],
+    "readings": [
+      "けいこう",
+      "けいこう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v937",
+      "v938"
+    ],
+    "words": [
+      "超える",
+      "越える"
+    ],
+    "readings": [
+      "こえる",
+      "こえる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v970",
+      "v971"
+    ],
+    "words": [
+      "非難",
+      "避難"
+    ],
+    "readings": [
+      "ひなん",
+      "ひなん"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1003",
+      "v1004"
+    ],
+    "words": [
+      "改訂",
+      "改定"
+    ],
+    "readings": [
+      "かいてい",
+      "かいてい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1010",
+      "v1011",
+      "v1012"
+    ],
+    "words": [
+      "改装",
+      "回想",
+      "階層"
+    ],
+    "readings": [
+      "かいそう",
+      "かいそう",
+      "かいそう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1038",
+      "v1039"
+    ],
+    "words": [
+      "公正",
+      "構成"
+    ],
+    "readings": [
+      "こうせい",
+      "こうせい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1050",
+      "v1051"
+    ],
+    "words": [
+      "人口",
+      "人工"
+    ],
+    "readings": [
+      "じんこう",
+      "じんこう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1093",
+      "v1094",
+      "v1095"
+    ],
+    "words": [
+      "地震",
+      "自信",
+      "自身"
+    ],
+    "readings": [
+      "じしん",
+      "じしん",
+      "じしん"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1096",
+      "v1097"
+    ],
+    "words": [
+      "科学",
+      "化学"
+    ],
+    "readings": [
+      "かがく",
+      "かがく"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1102",
+      "v1103"
+    ],
+    "words": [
+      "習慣",
+      "週間"
+    ],
+    "readings": [
+      "しゅうかん",
+      "しゅうかん"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1110",
+      "v1111"
+    ],
+    "words": [
+      "郊外",
+      "公害"
+    ],
+    "readings": [
+      "こうがい",
+      "こうがい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1146",
+      "v1147"
+    ],
+    "words": [
+      "慎重",
+      "身長"
+    ],
+    "readings": [
+      "しんちょう",
+      "しんちょう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1193",
+      "v1194"
+    ],
+    "words": [
+      "生涯",
+      "障害"
+    ],
+    "readings": [
+      "しょうがい",
+      "しょうがい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "v1213",
+      "v1214"
+    ],
+    "words": [
+      "敬意",
+      "経緯"
+    ],
+    "readings": [
+      "けいい",
+      "けいい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0011",
+      "vx0012",
+      "vx0078"
+    ],
+    "words": [
+      "掃く",
+      "履く",
+      "吐く"
+    ],
+    "readings": [
+      "はく",
+      "はく",
+      "はく"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0013",
+      "vx0014"
+    ],
+    "words": [
+      "拭く",
+      "吹く"
+    ],
+    "readings": [
+      "ふく",
+      "ふく"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0033",
+      "vx0035"
+    ],
+    "words": [
+      "止まる",
+      "泊まる"
+    ],
+    "readings": [
+      "とまる",
+      "とまる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0041",
+      "vx0042"
+    ],
+    "words": [
+      "講義",
+      "抗議"
+    ],
+    "readings": [
+      "こうぎ",
+      "こうぎ"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0059",
+      "vx0060"
+    ],
+    "words": [
+      "風邪",
+      "風"
+    ],
+    "readings": [
+      "かぜ",
+      "かぜ"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0061",
+      "vx0062"
+    ],
+    "words": [
+      "咳",
+      "席"
+    ],
+    "readings": [
+      "せき",
+      "せき"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0065",
+      "vx0066"
+    ],
+    "words": [
+      "注射",
+      "駐車"
+    ],
+    "readings": [
+      "ちゅうしゃ",
+      "ちゅうしゃ"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0074",
+      "vx0075"
+    ],
+    "words": [
+      "歯",
+      "葉"
+    ],
+    "readings": [
+      "は",
+      "は"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0215",
+      "vx0216"
+    ],
+    "words": [
+      "粗い",
+      "荒い"
+    ],
+    "readings": [
+      "あらい",
+      "あらい"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0223",
+      "vx0224"
+    ],
+    "words": [
+      "生産",
+      "精算"
+    ],
+    "readings": [
+      "せいさん",
+      "せいさん"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0235",
+      "vx0236",
+      "vx0237"
+    ],
+    "words": [
+      "撮る",
+      "取る",
+      "採る"
+    ],
+    "readings": [
+      "とる",
+      "とる",
+      "とる"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0240",
+      "vx0241"
+    ],
+    "words": [
+      "就職",
+      "修飾"
+    ],
+    "readings": [
+      "しゅうしょく",
+      "しゅうしょく"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0253",
+      "vx0254"
+    ],
+    "words": [
+      "開放",
+      "解放"
+    ],
+    "readings": [
+      "かいほう",
+      "かいほう"
+    ]
+  },
+  {
+    "type": "same_reading",
+    "ids": [
+      "vx0258",
+      "vx0259",
+      "vx0260"
+    ],
+    "words": [
+      "公園",
+      "講演",
+      "公演"
+    ],
+    "readings": [
+      "こうえん",
+      "こうえん",
+      "こうえん"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1",
+      "v2"
+    ],
+    "words": [
+      "帰る",
+      "変える"
+    ],
+    "readings": [
+      "かえる",
+      "かえる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v5",
+      "v6"
+    ],
+    "words": [
+      "切る",
+      "着る"
+    ],
+    "readings": [
+      "きる",
+      "きる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v10",
+      "v9"
+    ],
+    "words": [
+      "いる",
+      "要る"
+    ],
+    "readings": [
+      "いる",
+      "いる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v21",
+      "v22"
+    ],
+    "words": [
+      "会う",
+      "合う"
+    ],
+    "readings": [
+      "あう",
+      "あう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v23",
+      "v24"
+    ],
+    "words": [
+      "書く",
+      "描く"
+    ],
+    "readings": [
+      "かく",
+      "えがく"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v26",
+      "v27"
+    ],
+    "words": [
+      "話す",
+      "離す"
+    ],
+    "readings": [
+      "はなす",
+      "はなす"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v28",
+      "v29"
+    ],
+    "words": [
+      "待つ",
+      "持つ"
+    ],
+    "readings": [
+      "まつ",
+      "もつ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v43",
+      "v45",
+      "v46"
+    ],
+    "words": [
+      "厚い",
+      "暑い",
+      "熱い"
+    ],
+    "readings": [
+      "あつい",
+      "あつい",
+      "あつい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v47",
+      "v48"
+    ],
+    "words": [
+      "暖かい",
+      "温かい"
+    ],
+    "readings": [
+      "あたたかい",
+      "あたたかい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v57",
+      "v58"
+    ],
+    "words": [
+      "苦しい",
+      "悔しい"
+    ],
+    "readings": [
+      "くるしい",
+      "くやしい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v73",
+      "v74"
+    ],
+    "words": [
+      "正確",
+      "性格"
+    ],
+    "readings": [
+      "せいかく",
+      "せいかく"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v101",
+      "v102"
+    ],
+    "words": [
+      "開く",
+      "開ける"
+    ],
+    "readings": [
+      "あく",
+      "あける"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v103",
+      "v104"
+    ],
+    "words": [
+      "閉まる",
+      "閉める"
+    ],
+    "readings": [
+      "しまる",
+      "しめる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v105",
+      "v106"
+    ],
+    "words": [
+      "付く",
+      "付ける"
+    ],
+    "readings": [
+      "つく",
+      "つける"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v126",
+      "v127"
+    ],
+    "words": [
+      "予習する",
+      "復習する"
+    ],
+    "readings": [
+      "よしゅうする",
+      "ふくしゅうする"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v147",
+      "v2"
+    ],
+    "words": [
+      "変わる",
+      "変える"
+    ],
+    "readings": [
+      "かわる",
+      "かえる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v148",
+      "v149"
+    ],
+    "words": [
+      "移る",
+      "移す"
+    ],
+    "readings": [
+      "うつる",
+      "うつす"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v158",
+      "v159"
+    ],
+    "words": [
+      "暖まる",
+      "暖める"
+    ],
+    "readings": [
+      "あたたまる",
+      "あたためる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v156",
+      "v157"
+    ],
+    "words": [
+      "冷える",
+      "冷やす"
+    ],
+    "readings": [
+      "ひえる",
+      "ひやす"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v25",
+      "v85"
+    ],
+    "words": [
+      "急ぐ",
+      "注ぐ"
+    ],
+    "readings": [
+      "いそぐ",
+      "そそぐ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v131",
+      "v132"
+    ],
+    "words": [
+      "済む",
+      "済ませる"
+    ],
+    "readings": [
+      "すむ",
+      "すませる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v238",
+      "v239"
+    ],
+    "words": [
+      "回答",
+      "解答"
+    ],
+    "readings": [
+      "かいとう",
+      "かいとう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v286",
+      "v287"
+    ],
+    "words": [
+      "意外",
+      "以外"
+    ],
+    "readings": [
+      "いがい",
+      "いがい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v288",
+      "v289"
+    ],
+    "words": [
+      "対象",
+      "対照"
+    ],
+    "readings": [
+      "たいしょう",
+      "たいしょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v310",
+      "v88"
+    ],
+    "words": [
+      "治す",
+      "直す"
+    ],
+    "readings": [
+      "なおす",
+      "なおす"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v171",
+      "v172"
+    ],
+    "words": [
+      "主人",
+      "出身"
+    ],
+    "readings": [
+      "しゅじん",
+      "しゅっしん"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v194",
+      "v195",
+      "v196"
+    ],
+    "words": [
+      "通う",
+      "通る",
+      "通す"
+    ],
+    "readings": [
+      "かよう",
+      "とおる",
+      "とおす"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v263",
+      "v265",
+      "v266",
+      "v267",
+      "v268"
+    ],
+    "words": [
+      "義務",
+      "任務",
+      "勤務",
+      "事務",
+      "業務"
+    ],
+    "readings": [
+      "ぎむ",
+      "にんむ",
+      "きんむ",
+      "じむ",
+      "ぎょうむ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v224",
+      "v225"
+    ],
+    "words": [
+      "伝える",
+      "伝わる"
+    ],
+    "readings": [
+      "つたえる",
+      "つたわる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v330",
+      "v331"
+    ],
+    "words": [
+      "資格",
+      "視覚"
+    ],
+    "readings": [
+      "しかく",
+      "しかく"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v339",
+      "v340"
+    ],
+    "words": [
+      "易しい",
+      "優しい"
+    ],
+    "readings": [
+      "やさしい",
+      "やさしい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v344",
+      "v345"
+    ],
+    "words": [
+      "望む",
+      "臨む"
+    ],
+    "readings": [
+      "のぞむ",
+      "のぞむ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v348",
+      "v349",
+      "v355"
+    ],
+    "words": [
+      "意志",
+      "意思",
+      "医師"
+    ],
+    "readings": [
+      "いし",
+      "いし",
+      "いし"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v371",
+      "v372"
+    ],
+    "words": [
+      "選択",
+      "洗濯"
+    ],
+    "readings": [
+      "せんたく",
+      "せんたく"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v373",
+      "v374",
+      "v375"
+    ],
+    "words": [
+      "選考",
+      "専攻",
+      "先行"
+    ],
+    "readings": [
+      "せんこう",
+      "せんこう",
+      "せんこう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v397",
+      "v398"
+    ],
+    "words": [
+      "向上",
+      "工場"
+    ],
+    "readings": [
+      "こうじょう",
+      "こうじょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v399",
+      "v400"
+    ],
+    "words": [
+      "維持",
+      "意地"
+    ],
+    "readings": [
+      "いじ",
+      "いじ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v404",
+      "v405"
+    ],
+    "words": [
+      "要件",
+      "用件"
+    ],
+    "readings": [
+      "ようけん",
+      "ようけん"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v433",
+      "v434"
+    ],
+    "words": [
+      "起こる",
+      "怒る"
+    ],
+    "readings": [
+      "おこる",
+      "おこる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v443",
+      "v444"
+    ],
+    "words": [
+      "容量",
+      "要領"
+    ],
+    "readings": [
+      "ようりょう",
+      "ようりょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v445",
+      "v446",
+      "v447",
+      "v448"
+    ],
+    "words": [
+      "量る",
+      "測る",
+      "計る",
+      "図る"
+    ],
+    "readings": [
+      "はかる",
+      "はかる",
+      "はかる",
+      "はかる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v463",
+      "v464",
+      "v465"
+    ],
+    "words": [
+      "後悔",
+      "公開",
+      "航海"
+    ],
+    "readings": [
+      "こうかい",
+      "こうかい",
+      "こうかい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v467",
+      "v468"
+    ],
+    "words": [
+      "検討",
+      "見当"
+    ],
+    "readings": [
+      "けんとう",
+      "けんとう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v470",
+      "v471"
+    ],
+    "words": [
+      "誤る",
+      "謝る"
+    ],
+    "readings": [
+      "あやまる",
+      "あやまる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v493",
+      "v494"
+    ],
+    "words": [
+      "責める",
+      "攻める"
+    ],
+    "readings": [
+      "せめる",
+      "せめる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v501",
+      "v502"
+    ],
+    "words": [
+      "指示",
+      "支持"
+    ],
+    "readings": [
+      "しじ",
+      "しじ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v503",
+      "v504"
+    ],
+    "words": [
+      "指導",
+      "始動"
+    ],
+    "readings": [
+      "しどう",
+      "しどう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v518",
+      "v519"
+    ],
+    "words": [
+      "強制",
+      "矯正"
+    ],
+    "readings": [
+      "きょうせい",
+      "きょうせい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v522",
+      "v523"
+    ],
+    "words": [
+      "交替",
+      "後退"
+    ],
+    "readings": [
+      "こうたい",
+      "こうたい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v526",
+      "v527"
+    ],
+    "words": [
+      "協力",
+      "強力"
+    ],
+    "readings": [
+      "きょうりょく",
+      "きょうりょく"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v531",
+      "v532"
+    ],
+    "words": [
+      "贈る",
+      "送る"
+    ],
+    "readings": [
+      "おくる",
+      "おくる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v555",
+      "v556"
+    ],
+    "words": [
+      "勧める",
+      "薦める"
+    ],
+    "readings": [
+      "すすめる",
+      "すすめる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v564",
+      "v565",
+      "v566",
+      "v572"
+    ],
+    "words": [
+      "過程",
+      "家庭",
+      "仮定",
+      "課程"
+    ],
+    "readings": [
+      "かてい",
+      "かてい",
+      "かてい",
+      "かてい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v570",
+      "v571"
+    ],
+    "words": [
+      "終了",
+      "修了"
+    ],
+    "readings": [
+      "しゅうりょう",
+      "しゅうりょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v581",
+      "v582"
+    ],
+    "words": [
+      "期間",
+      "機関"
+    ],
+    "readings": [
+      "きかん",
+      "きかん"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v584",
+      "v585",
+      "v586"
+    ],
+    "words": [
+      "期限",
+      "機嫌",
+      "起源"
+    ],
+    "readings": [
+      "きげん",
+      "きげん",
+      "きげん"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v612",
+      "v613"
+    ],
+    "words": [
+      "再開",
+      "再会"
+    ],
+    "readings": [
+      "さいかい",
+      "さいかい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v615",
+      "v616"
+    ],
+    "words": [
+      "絶える",
+      "耐える"
+    ],
+    "readings": [
+      "たえる",
+      "たえる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v623",
+      "v624"
+    ],
+    "words": [
+      "機会",
+      "機械"
+    ],
+    "readings": [
+      "きかい",
+      "きかい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v625",
+      "v626"
+    ],
+    "words": [
+      "契機",
+      "景気"
+    ],
+    "readings": [
+      "けいき",
+      "けいき"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v154",
+      "v591"
+    ],
+    "words": [
+      "伸びる",
+      "延びる"
+    ],
+    "readings": [
+      "のびる",
+      "のびる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v155",
+      "v592"
+    ],
+    "words": [
+      "伸ばす",
+      "延ばす"
+    ],
+    "readings": [
+      "のばす",
+      "のばす"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v328",
+      "v329"
+    ],
+    "words": [
+      "習得",
+      "取得"
+    ],
+    "readings": [
+      "しゅうとく",
+      "しゅとく"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v424",
+      "v425"
+    ],
+    "words": [
+      "事態",
+      "実態"
+    ],
+    "readings": [
+      "じたい",
+      "じったい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v412",
+      "v413"
+    ],
+    "words": [
+      "適用",
+      "適応"
+    ],
+    "readings": [
+      "てきよう",
+      "てきおう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v172",
+      "v631",
+      "v633"
+    ],
+    "words": [
+      "出身",
+      "出席",
+      "出世"
+    ],
+    "readings": [
+      "しゅっしん",
+      "しゅっせき",
+      "しゅっせ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v567",
+      "v568"
+    ],
+    "words": [
+      "工程",
+      "肯定的"
+    ],
+    "readings": [
+      "こうてい",
+      "こうていてき"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v601",
+      "v602"
+    ],
+    "words": [
+      "頻度",
+      "頻繁"
+    ],
+    "readings": [
+      "ひんど",
+      "ひんぱん"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v645",
+      "v646"
+    ],
+    "words": [
+      "動機",
+      "同期"
+    ],
+    "readings": [
+      "どうき",
+      "どうき"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v647",
+      "v648"
+    ],
+    "words": [
+      "同情",
+      "道場"
+    ],
+    "readings": [
+      "どうじょう",
+      "どうじょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v649",
+      "v650"
+    ],
+    "words": [
+      "発生",
+      "発声"
+    ],
+    "readings": [
+      "はっせい",
+      "はっせい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v653",
+      "v654"
+    ],
+    "words": [
+      "故障",
+      "胡椒"
+    ],
+    "readings": [
+      "こしょう",
+      "こしょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v663",
+      "v664",
+      "v665"
+    ],
+    "words": [
+      "効果",
+      "硬貨",
+      "高価"
+    ],
+    "readings": [
+      "こうか",
+      "こうか",
+      "こうか"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v674",
+      "v675"
+    ],
+    "words": [
+      "完成",
+      "感性"
+    ],
+    "readings": [
+      "かんせい",
+      "かんせい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v676",
+      "v677"
+    ],
+    "words": [
+      "反映",
+      "繁栄"
+    ],
+    "readings": [
+      "はんえい",
+      "はんえい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v678",
+      "v679"
+    ],
+    "words": [
+      "現れる",
+      "表れる"
+    ],
+    "readings": [
+      "あらわれる",
+      "あらわれる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v689",
+      "v690"
+    ],
+    "words": [
+      "使用",
+      "仕様"
+    ],
+    "readings": [
+      "しよう",
+      "しよう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v708",
+      "v709"
+    ],
+    "words": [
+      "仮説",
+      "仮設"
+    ],
+    "readings": [
+      "かせつ",
+      "かせつ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v710",
+      "v711"
+    ],
+    "words": [
+      "資料",
+      "試料"
+    ],
+    "readings": [
+      "しりょう",
+      "しりょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v724",
+      "v725"
+    ],
+    "words": [
+      "想像",
+      "創造"
+    ],
+    "readings": [
+      "そうぞう",
+      "そうぞう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v732",
+      "v733"
+    ],
+    "words": [
+      "仮想",
+      "火葬"
+    ],
+    "readings": [
+      "かそう",
+      "かそう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v749",
+      "v750"
+    ],
+    "words": [
+      "感覚",
+      "間隔"
+    ],
+    "readings": [
+      "かんかく",
+      "かんかく"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v765",
+      "v766"
+    ],
+    "words": [
+      "放送",
+      "包装"
+    ],
+    "readings": [
+      "ほうそう",
+      "ほうそう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v772",
+      "v773"
+    ],
+    "words": [
+      "公表",
+      "好評"
+    ],
+    "readings": [
+      "こうひょう",
+      "こうひょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v775",
+      "v776"
+    ],
+    "words": [
+      "伝統",
+      "電灯"
+    ],
+    "readings": [
+      "でんとう",
+      "でんとう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v777",
+      "v778"
+    ],
+    "words": [
+      "掲示",
+      "刑事"
+    ],
+    "readings": [
+      "けいじ",
+      "けいじ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v781",
+      "v782",
+      "v783"
+    ],
+    "words": [
+      "確信",
+      "核心",
+      "革新"
+    ],
+    "readings": [
+      "かくしん",
+      "かくしん",
+      "かくしん"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v805",
+      "v806"
+    ],
+    "words": [
+      "意義",
+      "異議"
+    ],
+    "readings": [
+      "いぎ",
+      "いぎ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v836",
+      "v837"
+    ],
+    "words": [
+      "除く",
+      "覗く"
+    ],
+    "readings": [
+      "のぞく",
+      "のぞく"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v846",
+      "v847"
+    ],
+    "words": [
+      "特徴",
+      "特長"
+    ],
+    "readings": [
+      "とくちょう",
+      "とくちょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v868",
+      "v869"
+    ],
+    "words": [
+      "結構",
+      "決行"
+    ],
+    "readings": [
+      "けっこう",
+      "けっこう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v893",
+      "v894"
+    ],
+    "words": [
+      "機能",
+      "昨日"
+    ],
+    "readings": [
+      "きのう",
+      "きのう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v895",
+      "v896"
+    ],
+    "words": [
+      "価値",
+      "勝ち"
+    ],
+    "readings": [
+      "かち",
+      "かち"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v899",
+      "v900"
+    ],
+    "words": [
+      "同様",
+      "動揺"
+    ],
+    "readings": [
+      "どうよう",
+      "どうよう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v902",
+      "v903"
+    ],
+    "words": [
+      "下降",
+      "加工"
+    ],
+    "readings": [
+      "かこう",
+      "かこう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v907",
+      "v908"
+    ],
+    "words": [
+      "変換",
+      "返還"
+    ],
+    "readings": [
+      "へんかん",
+      "へんかん"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v911",
+      "v912"
+    ],
+    "words": [
+      "傾向",
+      "蛍光"
+    ],
+    "readings": [
+      "けいこう",
+      "けいこう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v937",
+      "v938"
+    ],
+    "words": [
+      "超える",
+      "越える"
+    ],
+    "readings": [
+      "こえる",
+      "こえる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v814",
+      "v815"
+    ],
+    "words": [
+      "名称",
+      "名所"
+    ],
+    "readings": [
+      "めいしょう",
+      "めいしょ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v706",
+      "v707"
+    ],
+    "words": [
+      "現象",
+      "検証"
+    ],
+    "readings": [
+      "げんしょう",
+      "けんしょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v758",
+      "v759"
+    ],
+    "words": [
+      "奇妙",
+      "微妙"
+    ],
+    "readings": [
+      "きみょう",
+      "びみょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v793",
+      "v794"
+    ],
+    "words": [
+      "危うい",
+      "怪しい"
+    ],
+    "readings": [
+      "あやうい",
+      "あやしい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v824",
+      "v825"
+    ],
+    "words": [
+      "論理",
+      "理論"
+    ],
+    "readings": [
+      "ろんり",
+      "りろん"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v842",
+      "v843",
+      "v844",
+      "v845"
+    ],
+    "words": [
+      "性質",
+      "本質",
+      "物質",
+      "品質"
+    ],
+    "readings": [
+      "せいしつ",
+      "ほんしつ",
+      "ぶっしつ",
+      "ひんしつ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v871",
+      "v872"
+    ],
+    "words": [
+      "検査",
+      "審査"
+    ],
+    "readings": [
+      "けんさ",
+      "しんさ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v455",
+      "v897"
+    ],
+    "words": [
+      "割合",
+      "比率"
+    ],
+    "readings": [
+      "わりあい",
+      "ひりつ"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v970",
+      "v971"
+    ],
+    "words": [
+      "非難",
+      "避難"
+    ],
+    "readings": [
+      "ひなん",
+      "ひなん"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v288",
+      "v289",
+      "v988"
+    ],
+    "words": [
+      "対象",
+      "対照",
+      "対称"
+    ],
+    "readings": [
+      "たいしょう",
+      "たいしょう",
+      "たいしょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1003",
+      "v1004"
+    ],
+    "words": [
+      "改訂",
+      "改定"
+    ],
+    "readings": [
+      "かいてい",
+      "かいてい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1010",
+      "v1011",
+      "v1012"
+    ],
+    "words": [
+      "改装",
+      "回想",
+      "階層"
+    ],
+    "readings": [
+      "かいそう",
+      "かいそう",
+      "かいそう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1019",
+      "v309"
+    ],
+    "words": [
+      "直る",
+      "治る"
+    ],
+    "readings": [
+      "なおる",
+      "なおる"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1038",
+      "v1039"
+    ],
+    "words": [
+      "公正",
+      "構成"
+    ],
+    "readings": [
+      "こうせい",
+      "こうせい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1050",
+      "v1051"
+    ],
+    "words": [
+      "人口",
+      "人工"
+    ],
+    "readings": [
+      "じんこう",
+      "じんこう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1093",
+      "v1094",
+      "v1095"
+    ],
+    "words": [
+      "地震",
+      "自信",
+      "自身"
+    ],
+    "readings": [
+      "じしん",
+      "じしん",
+      "じしん"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1096",
+      "v1097"
+    ],
+    "words": [
+      "科学",
+      "化学"
+    ],
+    "readings": [
+      "かがく",
+      "かがく"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1102",
+      "v1103"
+    ],
+    "words": [
+      "習慣",
+      "週間"
+    ],
+    "readings": [
+      "しゅうかん",
+      "しゅうかん"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1110",
+      "v1111"
+    ],
+    "words": [
+      "郊外",
+      "公害"
+    ],
+    "readings": [
+      "こうがい",
+      "こうがい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1146",
+      "v1147"
+    ],
+    "words": [
+      "慎重",
+      "身長"
+    ],
+    "readings": [
+      "しんちょう",
+      "しんちょう"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1193",
+      "v1194"
+    ],
+    "words": [
+      "生涯",
+      "障害"
+    ],
+    "readings": [
+      "しょうがい",
+      "しょうがい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1213",
+      "v1214"
+    ],
+    "words": [
+      "敬意",
+      "経緯"
+    ],
+    "readings": [
+      "けいい",
+      "けいい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1006",
+      "v387"
+    ],
+    "words": [
+      "調節",
+      "調整"
+    ],
+    "readings": [
+      "ちょうせつ",
+      "ちょうせい"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1148",
+      "v1149"
+    ],
+    "words": [
+      "気軽",
+      "気楽"
+    ],
+    "readings": [
+      "きがる",
+      "きらく"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1243",
+      "v138",
+      "v959"
+    ],
+    "words": [
+      "しっかり",
+      "うっかり",
+      "すっかり"
+    ],
+    "readings": [
+      "しっかり",
+      "うっかり",
+      "すっかり"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v1250",
+      "v1252"
+    ],
+    "words": [
+      "ぴったり",
+      "ばったり"
+    ],
+    "readings": [
+      "ぴったり",
+      "ばったり"
+    ]
+  },
+  {
+    "type": "legacy_review_candidate",
+    "ids": [
+      "v230",
+      "v231",
+      "v636"
+    ],
+    "words": [
+      "記録",
+      "記憶",
+      "記念"
+    ],
+    "readings": [
+      "きろく",
+      "きおく",
+      "きねん"
+    ]
+  },
+  {
+    "type": "reading_comparison_candidate",
+    "ids": [
+      "vx0238",
+      "vx0240"
+    ],
+    "words": [
+      "収集",
+      "就職"
+    ],
+    "readings": [
+      "しゅうしゅう",
+      "しゅうしょく"
+    ]
+  },
+  {
+    "type": "reading_comparison_candidate",
+    "ids": [
+      "vx0239",
+      "vx0240"
+    ],
+    "words": [
+      "集中",
+      "就職"
+    ],
+    "readings": [
+      "しゅうちゅう",
+      "しゅうしょく"
+    ]
+  },
+  {
+    "type": "reading_comparison_candidate",
+    "ids": [
+      "vx0238",
+      "vx0241"
+    ],
+    "words": [
+      "収集",
+      "修飾"
+    ],
+    "readings": [
+      "しゅうしゅう",
+      "しゅうしょく"
+    ]
+  },
+  {
+    "type": "reading_comparison_candidate",
+    "ids": [
+      "vx0239",
+      "vx0241"
+    ],
+    "words": [
+      "集中",
+      "修飾"
+    ],
+    "readings": [
+      "しゅうちゅう",
+      "しゅうしょく"
+    ]
+  },
+  {
+    "type": "reading_comparison_candidate",
+    "ids": [
+      "vx0238",
+      "vx0239"
+    ],
+    "words": [
+      "収集",
+      "集中"
+    ],
+    "readings": [
+      "しゅうしゅう",
+      "しゅうちゅう"
+    ]
+  },
+  {
+    "type": "reading_comparison_candidate",
+    "ids": [
+      "v172",
+      "vx0242"
+    ],
+    "words": [
+      "出身",
+      "出張"
+    ],
+    "readings": [
+      "しゅっしん",
+      "しゅっちょう"
+    ]
+  },
+  {
+    "type": "reading_comparison_candidate",
+    "ids": [
+      "v631",
+      "vx0242"
+    ],
+    "words": [
+      "出席",
+      "出張"
+    ],
+    "readings": [
+      "しゅっせき",
+      "しゅっちょう"
+    ]
+  },
+  {
+    "type": "reading_comparison_candidate",
+    "ids": [
+      "vx0242",
+      "vx0243"
+    ],
+    "words": [
+      "出張",
+      "出発"
+    ],
+    "readings": [
+      "しゅっちょう",
+      "しゅっぱつ"
+    ]
+  },
+  {
+    "type": "reading_comparison_candidate",
+    "ids": [
+      "v172",
+      "vx0243"
+    ],
+    "words": [
+      "出身",
+      "出発"
+    ],
+    "readings": [
+      "しゅっしん",
+      "しゅっぱつ"
+    ]
+  },
+  {
+    "type": "reading_comparison_candidate",
+    "ids": [
+      "v631",
+      "vx0243"
+    ],
+    "words": [
+      "出席",
+      "出発"
+    ],
+    "readings": [
+      "しゅっせき",
+      "しゅっぱつ"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0004",
+      "vx0005"
+    ],
+    "words": [
+      "沸く",
+      "沸かす"
+    ],
+    "readings": [
+      "わく",
+      "わかす"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0031",
+      "vx0032"
+    ],
+    "words": [
+      "曲がる",
+      "曲げる"
+    ],
+    "readings": [
+      "まがる",
+      "まげる"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0033",
+      "vx0034"
+    ],
+    "words": [
+      "止まる",
+      "止める"
+    ],
+    "readings": [
+      "とまる",
+      "とめる"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0115",
+      "vx0116"
+    ],
+    "words": [
+      "濡れる",
+      "濡らす"
+    ],
+    "readings": [
+      "ぬれる",
+      "ぬらす"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0117",
+      "vx0118"
+    ],
+    "words": [
+      "乾く",
+      "乾かす"
+    ],
+    "readings": [
+      "かわく",
+      "かわかす"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0129",
+      "vx0130"
+    ],
+    "words": [
+      "溶ける",
+      "溶かす"
+    ],
+    "readings": [
+      "とける",
+      "とかす"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0186",
+      "vx0187"
+    ],
+    "words": [
+      "挟む",
+      "挟まる"
+    ],
+    "readings": [
+      "はさむ",
+      "はさまる"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0188",
+      "vx0189"
+    ],
+    "words": [
+      "抜く",
+      "抜ける"
+    ],
+    "readings": [
+      "ぬく",
+      "ぬける"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0190",
+      "vx0191"
+    ],
+    "words": [
+      "破る",
+      "破れる"
+    ],
+    "readings": [
+      "やぶる",
+      "やぶれる"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0192",
+      "vx0193"
+    ],
+    "words": [
+      "倒す",
+      "倒れる"
+    ],
+    "readings": [
+      "たおす",
+      "たおれる"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0195",
+      "vx0196"
+    ],
+    "words": [
+      "転がる",
+      "転がす"
+    ],
+    "readings": [
+      "ころがる",
+      "ころがす"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0199",
+      "vx0200"
+    ],
+    "words": [
+      "こぼす",
+      "こぼれる"
+    ],
+    "readings": [
+      "こぼす",
+      "こぼれる"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0201",
+      "vx0202"
+    ],
+    "words": [
+      "漏れる",
+      "漏らす"
+    ],
+    "readings": [
+      "もれる",
+      "もらす"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0206",
+      "vx0207"
+    ],
+    "words": [
+      "見つかる",
+      "見つける"
+    ],
+    "readings": [
+      "みつかる",
+      "みつける"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0227",
+      "vx0228"
+    ],
+    "words": [
+      "生える",
+      "生やす"
+    ],
+    "readings": [
+      "はえる",
+      "はやす"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0229",
+      "vx0230"
+    ],
+    "words": [
+      "映る",
+      "映す"
+    ],
+    "readings": [
+      "うつる",
+      "うつす"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0231",
+      "vx0232"
+    ],
+    "words": [
+      "写る",
+      "写す"
+    ],
+    "readings": [
+      "うつる",
+      "うつす"
+    ]
+  },
+  {
+    "type": "intransitive_transitive",
+    "ids": [
+      "vx0248",
+      "vx0249"
+    ],
+    "words": [
+      "近づく",
+      "近づける"
+    ],
+    "readings": [
+      "ちかづく",
+      "ちかづける"
+    ]
+  },
+  {
+    "type": "comparison_candidate",
+    "ids": [
+      "vx0150",
+      "vx0151",
+      "vx0152"
+    ],
+    "words": [
+      "なかなか",
+      "ますます",
+      "どんどん"
+    ],
+    "readings": [
+      "なかなか",
+      "ますます",
+      "どんどん"
+    ]
+  },
+  {
+    "type": "comparison_candidate",
+    "ids": [
+      "vx0220",
+      "vx0221",
+      "vx0222",
+      "vx0223",
+      "vx0225",
+      "vx0226",
+      "vx0227",
+      "vx0228"
+    ],
+    "words": [
+      "生きる",
+      "生まれる",
+      "生活",
+      "生産",
+      "生地",
+      "生",
+      "生える",
+      "生やす"
+    ],
+    "readings": [
+      "いきる",
+      "うまれる",
+      "せいかつ",
+      "せいさん",
+      "きじ",
+      "なま",
+      "はえる",
+      "はやす"
+    ]
+  },
+  {
+    "type": "comparison_candidate",
+    "ids": [
+      "vx0242",
+      "vx0243",
+      "vx0244",
+      "vx0245",
+      "vx0246"
+    ],
+    "words": [
+      "出張",
+      "出発",
+      "出入口",
+      "入口",
+      "出口"
+    ],
+    "readings": [
+      "しゅっちょう",
+      "しゅっぱつ",
+      "でいりぐち",
+      "いりぐち",
+      "でぐち"
+    ]
+  },
+  {
+    "type": "comparison_candidate",
+    "ids": [
+      "vx0215",
+      "vx0216"
+    ],
+    "words": [
+      "粗い",
+      "荒い"
+    ],
+    "readings": [
+      "あらい",
+      "あらい"
+    ]
+  },
+  {
+    "type": "comparison_candidate",
+    "ids": [
+      "vx0211",
+      "vx0212"
+    ],
+    "words": [
+      "鋭い",
+      "鈍い"
+    ],
+    "readings": [
+      "するどい",
+      "にぶい"
+    ]
+  },
+  {
+    "type": "comparison_candidate",
+    "ids": [
+      "vx0218",
+      "vx0219"
+    ],
+    "words": [
+      "器用",
+      "不器用"
+    ],
+    "readings": [
+      "きよう",
+      "ぶきよう"
+    ]
+  },
+  {
+    "type": "comparison_candidate",
+    "ids": [
+      "vx0067",
+      "vx0068"
+    ],
+    "words": [
+      "入院",
+      "退院"
+    ],
+    "readings": [
+      "にゅういん",
+      "たいいん"
+    ]
+  },
+  {
+    "type": "comparison_candidate",
+    "ids": [
+      "vx0023",
+      "vx0024"
+    ],
+    "words": [
+      "往復",
+      "片道"
+    ],
+    "readings": [
+      "おうふく",
+      "かたみち"
+    ]
+  },
+  {
+    "type": "comparison_candidate",
+    "ids": [
+      "vx0050",
+      "vx0051"
+    ],
+    "words": [
+      "合格",
+      "不合格"
+    ],
+    "readings": [
+      "ごうかく",
+      "ふごうかく"
+    ]
+  }
+]

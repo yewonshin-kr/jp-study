@@ -24,6 +24,10 @@
       {
         "jp": "家に帰る。",
         "ko": "집에 돌아간다."
+      },
+      {
+        "jp": "仕事が終わったら、まっすぐ家に帰る。",
+        "ko": "일이 끝나면 곧장 집에 돌아간다."
       }
     ],
     "audioText": "かえる",
@@ -34,7 +38,7 @@
     "word": "変える",
     "reading": "かえる",
     "meanings": [
-      "바꾸다"
+      "바꾸다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 2,
@@ -55,6 +59,10 @@
       {
         "jp": "予定を変える。",
         "ko": "예정을 바꾼다."
+      },
+      {
+        "jp": "雨が降りそうなので、集合場所を変える。",
+        "ko": "비가 올 것 같아서 집합 장소를 바꾼다."
       }
     ],
     "audioText": "かえる",
@@ -78,12 +86,18 @@
       "入"
     ],
     "relatedWordIds": [
-      "v4"
+      "v4",
+      "vx0053",
+      "vx0067"
     ],
     "examples": [
       {
         "jp": "部屋に入る。",
         "ko": "방에 들어간다."
+      },
+      {
+        "jp": "靴を脱いでから部屋に入る。",
+        "ko": "신발을 벗고 나서 방에 들어간다."
       }
     ],
     "audioText": "はいる",
@@ -107,12 +121,18 @@
       "入"
     ],
     "relatedWordIds": [
-      "v3"
+      "v3",
+      "vx0053",
+      "vx0067"
     ],
     "examples": [
       {
         "jp": "箱に本を入れる。",
         "ko": "상자에 책을 넣는다."
+      },
+      {
+        "jp": "忘れないように鍵をかばんに入れる。",
+        "ko": "잊지 않도록 열쇠를 가방에 넣는다."
       }
     ],
     "audioText": "いれる",
@@ -136,12 +156,18 @@
       "切"
     ],
     "relatedWordIds": [
-      "v6"
+      "v6",
+      "vx0022",
+      "vx0029"
     ],
     "examples": [
       {
         "jp": "紙を切る。",
         "ko": "종이를 자른다."
+      },
+      {
+        "jp": "野菜を食べやすい大きさに切る。",
+        "ko": "채소를 먹기 좋은 크기로 자른다."
       }
     ],
     "audioText": "きる",
@@ -171,6 +197,10 @@
       {
         "jp": "上着を着る。",
         "ko": "겉옷을 입는다."
+      },
+      {
+        "jp": "寒くなったので厚い上着を着る。",
+        "ko": "추워져서 두꺼운 겉옷을 입는다."
       }
     ],
     "audioText": "きる",
@@ -291,7 +321,7 @@
     "word": "減る",
     "reading": "へる",
     "meanings": [
-      "줄어들다"
+      "줄어들다 (자동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -324,7 +354,7 @@
     "word": "減らす",
     "reading": "へらす",
     "meanings": [
-      "줄이다"
+      "줄이다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -613,7 +643,9 @@
       "合"
     ],
     "relatedWordIds": [
-      "v21"
+      "v21",
+      "vx0050",
+      "vx0051"
     ],
     "examples": [
       {
@@ -642,7 +674,9 @@
       "書"
     ],
     "relatedWordIds": [
-      "v24"
+      "v24",
+      "vx0046",
+      "vx0047"
     ],
     "examples": [
       {
@@ -700,7 +734,9 @@
       "急"
     ],
     "relatedWordIds": [
-      "v85"
+      "v85",
+      "vx0026",
+      "vx0027"
     ],
     "examples": [
       {
@@ -1048,7 +1084,8 @@
     "relatedWordIds": [
       "v627",
       "v628",
-      "v629"
+      "v629",
+      "vx0026"
     ],
     "examples": [
       {
@@ -1312,7 +1349,8 @@
     ],
     "relatedWordIds": [
       "v43",
-      "v45"
+      "v45",
+      "vx0063"
     ],
     "examples": [
       {
@@ -1434,7 +1472,8 @@
     "relatedWordIds": [
       "v156",
       "v157",
-      "v49"
+      "v49",
+      "vx0016"
     ],
     "examples": [
       {
@@ -1511,7 +1550,7 @@
     "reading": "きびしい",
     "meanings": [
       "엄격하다",
-      "혹독하다"
+      "까다롭다"
     ],
     "partOfSpeech": "i",
     "verbGroup": 0,
@@ -2071,7 +2110,8 @@
       "分"
     ],
     "relatedWordIds": [
-      "v71"
+      "v71",
+      "vx0051"
     ],
     "examples": [
       {
@@ -2132,7 +2172,9 @@
       "格"
     ],
     "relatedWordIds": [
-      "v73"
+      "v73",
+      "vx0050",
+      "vx0051"
     ],
     "examples": [
       {
@@ -2162,7 +2204,9 @@
       "切"
     ],
     "relatedWordIds": [
-      "v76"
+      "v76",
+      "vx0022",
+      "vx0029"
     ],
     "examples": [
       {
@@ -2224,7 +2268,8 @@
       "的"
     ],
     "relatedWordIds": [
-      "v859"
+      "v859",
+      "vx0017"
     ],
     "examples": [
       {
@@ -2414,7 +2459,7 @@
     "word": "届く",
     "reading": "とどく",
     "meanings": [
-      "도착하다",
+      "도착하다 (자동사)",
       "닿다"
     ],
     "partOfSpeech": "verb",
@@ -2459,7 +2504,8 @@
       "注"
     ],
     "relatedWordIds": [
-      "v25"
+      "v25",
+      "vx0065"
     ],
     "examples": [
       {
@@ -2530,7 +2576,7 @@
     "word": "直す",
     "reading": "なおす",
     "meanings": [
-      "고치다"
+      "고치다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -2660,7 +2706,9 @@
     "kanji": [
       "学"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0053"
+    ],
     "examples": [
       {
         "jp": "経験から学ぶ。",
@@ -2899,7 +2947,7 @@
     "word": "開く",
     "reading": "あく",
     "meanings": [
-      "열리다"
+      "열리다 (자동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -2930,7 +2978,7 @@
     "word": "開ける",
     "reading": "あける",
     "meanings": [
-      "열다"
+      "열다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 2,
@@ -2961,7 +3009,7 @@
     "word": "閉まる",
     "reading": "しまる",
     "meanings": [
-      "닫히다"
+      "닫히다 (자동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -2992,7 +3040,7 @@
     "word": "閉める",
     "reading": "しめる",
     "meanings": [
-      "닫다"
+      "닫다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 2,
@@ -3040,7 +3088,8 @@
     "relatedWordIds": [
       "v106",
       "v107",
-      "v108"
+      "v108",
+      "vx0019"
     ],
     "examples": [
       {
@@ -3073,7 +3122,8 @@
     "relatedWordIds": [
       "v105",
       "v107",
-      "v108"
+      "v108",
+      "vx0019"
     ],
     "examples": [
       {
@@ -3089,7 +3139,7 @@
     "word": "消える",
     "reading": "きえる",
     "meanings": [
-      "꺼지다",
+      "꺼지다 (자동사)",
       "사라지다"
     ],
     "partOfSpeech": "verb",
@@ -3121,7 +3171,7 @@
     "word": "消す",
     "reading": "けす",
     "meanings": [
-      "끄다",
+      "끄다 (타동사)",
       "지우다"
     ],
     "partOfSpeech": "verb",
@@ -3153,7 +3203,7 @@
     "word": "壊れる",
     "reading": "こわれる",
     "meanings": [
-      "고장 나다",
+      "고장 나다 (자동사)",
       "부서지다"
     ],
     "partOfSpeech": "verb",
@@ -3184,7 +3234,7 @@
     "word": "壊す",
     "reading": "こわす",
     "meanings": [
-      "망가뜨리다"
+      "망가뜨리다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -3272,7 +3322,7 @@
     "word": "落ちる",
     "reading": "おちる",
     "meanings": [
-      "떨어지다"
+      "떨어지다 (자동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 2,
@@ -3301,7 +3351,7 @@
     "word": "落とす",
     "reading": "おとす",
     "meanings": [
-      "떨어뜨리다"
+      "떨어뜨리다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -3508,7 +3558,7 @@
     "word": "始まる",
     "reading": "はじまる",
     "meanings": [
-      "시작되다"
+      "시작되다 (자동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -3539,7 +3589,7 @@
     "word": "始める",
     "reading": "はじめる",
     "meanings": [
-      "시작하다"
+      "시작하다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 2,
@@ -3570,7 +3620,7 @@
     "word": "終わる",
     "reading": "おわる",
     "meanings": [
-      "끝나다"
+      "끝나다 (자동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -3601,7 +3651,7 @@
     "word": "終える",
     "reading": "おえる",
     "meanings": [
-      "마치다"
+      "마치다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 2,
@@ -3706,7 +3756,8 @@
       "習"
     ],
     "relatedWordIds": [
-      "v126"
+      "v126",
+      "vx0023"
     ],
     "examples": [
       {
@@ -3764,7 +3815,9 @@
     "kanji": [
       "試"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0049"
+    ],
     "examples": [
       {
         "jp": "新しい方法を試す。",
@@ -3793,7 +3846,10 @@
       "片",
       "付"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0019",
+      "vx0024"
+    ],
     "examples": [
       {
         "jp": "机を片付けておく。",
@@ -3808,7 +3864,7 @@
     "word": "済む",
     "reading": "すむ",
     "meanings": [
-      "끝나다",
+      "끝나다 (자동사)",
       "해결되다"
     ],
     "partOfSpeech": "verb",
@@ -3823,7 +3879,8 @@
     ],
     "relatedWordIds": [
       "v132",
-      "v133"
+      "v133",
+      "vx0203"
     ],
     "examples": [
       {
@@ -3839,7 +3896,7 @@
     "word": "済ませる",
     "reading": "すませる",
     "meanings": [
-      "끝내다",
+      "끝내다 (타동사)",
       "마치다"
     ],
     "partOfSpeech": "verb",
@@ -3854,7 +3911,8 @@
     ],
     "relatedWordIds": [
       "v131",
-      "v133"
+      "v133",
+      "vx0203"
     ],
     "examples": [
       {
@@ -4007,6 +4065,10 @@
       {
         "jp": "あらかじめ予約しておく。",
         "ko": "미리 예약해 둔다."
+      },
+      {
+        "jp": "予め必要な書類を確認しておく。",
+        "ko": "미리 필요한 서류를 확인해 둔다."
       }
     ],
     "audioText": "あらかじめ",
@@ -4102,7 +4164,7 @@
     "word": "増える",
     "reading": "ふえる",
     "meanings": [
-      "늘어나다"
+      "늘어나다 (수량·인원) (자동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 2,
@@ -4118,13 +4180,14 @@
       "v11",
       "v12",
       "v142",
+      "v154",
       "v255",
       "v256"
     ],
     "examples": [
       {
-        "jp": "利用者が増えてきた。",
-        "ko": "이용자가 늘어나고 있다."
+        "jp": "会員の数が増えた。",
+        "ko": "회원 수가 늘었다."
       }
     ],
     "audioText": "ふえる",
@@ -4135,7 +4198,7 @@
     "word": "増やす",
     "reading": "ふやす",
     "meanings": [
-      "늘리다"
+      "늘리다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -4212,7 +4275,8 @@
     "relatedWordIds": [
       "v143",
       "v145",
-      "v146"
+      "v146",
+      "vx0088"
     ],
     "examples": [
       {
@@ -4290,7 +4354,7 @@
     "word": "変わる",
     "reading": "かわる",
     "meanings": [
-      "바뀌다"
+      "바뀌다 (자동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -4378,7 +4442,7 @@
     "word": "集まる",
     "reading": "あつまる",
     "meanings": [
-      "모이다"
+      "모이다 (자동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -4407,7 +4471,7 @@
     "word": "集める",
     "reading": "あつめる",
     "meanings": [
-      "모으다"
+      "모으다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 2,
@@ -4420,7 +4484,9 @@
       "集"
     ],
     "relatedWordIds": [
-      "v150"
+      "v150",
+      "vx0238",
+      "vx0239"
     ],
     "examples": [
       {
@@ -4496,8 +4562,7 @@
     "word": "伸びる",
     "reading": "のびる",
     "meanings": [
-      "늘어나다",
-      "자라다"
+      "늘어나다 (실적·길이), 자라다"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 2,
@@ -4510,14 +4575,15 @@
       "伸"
     ],
     "relatedWordIds": [
+      "v141",
       "v155",
       "v591",
       "v90"
     ],
     "examples": [
       {
-        "jp": "売上が伸びている。",
-        "ko": "매출이 늘고 있다."
+        "jp": "今月は売上が伸びた。",
+        "ko": "이번 달에는 매출이 늘었다."
       }
     ],
     "audioText": "のびる",
@@ -4573,7 +4639,8 @@
     ],
     "relatedWordIds": [
       "v157",
-      "v50"
+      "v50",
+      "vx0016"
     ],
     "examples": [
       {
@@ -4603,7 +4670,8 @@
     ],
     "relatedWordIds": [
       "v156",
-      "v50"
+      "v50",
+      "vx0016"
     ],
     "examples": [
       {
@@ -4877,7 +4945,8 @@
       "間"
     ],
     "relatedWordIds": [
-      "v161"
+      "v161",
+      "vx0058"
     ],
     "examples": [
       {
@@ -5222,7 +5291,11 @@
       "付",
       "合"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0019",
+      "vx0050",
+      "vx0051"
+    ],
     "examples": [
       {
         "jp": "友達と長く付き合う。",
@@ -5277,7 +5350,9 @@
     "kanji": [
       "断"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0030"
+    ],
     "examples": [
       {
         "jp": "誘いを断った。",
@@ -5307,7 +5382,8 @@
     ],
     "relatedWordIds": [
       "v182",
-      "v183"
+      "v183",
+      "vx0002"
     ],
     "examples": [
       {
@@ -5427,7 +5503,9 @@
       "付",
       "近"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0019"
+    ],
     "examples": [
       {
         "jp": "入口付近で待つ。",
@@ -5488,7 +5566,10 @@
       "道",
       "路"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0024",
+      "vx0030"
+    ],
     "examples": [
       {
         "jp": "道路を渡る。",
@@ -5606,7 +5687,12 @@
       "差",
       "点"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0054",
+      "vx0255",
+      "vx0256",
+      "vx0257"
+    ],
     "examples": [
       {
         "jp": "交差点を右に曲がる。",
@@ -6211,7 +6297,8 @@
       "便"
     ],
     "relatedWordIds": [
-      "v211"
+      "v211",
+      "vx0051"
     ],
     "examples": [
       {
@@ -6517,8 +6604,8 @@
     "word": "伝言",
     "reading": "でんごん",
     "meanings": [
-      "전언",
-      "전달할 말"
+      "전해 달라는 말",
+      "전달 메시지"
     ],
     "partOfSpeech": "noun",
     "verbGroup": 0,
@@ -6538,7 +6625,7 @@
     "examples": [
       {
         "jp": "伝言を頼む。",
-        "ko": "전언을 부탁한다."
+        "ko": "말을 전해 달라고 부탁한다."
       }
     ],
     "audioText": "でんごん",
@@ -6708,7 +6795,8 @@
     "relatedWordIds": [
       "v230",
       "v231",
-      "v232"
+      "v232",
+      "vx0055"
     ],
     "examples": [
       {
@@ -6743,7 +6831,8 @@
       "v229",
       "v231",
       "v232",
-      "v636"
+      "v636",
+      "vx0055"
     ],
     "examples": [
       {
@@ -6778,7 +6867,8 @@
       "v229",
       "v230",
       "v232",
-      "v636"
+      "v636",
+      "vx0055"
     ],
     "examples": [
       {
@@ -6810,7 +6900,8 @@
     "relatedWordIds": [
       "v229",
       "v230",
-      "v231"
+      "v231",
+      "vx0055"
     ],
     "examples": [
       {
@@ -6868,7 +6959,8 @@
       "言"
     ],
     "relatedWordIds": [
-      "v235"
+      "v235",
+      "vx0057"
     ],
     "examples": [
       {
@@ -6898,7 +6990,8 @@
       "音"
     ],
     "relatedWordIds": [
-      "v234"
+      "v234",
+      "vx0057"
     ],
     "examples": [
       {
@@ -7642,7 +7735,8 @@
       "利"
     ],
     "relatedWordIds": [
-      "v259"
+      "v259",
+      "vx0051"
     ],
     "examples": [
       {
@@ -7735,7 +7829,8 @@
       "v265",
       "v266",
       "v267",
-      "v268"
+      "v268",
+      "vx0041"
     ],
     "examples": [
       {
@@ -7897,7 +7992,9 @@
       "v263",
       "v265",
       "v266",
-      "v267"
+      "v267",
+      "vx0040",
+      "vx0052"
     ],
     "examples": [
       {
@@ -8007,7 +8104,9 @@
       "違",
       "反"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0058"
+    ],
     "examples": [
       {
         "jp": "規則に違反する。",
@@ -8034,7 +8133,9 @@
     "kanji": [
       "違"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0058"
+    ],
     "examples": [
       {
         "jp": "違いを説明する。",
@@ -8292,7 +8393,10 @@
       "禁",
       "止"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0033",
+      "vx0034"
+    ],
     "examples": [
       {
         "jp": "ここは駐車禁止だ。",
@@ -8657,7 +8761,8 @@
       "要"
     ],
     "relatedWordIds": [
-      "v70"
+      "v70",
+      "vx0051"
     ],
     "examples": [
       {
@@ -8746,7 +8851,8 @@
       "能"
     ],
     "relatedWordIds": [
-      "v296"
+      "v296",
+      "vx0051"
     ],
     "examples": [
       {
@@ -8808,7 +8914,8 @@
     ],
     "relatedWordIds": [
       "v298",
-      "v300"
+      "v300",
+      "vx0140"
     ],
     "examples": [
       {
@@ -9017,7 +9124,8 @@
       "断"
     ],
     "relatedWordIds": [
-      "v305"
+      "v305",
+      "vx0030"
     ],
     "examples": [
       {
@@ -9364,7 +9472,8 @@
       "意"
     ],
     "relatedWordIds": [
-      "v319"
+      "v319",
+      "vx0065"
     ],
     "examples": [
       {
@@ -9701,7 +9810,9 @@
       "得"
     ],
     "relatedWordIds": [
-      "v328"
+      "v328",
+      "vx0236",
+      "vx0237"
     ],
     "examples": [
       {
@@ -9731,7 +9842,9 @@
       "格"
     ],
     "relatedWordIds": [
-      "v331"
+      "v331",
+      "vx0050",
+      "vx0051"
     ],
     "examples": [
       {
@@ -10093,7 +10206,7 @@
     "word": "願う",
     "reading": "ねがう",
     "meanings": [
-      "바라다"
+      "바라다, 기원하다"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -10112,8 +10225,8 @@
     ],
     "examples": [
       {
-        "jp": "成功を願う。",
-        "ko": "성공을 바란다."
+        "jp": "家族の健康を願っている。",
+        "ko": "가족의 건강을 기원한다."
       }
     ],
     "audioText": "ねがう",
@@ -10124,7 +10237,7 @@
     "word": "望む",
     "reading": "のぞむ",
     "meanings": [
-      "바라다"
+      "바라다, 희망하다"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -10144,8 +10257,8 @@
     ],
     "examples": [
       {
-        "jp": "平和を望む。",
-        "ko": "평화를 바란다."
+        "jp": "早期の解決を望んでいる。",
+        "ko": "조속한 해결을 바라고 있다."
       }
     ],
     "audioText": "のぞむ",
@@ -10465,7 +10578,9 @@
     ],
     "relatedWordIds": [
       "v348",
-      "v349"
+      "v349",
+      "vx0043",
+      "vx0044"
     ],
     "examples": [
       {
@@ -10809,7 +10924,7 @@
     "word": "決まる",
     "reading": "きまる",
     "meanings": [
-      "정해지다"
+      "정해지다 (자동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -10840,7 +10955,7 @@
     "word": "決める",
     "reading": "きめる",
     "meanings": [
-      "정하다"
+      "정하다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 2,
@@ -10979,7 +11094,9 @@
       "濯"
     ],
     "relatedWordIds": [
-      "v371"
+      "v371",
+      "vx0001",
+      "vx0002"
     ],
     "examples": [
       {
@@ -11072,7 +11189,8 @@
     ],
     "relatedWordIds": [
       "v373",
-      "v374"
+      "v374",
+      "vx0026"
     ],
     "examples": [
       {
@@ -11158,7 +11276,10 @@
       "中",
       "止"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0033",
+      "vx0034"
+    ],
     "examples": [
       {
         "jp": "行事を中止する。",
@@ -11214,7 +11335,9 @@
     "kanji": [
       "迷"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0039"
+    ],
     "examples": [
       {
         "jp": "どちらにするか迷う。",
@@ -11300,7 +11423,8 @@
     ],
     "relatedWordIds": [
       "v384",
-      "v385"
+      "v385",
+      "vx0021"
     ],
     "examples": [
       {
@@ -11331,7 +11455,8 @@
     ],
     "relatedWordIds": [
       "v383",
-      "v385"
+      "v385",
+      "vx0021"
     ],
     "examples": [
       {
@@ -11362,7 +11487,8 @@
     ],
     "relatedWordIds": [
       "v383",
-      "v384"
+      "v384",
+      "vx0021"
     ],
     "examples": [
       {
@@ -11981,8 +12107,8 @@
     "relatedWordIds": [],
     "examples": [
       {
-        "jp": "条件を満たす。",
-        "ko": "조건을 충족한다."
+        "jp": "部屋を花で満たす。",
+        "ko": "방을 꽃으로 채운다."
       }
     ],
     "audioText": "みたす",
@@ -12009,8 +12135,8 @@
     "relatedWordIds": [],
     "examples": [
       {
-        "jp": "結果に満足する。",
-        "ko": "결과에 만족한다."
+        "jp": "満足のいく結果だった。",
+        "ko": "만족스러운 결과였다."
       }
     ],
     "audioText": "まんぞく",
@@ -12036,7 +12162,8 @@
     ],
     "relatedWordIds": [
       "v409",
-      "v410"
+      "v410",
+      "vx0051"
     ],
     "examples": [
       {
@@ -12130,7 +12257,8 @@
       "v981",
       "v982",
       "v983",
-      "v984"
+      "v984",
+      "vx0054"
     ],
     "examples": [
       {
@@ -12230,8 +12358,8 @@
       "potential": [],
       "negativePotential": [],
       "imperative": [
-        "適しろ",
-        "適せよ"
+        "適せよ",
+        "適しろ"
       ],
       "negative": [
         "適さない",
@@ -12247,12 +12375,16 @@
       ],
       "politeNegative": [
         "適しません",
-        "適さないです"
+        "適さないです",
+        "適しないです"
       ],
       "politeNegativePast": [
         "適しませんでした",
-        "適さなかったです"
-      ]
+        "適さなかったです",
+        "適しなかったです"
+      ],
+      "causative": [],
+      "passive": []
     }
   },
   {
@@ -12279,6 +12411,10 @@
       {
         "jp": "役割にふさわしい。",
         "ko": "역할에 적합하다."
+      },
+      {
+        "jp": "その場に相応しい服装を選ぶ。",
+        "ko": "그 자리에 어울리는 복장을 고른다."
       }
     ],
     "audioText": "ふさわしい",
@@ -12506,7 +12642,10 @@
       "場",
       "合"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0050",
+      "vx0051"
+    ],
     "examples": [
       {
         "jp": "雨の場合は中止する。",
@@ -13025,7 +13164,9 @@
       "数",
       "量"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0054"
+    ],
     "examples": [
       {
         "jp": "数量を確認する。",
@@ -13438,7 +13579,9 @@
       "合"
     ],
     "relatedWordIds": [
-      "v897"
+      "v897",
+      "vx0050",
+      "vx0051"
     ],
     "examples": [
       {
@@ -13599,7 +13742,9 @@
       "判",
       "断"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0030"
+    ],
     "examples": [
       {
         "jp": "自分で判断する。",
@@ -13627,7 +13772,9 @@
       "決",
       "断"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0030"
+    ],
     "examples": [
       {
         "jp": "大きな決断をする。",
@@ -14094,7 +14241,10 @@
       "思",
       "切"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0022",
+      "vx0029"
+    ],
     "examples": [
       {
         "jp": "思い切って申し込む。",
@@ -14267,7 +14417,8 @@
     ],
     "relatedWordIds": [
       "v482",
-      "v483"
+      "v483",
+      "vx0039"
     ],
     "examples": [
       {
@@ -14636,7 +14787,9 @@
       "発",
       "見"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0057"
+    ],
     "examples": [
       {
         "jp": "新しい事実を発見する。",
@@ -14664,7 +14817,9 @@
       "発",
       "明"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0057"
+    ],
     "examples": [
       {
         "jp": "便利な道具を発明する。",
@@ -14753,8 +14908,8 @@
     ],
     "examples": [
       {
-        "jp": "指示に従う。",
-        "ko": "지시에 따른다."
+        "jp": "上司から指示を受けた。",
+        "ko": "상사에게 지시를 받았다."
       }
     ],
     "audioText": "しじ",
@@ -14925,7 +15080,11 @@
       "教",
       "育"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0044",
+      "vx0045",
+      "vx0046"
+    ],
     "examples": [
       {
         "jp": "教育を受ける。",
@@ -14952,7 +15111,11 @@
     "kanji": [
       "教"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0044",
+      "vx0045",
+      "vx0046"
+    ],
     "examples": [
       {
         "jp": "日本語を教える。",
@@ -14967,7 +15130,7 @@
     "word": "教わる",
     "reading": "おそわる",
     "meanings": [
-      "배우다"
+      "가르침을 받다, 배우다"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -14979,11 +15142,16 @@
     "kanji": [
       "教"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "v510",
+      "vx0044",
+      "vx0045",
+      "vx0046"
+    ],
     "examples": [
       {
-        "jp": "先生に教わる。",
-        "ko": "선생님에게 배운다."
+        "jp": "祖母に料理の作り方を教わった。",
+        "ko": "할머니에게 요리하는 법을 배웠다."
       }
     ],
     "audioText": "おそわる",
@@ -14994,7 +15162,7 @@
     "word": "習う",
     "reading": "ならう",
     "meanings": [
-      "배우다"
+      "배우다, 익히다"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -15006,11 +15174,13 @@
     "kanji": [
       "習"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "v509"
+    ],
     "examples": [
       {
-        "jp": "ピアノを習う。",
-        "ko": "피아노를 배운다."
+        "jp": "週に一度ピアノを習っている。",
+        "ko": "일주일에 한 번 피아노를 배우고 있다."
       }
     ],
     "audioText": "ならう",
@@ -15274,6 +15444,7 @@
     "word": "自主的",
     "reading": "じしゅてき",
     "meanings": [
+      "자발적",
       "자주적"
     ],
     "partOfSpeech": "na",
@@ -15375,7 +15546,8 @@
       "退"
     ],
     "relatedWordIds": [
-      "v522"
+      "v522",
+      "vx0068"
     ],
     "examples": [
       {
@@ -15854,7 +16026,7 @@
     "word": "届ける",
     "reading": "とどける",
     "meanings": [
-      "전달하다"
+      "전달하다 (타동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 2,
@@ -16141,7 +16313,10 @@
       "書",
       "類"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0046",
+      "vx0047"
+    ],
     "examples": [
       {
         "jp": "書類をそろえる。",
@@ -16367,7 +16542,9 @@
     "kanji": [
       "断"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0030"
+    ],
     "examples": [
       {
         "jp": "断りを入れる。",
@@ -16609,7 +16786,8 @@
     "relatedWordIds": [
       "v564",
       "v566",
-      "v572"
+      "v572",
+      "vx0017"
     ],
     "examples": [
       {
@@ -17077,7 +17255,8 @@
       "間"
     ],
     "relatedWordIds": [
-      "v582"
+      "v582",
+      "vx0058"
     ],
     "examples": [
       {
@@ -17256,7 +17435,10 @@
       "締",
       "切"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0022",
+      "vx0029"
+    ],
     "examples": [
       {
         "jp": "締め切りに間に合う。",
@@ -17438,8 +17620,8 @@
     ],
     "examples": [
       {
-        "jp": "期間を延長する。",
-        "ko": "기간을 연장한다."
+        "jp": "締め切りの延長をお願いした。",
+        "ko": "마감 연장을 부탁했다."
       }
     ],
     "audioText": "えんちょう",
@@ -17495,7 +17677,11 @@
       "間",
       "合"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0050",
+      "vx0058",
+      "vx0182"
+    ],
     "examples": [
       {
         "jp": "電車に間に合う。",
@@ -17950,7 +18136,8 @@
     "relatedWordIds": [
       "v609",
       "v610",
-      "v612"
+      "v612",
+      "vx0030"
     ],
     "examples": [
       {
@@ -18042,7 +18229,10 @@
       "途",
       "切"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0022",
+      "vx0029"
+    ],
     "examples": [
       {
         "jp": "会話が途切れる。",
@@ -18157,7 +18347,9 @@
       "続",
       "的"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0030"
+    ],
     "examples": [
       {
         "jp": "断続的に雨が降る。",
@@ -18238,7 +18430,8 @@
       "験"
     ],
     "relatedWordIds": [
-      "v622"
+      "v622",
+      "vx0049"
     ],
     "examples": [
       {
@@ -18268,7 +18461,8 @@
       "験"
     ],
     "relatedWordIds": [
-      "v621"
+      "v621",
+      "vx0049"
     ],
     "examples": [
       {
@@ -18422,7 +18616,8 @@
     "relatedWordIds": [
       "v37",
       "v628",
-      "v629"
+      "v629",
+      "vx0026"
     ],
     "examples": [
       {
@@ -18453,7 +18648,8 @@
     "relatedWordIds": [
       "v37",
       "v627",
-      "v629"
+      "v629",
+      "vx0026"
     ],
     "examples": [
       {
@@ -18485,7 +18681,8 @@
     "relatedWordIds": [
       "v37",
       "v627",
-      "v628"
+      "v628",
+      "vx0026"
     ],
     "examples": [
       {
@@ -18549,7 +18746,8 @@
       "v172",
       "v630",
       "v632",
-      "v633"
+      "v633",
+      "vx0062"
     ],
     "examples": [
       {
@@ -18580,7 +18778,8 @@
     ],
     "relatedWordIds": [
       "v630",
-      "v631"
+      "v631",
+      "vx0062"
     ],
     "examples": [
       {
@@ -18700,7 +18899,8 @@
       "v1181",
       "v1182",
       "v230",
-      "v231"
+      "v231",
+      "vx0055"
     ],
     "examples": [
       {
@@ -18730,7 +18930,9 @@
       "念",
       "日"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0055"
+    ],
     "examples": [
       {
         "jp": "記念日を祝う。",
@@ -19067,7 +19269,9 @@
       "場"
     ],
     "relatedWordIds": [
-      "v647"
+      "v647",
+      "vx0024",
+      "vx0030"
     ],
     "examples": [
       {
@@ -19097,7 +19301,8 @@
       "生"
     ],
     "relatedWordIds": [
-      "v650"
+      "v650",
+      "vx0057"
     ],
     "examples": [
       {
@@ -19127,7 +19332,8 @@
       "声"
     ],
     "relatedWordIds": [
-      "v649"
+      "v649",
+      "vx0057"
     ],
     "examples": [
       {
@@ -19187,8 +19393,8 @@
     "relatedWordIds": [],
     "examples": [
       {
-        "jp": "事故を防ぐ。",
-        "ko": "사고를 막는다."
+        "jp": "交差点で事故が起きた。",
+        "ko": "교차로에서 사고가 발생했다."
       }
     ],
     "audioText": "じこ",
@@ -19670,7 +19876,9 @@
       "v662",
       "v663",
       "v666",
-      "v667"
+      "v667",
+      "vx0040",
+      "vx0052"
     ],
     "examples": [
       {
@@ -19760,7 +19968,8 @@
       "復"
     ],
     "relatedWordIds": [
-      "v672"
+      "v672",
+      "vx0023"
     ],
     "examples": [
       {
@@ -19790,7 +19999,8 @@
       "活"
     ],
     "relatedWordIds": [
-      "v671"
+      "v671",
+      "vx0023"
     ],
     "examples": [
       {
@@ -19971,8 +20181,8 @@
     ],
     "examples": [
       {
-        "jp": "効果が現れる。",
-        "ko": "효과가 나타난다."
+        "jp": "雲の間から月が現れた。",
+        "ko": "구름 사이로 달이 나타났다."
       }
     ],
     "audioText": "あらわれる",
@@ -20216,7 +20426,9 @@
       "手",
       "間"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0058"
+    ],
     "examples": [
       {
         "jp": "手間がかかる。",
@@ -20403,7 +20615,8 @@
     "relatedWordIds": [
       "v691",
       "v693",
-      "v694"
+      "v694",
+      "vx0026"
     ],
     "examples": [
       {
@@ -20523,7 +20736,10 @@
       "取",
       "入"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0053",
+      "vx0067"
+    ],
     "examples": [
       {
         "jp": "新しい方法を取り入れる。",
@@ -20953,8 +21169,8 @@
     ],
     "examples": [
       {
-        "jp": "資料を集める。",
-        "ko": "자료를 모은다."
+        "jp": "会議の資料を読んだ。",
+        "ko": "회의 자료를 읽었다."
       }
     ],
     "audioText": "しりょう",
@@ -20979,7 +21195,8 @@
       "料"
     ],
     "relatedWordIds": [
-      "v710"
+      "v710",
+      "vx0049"
     ],
     "examples": [
       {
@@ -21008,7 +21225,9 @@
       "数",
       "値"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0054"
+    ],
     "examples": [
       {
         "jp": "数値を比較する。",
@@ -21176,7 +21395,8 @@
     ],
     "relatedWordIds": [
       "v300",
-      "v701"
+      "v701",
+      "vx0019"
     ],
     "examples": [
       {
@@ -21829,6 +22049,11 @@
       "imperative": [
         "察しろ",
         "察せよ"
+      ],
+      "causative": [],
+      "passive": [
+        "察せられる",
+        "察される"
       ]
     }
   },
@@ -22041,7 +22266,8 @@
     "relatedWordIds": [
       "v741",
       "v742",
-      "v743"
+      "v743",
+      "vx0039"
     ],
     "examples": [
       {
@@ -22130,7 +22356,8 @@
       "隔"
     ],
     "relatedWordIds": [
-      "v749"
+      "v749",
+      "vx0058"
     ],
     "examples": [
       {
@@ -22296,7 +22523,9 @@
     "kanji": [
       "似"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0008"
+    ],
     "examples": [
       {
         "jp": "母に似ている。",
@@ -22324,7 +22553,9 @@
       "似",
       "合"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0050"
+    ],
     "examples": [
       {
         "jp": "その服はよく似合う。",
@@ -22530,7 +22761,9 @@
     ],
     "relatedWordIds": [
       "v765",
-      "v767"
+      "v767",
+      "vx0024",
+      "vx0030"
     ],
     "examples": [
       {
@@ -22736,7 +22969,9 @@
       "発",
       "表"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0057"
+    ],
     "examples": [
       {
         "jp": "結果を発表する。",
@@ -23408,7 +23643,8 @@
       "怪"
     ],
     "relatedWordIds": [
-      "v793"
+      "v793",
+      "vx0069"
     ],
     "examples": [
       {
@@ -23711,8 +23947,8 @@
     "relatedWordIds": [],
     "examples": [
       {
-        "jp": "意味を調べる。",
-        "ko": "의미를 조사한다."
+        "jp": "この言葉には二つの意味がある。",
+        "ko": "이 말에는 두 가지 의미가 있다."
       }
     ],
     "audioText": "いみ",
@@ -23737,7 +23973,8 @@
       "義"
     ],
     "relatedWordIds": [
-      "v806"
+      "v806",
+      "vx0041"
     ],
     "examples": [
       {
@@ -23767,7 +24004,8 @@
       "議"
     ],
     "relatedWordIds": [
-      "v805"
+      "v805",
+      "vx0042"
     ],
     "examples": [
       {
@@ -23899,7 +24137,8 @@
       "v807",
       "v808",
       "v809",
-      "v811"
+      "v811",
+      "vx0054"
     ],
     "examples": [
       {
@@ -23961,7 +24200,9 @@
       "定",
       "義"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0041"
+    ],
     "examples": [
       {
         "jp": "用語を定義する。",
@@ -23989,7 +24230,9 @@
       "用",
       "語"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0056"
+    ],
     "examples": [
       {
         "jp": "専門用語を学ぶ。",
@@ -24048,7 +24291,10 @@
       "所"
     ],
     "relatedWordIds": [
-      "v814"
+      "v814",
+      "vx0002",
+      "vx0015",
+      "vx0028"
     ],
     "examples": [
       {
@@ -24214,8 +24460,8 @@
     ],
     "examples": [
       {
-        "jp": "理解を深める。",
-        "ko": "이해를 깊게 한다."
+        "jp": "説明を聞いて理解できた。",
+        "ko": "설명을 듣고 이해할 수 있었다."
       }
     ],
     "audioText": "りかい",
@@ -24372,7 +24618,8 @@
       "v824",
       "v825",
       "v827",
-      "v828"
+      "v828",
+      "vx0042"
     ],
     "examples": [
       {
@@ -24523,7 +24770,10 @@
       "筋",
       "道"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0024",
+      "vx0030"
+    ],
     "examples": [
       {
         "jp": "筋道を立てて話す。",
@@ -24898,7 +25148,8 @@
     "relatedWordIds": [
       "v842",
       "v843",
-      "v845"
+      "v845",
+      "vx0037"
     ],
     "examples": [
       {
@@ -24961,7 +25212,8 @@
     ],
     "relatedWordIds": [
       "v847",
-      "v848"
+      "v848",
+      "vx0027"
     ],
     "examples": [
       {
@@ -24992,7 +25244,8 @@
     ],
     "relatedWordIds": [
       "v846",
-      "v848"
+      "v848",
+      "vx0027"
     ],
     "examples": [
       {
@@ -25023,7 +25276,8 @@
     ],
     "relatedWordIds": [
       "v846",
-      "v847"
+      "v847",
+      "vx0027"
     ],
     "examples": [
       {
@@ -25136,7 +25390,9 @@
       "特",
       "殊"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0027"
+    ],
     "examples": [
       {
         "jp": "特殊な技術を使う。",
@@ -25164,7 +25420,9 @@
       "独",
       "特"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0027"
+    ],
     "examples": [
       {
         "jp": "独特な味がする。",
@@ -25246,7 +25504,9 @@
     "kanji": [
       "単"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0056"
+    ],
     "examples": [
       {
         "jp": "単なる誤解だ。",
@@ -25275,7 +25535,8 @@
       "純"
     ],
     "relatedWordIds": [
-      "v858"
+      "v858",
+      "vx0056"
     ],
     "examples": [
       {
@@ -25365,7 +25626,9 @@
       "実",
       "物"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0037"
+    ],
     "examples": [
       {
         "jp": "実物を見て選ぶ。",
@@ -25515,7 +25778,9 @@
       "課",
       "題"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0048"
+    ],
     "examples": [
       {
         "jp": "課題に取り組む。",
@@ -25543,11 +25808,13 @@
       "問",
       "題"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0048"
+    ],
     "examples": [
       {
-        "jp": "問題を解決する。",
-        "ko": "문제를 해결한다."
+        "jp": "新しい問題が生じた。",
+        "ko": "새로운 문제가 생겼다."
       }
     ],
     "audioText": "もんだい",
@@ -25639,7 +25906,8 @@
       "行"
     ],
     "relatedWordIds": [
-      "v868"
+      "v868",
+      "vx0026"
     ],
     "examples": [
       {
@@ -25960,8 +26228,8 @@
     "relatedWordIds": [],
     "examples": [
       {
-        "jp": "課題に取り組む。",
-        "ko": "과제에 착수한다."
+        "jp": "研究に真剣に取り組む。",
+        "ko": "연구에 진지하게 임한다."
       }
     ],
     "audioText": "とりくむ",
@@ -26078,7 +26346,8 @@
     "relatedWordIds": [
       "v881",
       "v882",
-      "v898"
+      "v898",
+      "vx0050"
     ],
     "examples": [
       {
@@ -26848,7 +27117,10 @@
       "急",
       "激"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0026",
+      "vx0027"
+    ],
     "examples": [
       {
         "jp": "急激な変化が起きた。",
@@ -27113,7 +27385,9 @@
       "増"
     ],
     "relatedWordIds": [
-      "v917"
+      "v917",
+      "vx0026",
+      "vx0027"
     ],
     "examples": [
       {
@@ -27225,7 +27499,9 @@
       "界",
       "点"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0054"
+    ],
     "examples": [
       {
         "jp": "限界点に達する。",
@@ -27791,7 +28067,9 @@
     "kanji": [
       "特"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0027"
+    ],
     "examples": [
       {
         "jp": "特に問題はない。",
@@ -28078,7 +28356,9 @@
     "relatedWordIds": [
       "v952",
       "v953",
-      "v954"
+      "v954",
+      "vx0022",
+      "vx0029"
     ],
     "examples": [
       {
@@ -28250,7 +28530,9 @@
     "kanji": [
       "単"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0056"
+    ],
     "examples": [
       {
         "jp": "単に忘れただけだ。",
@@ -28752,7 +29034,10 @@
       "裏",
       "切"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0022",
+      "vx0029"
+    ],
     "examples": [
       {
         "jp": "信頼を裏切る。",
@@ -28956,7 +29241,10 @@
       "v411",
       "v982",
       "v983",
-      "v984"
+      "v984",
+      "vx0002",
+      "vx0015",
+      "vx0028"
     ],
     "examples": [
       {
@@ -28989,7 +29277,10 @@
       "v411",
       "v981",
       "v983",
-      "v984"
+      "v984",
+      "vx0002",
+      "vx0015",
+      "vx0028"
     ],
     "examples": [
       {
@@ -29022,7 +29313,8 @@
       "v411",
       "v981",
       "v982",
-      "v984"
+      "v984",
+      "vx0054"
     ],
     "examples": [
       {
@@ -29055,7 +29347,8 @@
       "v411",
       "v981",
       "v982",
-      "v983"
+      "v983",
+      "vx0054"
     ],
     "examples": [
       {
@@ -29316,7 +29609,9 @@
       "相",
       "違"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0058"
+    ],
     "examples": [
       {
         "jp": "相違点を探す。",
@@ -29399,7 +29694,9 @@
       "反",
       "発"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0057"
+    ],
     "examples": [
       {
         "jp": "住民が反発した。",
@@ -29606,7 +29903,8 @@
     "relatedWordIds": [
       "v1001",
       "v1002",
-      "v1004"
+      "v1004",
+      "vx0021"
     ],
     "examples": [
       {
@@ -29639,7 +29937,8 @@
     "relatedWordIds": [
       "v1001",
       "v1002",
-      "v1003"
+      "v1003",
+      "vx0021"
     ],
     "examples": [
       {
@@ -29757,7 +30056,8 @@
       "復"
     ],
     "relatedWordIds": [
-      "v1007"
+      "v1007",
+      "vx0023"
     ],
     "examples": [
       {
@@ -29786,7 +30086,9 @@
       "改",
       "造"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0021"
+    ],
     "examples": [
       {
         "jp": "車を改造する。",
@@ -29801,8 +30103,8 @@
     "word": "改装",
     "reading": "かいそう",
     "meanings": [
-      "개장",
-      "개조"
+      "리모델링",
+      "내장 개조"
     ],
     "partOfSpeech": "noun",
     "verbGroup": 0,
@@ -29817,12 +30119,13 @@
     ],
     "relatedWordIds": [
       "v1011",
-      "v1012"
+      "v1012",
+      "vx0021"
     ],
     "examples": [
       {
         "jp": "店を改装する。",
-        "ko": "가게를 개조한다."
+        "ko": "가게를 리모델링한다."
       }
     ],
     "audioText": "かいそう",
@@ -29895,7 +30198,8 @@
     "word": "改修",
     "reading": "かいしゅう",
     "meanings": [
-      "개수"
+      "보수",
+      "개보수"
     ],
     "partOfSpeech": "noun",
     "verbGroup": 0,
@@ -29908,11 +30212,13 @@
       "改",
       "修"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0021"
+    ],
     "examples": [
       {
         "jp": "建物を改修する。",
-        "ko": "건물을 개수한다."
+        "ko": "건물을 개보수한다."
       }
     ],
     "audioText": "かいしゅう",
@@ -29951,7 +30257,7 @@
     "word": "整える",
     "reading": "ととのえる",
     "meanings": [
-      "정돈하다",
+      "정돈하다 (타동사)",
       "갖추다"
     ],
     "partOfSpeech": "verb",
@@ -29981,7 +30287,7 @@
     "word": "整う",
     "reading": "ととのう",
     "meanings": [
-      "정돈되다",
+      "정돈되다 (자동사)",
       "갖춰지다"
     ],
     "partOfSpeech": "verb",
@@ -30069,7 +30375,7 @@
     "word": "直る",
     "reading": "なおる",
     "meanings": [
-      "고쳐지다"
+      "고쳐지다 (자동사)"
     ],
     "partOfSpeech": "verb",
     "verbGroup": 1,
@@ -30178,7 +30484,8 @@
       "v1021",
       "v1023",
       "v1024",
-      "v1025"
+      "v1025",
+      "vx0050"
     ],
     "examples": [
       {
@@ -30307,7 +30614,8 @@
       "合"
     ],
     "relatedWordIds": [
-      "v538"
+      "v538",
+      "vx0050"
     ],
     "examples": [
       {
@@ -30351,6 +30659,7 @@
     "word": "交渉",
     "reading": "こうしょう",
     "meanings": [
+      "협상",
       "교섭"
     ],
     "partOfSpeech": "noun",
@@ -30367,8 +30676,8 @@
     "relatedWordIds": [],
     "examples": [
       {
-        "jp": "価格を交渉する。",
-        "ko": "가격을 협상한다."
+        "jp": "価格交渉をする。",
+        "ko": "가격 협상을 한다."
       }
     ],
     "audioText": "こうしょう",
@@ -30503,7 +30812,10 @@
       "受",
       "入"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0053",
+      "vx0067"
+    ],
     "examples": [
       {
         "jp": "提案を受け入れる。",
@@ -30546,7 +30858,7 @@
     "word": "異論",
     "reading": "いろん",
     "meanings": [
-      "이론",
+      "이의",
       "다른 의견"
     ],
     "partOfSpeech": "noun",
@@ -30789,7 +31101,9 @@
       "行",
       "政"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0026"
+    ],
     "examples": [
       {
         "jp": "行政の支援を受ける。",
@@ -30873,7 +31187,9 @@
       "議",
       "会"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0042"
+    ],
     "examples": [
       {
         "jp": "議会で話し合う。",
@@ -30901,7 +31217,9 @@
       "選",
       "挙"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0137"
+    ],
     "examples": [
       {
         "jp": "選挙に参加する。",
@@ -31049,7 +31367,9 @@
       "団",
       "体"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0018"
+    ],
     "examples": [
       {
         "jp": "団体に所属する。",
@@ -31105,7 +31425,11 @@
       "所",
       "属"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0002",
+      "vx0015",
+      "vx0028"
+    ],
     "examples": [
       {
         "jp": "大学に所属している。",
@@ -31447,7 +31771,9 @@
       "物",
       "価"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0037"
+    ],
     "examples": [
       {
         "jp": "物価が上がる。",
@@ -31475,7 +31801,9 @@
       "価",
       "格"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0050"
+    ],
     "examples": [
       {
         "jp": "価格を比べる。",
@@ -31532,7 +31860,9 @@
       "入"
     ],
     "relatedWordIds": [
-      "v1070"
+      "v1070",
+      "vx0053",
+      "vx0067"
     ],
     "examples": [
       {
@@ -31624,7 +31954,9 @@
     ],
     "relatedWordIds": [
       "v1071",
-      "v1073"
+      "v1073",
+      "vx0053",
+      "vx0067"
     ],
     "examples": [
       {
@@ -31729,6 +32061,7 @@
     "word": "解約",
     "reading": "かいやく",
     "meanings": [
+      "계약 해지",
       "해약"
     ],
     "partOfSpeech": "noun",
@@ -31837,8 +32170,8 @@
     ],
     "examples": [
       {
-        "jp": "値引きを交渉する。",
-        "ko": "가격 할인을 협상한다."
+        "jp": "値引きを求める。",
+        "ko": "할인을 요구한다."
       }
     ],
     "audioText": "ねびき",
@@ -31863,7 +32196,10 @@
       "収",
       "書"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0046",
+      "vx0047"
+    ],
     "examples": [
       {
         "jp": "領収書を受け取る。",
@@ -32096,7 +32432,9 @@
       "発",
       "電"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0057"
+    ],
     "examples": [
       {
         "jp": "風力で発電する。",
@@ -32152,7 +32490,9 @@
       "清",
       "掃"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0011"
+    ],
     "examples": [
       {
         "jp": "道路を清掃する。",
@@ -32211,8 +32551,8 @@
     "relatedWordIds": [],
     "examples": [
       {
-        "jp": "災害に備える。",
-        "ko": "재해에 대비한다."
+        "jp": "災害で多くの家が壊れた。",
+        "ko": "재해로 많은 집이 파손되었다."
       }
     ],
     "audioText": "さいがい",
@@ -32305,7 +32645,7 @@
     "examples": [
       {
         "jp": "自分自身を知る。",
-        "ko": "자기 자신을 알다."
+        "ko": "자기 자신을 안다."
       }
     ],
     "audioText": "じしん",
@@ -32330,7 +32670,9 @@
       "学"
     ],
     "relatedWordIds": [
-      "v1097"
+      "v1097",
+      "vx0046",
+      "vx0053"
     ],
     "examples": [
       {
@@ -32360,7 +32702,8 @@
       "学"
     ],
     "relatedWordIds": [
-      "v1096"
+      "v1096",
+      "vx0053"
     ],
     "examples": [
       {
@@ -32417,7 +32760,9 @@
       "実",
       "験"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0049"
+    ],
     "examples": [
       {
         "jp": "実験を繰り返す。",
@@ -32445,7 +32790,9 @@
       "生",
       "物"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0037"
+    ],
     "examples": [
       {
         "jp": "海の生物を調べる。",
@@ -32480,7 +32827,7 @@
     "examples": [
       {
         "jp": "文化の違いを知る。",
-        "ko": "문화 차이를 알다."
+        "ko": "문화 차이를 안다."
       }
     ],
     "audioText": "ぶんか",
@@ -32537,7 +32884,8 @@
       "間"
     ],
     "relatedWordIds": [
-      "v1102"
+      "v1102",
+      "vx0058"
     ],
     "examples": [
       {
@@ -32568,7 +32916,9 @@
     ],
     "relatedWordIds": [
       "v1101",
-      "v1102"
+      "v1102",
+      "vx0059",
+      "vx0060"
     ],
     "examples": [
       {
@@ -32944,7 +33294,9 @@
       "名",
       "物"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0037"
+    ],
     "examples": [
       {
         "jp": "土地の名物を食べる。",
@@ -33028,7 +33380,11 @@
       "宗",
       "教"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0044",
+      "vx0045",
+      "vx0046"
+    ],
     "examples": [
       {
         "jp": "宗教について学ぶ。",
@@ -33712,7 +34068,8 @@
     ],
     "relatedWordIds": [
       "v1141",
-      "v1142"
+      "v1142",
+      "vx0002"
     ],
     "examples": [
       {
@@ -33918,7 +34275,9 @@
       "冷",
       "静"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0016"
+    ],
     "examples": [
       {
         "jp": "冷静に考える。",
@@ -34171,8 +34530,8 @@
     "relatedWordIds": [],
     "examples": [
       {
-        "jp": "態度を改める。",
-        "ko": "태도를 고친다."
+        "jp": "彼の態度が変わった。",
+        "ko": "그의 태도가 바뀌었다."
       }
     ],
     "audioText": "たいど",
@@ -34361,7 +34720,8 @@
       "v1161",
       "v1162",
       "v1163",
-      "v1164"
+      "v1164",
+      "vx0019"
     ],
     "examples": [
       {
@@ -34490,7 +34850,9 @@
     "relatedWordIds": [
       "v1166",
       "v1167",
-      "v1168"
+      "v1168",
+      "vx0033",
+      "vx0034"
     ],
     "examples": [
       {
@@ -34850,7 +35212,8 @@
       "v1182",
       "v230",
       "v231",
-      "v636"
+      "v636",
+      "vx0055"
     ],
     "examples": [
       {
@@ -34884,7 +35247,8 @@
       "v1181",
       "v230",
       "v231",
-      "v636"
+      "v636",
+      "vx0055"
     ],
     "examples": [
       {
@@ -34913,7 +35277,9 @@
       "日",
       "記"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0055"
+    ],
     "examples": [
       {
         "jp": "日記をつける。",
@@ -35172,7 +35538,8 @@
     ],
     "relatedWordIds": [
       "v511",
-      "v90"
+      "v90",
+      "vx0039"
     ],
     "examples": [
       {
@@ -35507,9 +35874,7 @@
         "おっしゃいませんでした"
       ],
       "politeVolitional": [],
-      "imperative": [
-        "おっしゃい"
-      ],
+      "imperative": [],
       "potential": [],
       "negativePotential": [],
       "passive": [],
@@ -35599,7 +35964,10 @@
       "potential": [],
       "negativePotential": [],
       "passive": [],
-      "causative": []
+      "causative": [],
+      "imperative": [],
+      "politeVolitional": [],
+      "volitional": []
     }
   },
   {
@@ -35633,7 +36001,10 @@
       "potential": [],
       "negativePotential": [],
       "passive": [],
-      "causative": []
+      "causative": [],
+      "imperative": [],
+      "politeVolitional": [],
+      "volitional": []
     }
   },
   {
@@ -35716,7 +36087,10 @@
       "potential": [],
       "negativePotential": [],
       "passive": [],
-      "causative": []
+      "causative": [],
+      "imperative": [],
+      "politeVolitional": [],
+      "volitional": []
     }
   },
   {
@@ -35748,7 +36122,10 @@
       "potential": [],
       "negativePotential": [],
       "passive": [],
-      "causative": []
+      "causative": [],
+      "imperative": [],
+      "politeVolitional": [],
+      "volitional": []
     }
   },
   {
@@ -35781,7 +36158,10 @@
       "potential": [],
       "negativePotential": [],
       "passive": [],
-      "causative": []
+      "causative": [],
+      "imperative": [],
+      "politeVolitional": [],
+      "volitional": []
     }
   },
   {
@@ -35869,7 +36249,10 @@
       "potential": [],
       "negativePotential": [],
       "passive": [],
-      "causative": []
+      "causative": [],
+      "imperative": [],
+      "politeVolitional": [],
+      "volitional": []
     }
   },
   {
@@ -35978,7 +36361,9 @@
       "敬",
       "語"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0056"
+    ],
     "examples": [
       {
         "jp": "敬語を使う。",
@@ -36547,7 +36932,10 @@
       "恐",
       "入"
     ],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0053",
+      "vx0067"
+    ],
     "examples": [
       {
         "jp": "恐れ入りますが、お名前をお願いします。",
@@ -37216,7 +37604,9 @@
       "문맥과 문장 연결"
     ],
     "kanji": [],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0169"
+    ],
     "examples": [
       {
         "jp": "急いだ。ところが間に合わなかった。",
@@ -37241,7 +37631,9 @@
       "문맥과 문장 연결"
     ],
     "kanji": [],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0170"
+    ],
     "examples": [
       {
         "jp": "雨だ。したがって試合は中止だ。",
@@ -37266,7 +37658,9 @@
       "문맥과 문장 연결"
     ],
     "kanji": [],
-    "relatedWordIds": [],
+    "relatedWordIds": [
+      "vx0171"
+    ],
     "examples": [
       {
         "jp": "安い。しかも丈夫だ。",
@@ -37624,7 +38018,8 @@
     "kanji": [],
     "relatedWordIds": [
       "v1278",
-      "v139"
+      "v139",
+      "vx0154"
     ],
     "examples": [
       {
@@ -37652,7 +38047,8 @@
     "kanji": [],
     "relatedWordIds": [
       "v1277",
-      "v139"
+      "v139",
+      "vx0154"
     ],
     "examples": [
       {
@@ -37711,6 +38107,8077 @@
       }
     ],
     "audioText": "せいぜい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0001",
+    "word": "洗う",
+    "reading": "あらう",
+    "meanings": [
+      "씻다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "洗"
+    ],
+    "relatedWordIds": [
+      "v372",
+      "vx0002"
+    ],
+    "examples": [
+      {
+        "jp": "手を洗う。",
+        "ko": "손을 씻는다."
+      }
+    ],
+    "audioText": "あらう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0002",
+    "word": "洗面所",
+    "reading": "せんめんじょ",
+    "meanings": [
+      "세면실"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "洗",
+      "面",
+      "所"
+    ],
+    "relatedWordIds": [
+      "v181",
+      "v372",
+      "v815",
+      "v981",
+      "v982",
+      "v1054",
+      "v1143",
+      "vx0001",
+      "vx0015",
+      "vx0028"
+    ],
+    "examples": [
+      {
+        "jp": "洗面所で顔を洗う。",
+        "ko": "세면실에서 세수한다."
+      }
+    ],
+    "audioText": "せんめんじょ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0003",
+    "word": "浴びる",
+    "reading": "あびる",
+    "meanings": [
+      "(물·빛 등을) 온몸에 받다, 뒤집어쓰다",
+      "(샤워를) 하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "浴"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "シャワーを浴びる。",
+        "ko": "샤워한다."
+      },
+      {
+        "jp": "朝日を浴びながら散歩した。",
+        "ko": "아침 햇살을 받으며 산책했다."
+      },
+      {
+        "jp": "批判を浴びる。",
+        "ko": "비판을 받는다."
+      }
+    ],
+    "audioText": "あびる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0004",
+    "word": "沸く",
+    "reading": "わく",
+    "meanings": [
+      "끓다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "沸"
+    ],
+    "relatedWordIds": [
+      "vx0005"
+    ],
+    "examples": [
+      {
+        "jp": "お湯が沸いた。",
+        "ko": "물이 끓었다."
+      }
+    ],
+    "audioText": "わく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0005",
+    "word": "沸かす",
+    "reading": "わかす",
+    "meanings": [
+      "끓이다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "沸"
+    ],
+    "relatedWordIds": [
+      "vx0004"
+    ],
+    "examples": [
+      {
+        "jp": "お湯を沸かす。",
+        "ko": "물을 끓인다."
+      }
+    ],
+    "audioText": "わかす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0006",
+    "word": "炊く",
+    "reading": "たく",
+    "meanings": [
+      "밥을 짓다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "炊"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "ご飯を炊く。",
+        "ko": "밥을 짓는다."
+      }
+    ],
+    "audioText": "たく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0007",
+    "word": "焼く",
+    "reading": "やく",
+    "meanings": [
+      "굽다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "焼"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "魚を焼く。",
+        "ko": "생선을 굽는다."
+      }
+    ],
+    "audioText": "やく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0008",
+    "word": "煮る",
+    "reading": "にる",
+    "meanings": [
+      "삶다",
+      "끓여 익히다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "煮"
+    ],
+    "relatedWordIds": [
+      "v756"
+    ],
+    "examples": [
+      {
+        "jp": "野菜を煮る。",
+        "ko": "채소를 삶는다."
+      }
+    ],
+    "audioText": "にる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0009",
+    "word": "干す",
+    "reading": "ほす",
+    "meanings": [
+      "널어 말리다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "干"
+    ],
+    "relatedWordIds": [
+      "vx0018"
+    ],
+    "examples": [
+      {
+        "jp": "洗濯物を干す。",
+        "ko": "빨래를 넌다."
+      }
+    ],
+    "audioText": "ほす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0010",
+    "word": "畳む",
+    "reading": "たたむ",
+    "meanings": [
+      "접다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "畳"
+    ],
+    "relatedWordIds": [
+      "vx0104"
+    ],
+    "examples": [
+      {
+        "jp": "服を畳む。",
+        "ko": "옷을 접는다."
+      }
+    ],
+    "audioText": "たたむ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0011",
+    "word": "掃く",
+    "reading": "はく",
+    "meanings": [
+      "쓸다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "掃"
+    ],
+    "relatedWordIds": [
+      "vx0012",
+      "vx0078",
+      "v1090"
+    ],
+    "examples": [
+      {
+        "jp": "庭を掃く。",
+        "ko": "마당을 빗자루로 쓸어 청소한다."
+      }
+    ],
+    "audioText": "はく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0012",
+    "word": "履く",
+    "reading": "はく",
+    "meanings": [
+      "(신발·양말을) 신다",
+      "(바지·치마를) 입다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "履"
+    ],
+    "relatedWordIds": [
+      "vx0011",
+      "vx0078"
+    ],
+    "examples": [
+      {
+        "jp": "靴を履く。",
+        "ko": "신발을 신는다."
+      },
+      {
+        "jp": "黒いズボンを履く。",
+        "ko": "검은 바지를 입는다."
+      }
+    ],
+    "audioText": "はく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0013",
+    "word": "拭く",
+    "reading": "ふく",
+    "meanings": [
+      "닦다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "拭"
+    ],
+    "relatedWordIds": [
+      "vx0014"
+    ],
+    "examples": [
+      {
+        "jp": "机を拭く。",
+        "ko": "책상을 닦는다."
+      }
+    ],
+    "audioText": "ふく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0014",
+    "word": "吹く",
+    "reading": "ふく",
+    "meanings": [
+      "불다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "吹"
+    ],
+    "relatedWordIds": [
+      "vx0013"
+    ],
+    "examples": [
+      {
+        "jp": "強い風が吹く。",
+        "ko": "강한 바람이 분다."
+      }
+    ],
+    "audioText": "ふく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0015",
+    "word": "台所",
+    "reading": "だいどころ",
+    "meanings": [
+      "부엌"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "台",
+      "所"
+    ],
+    "relatedWordIds": [
+      "v815",
+      "v981",
+      "v982",
+      "v1054",
+      "vx0002",
+      "vx0028"
+    ],
+    "examples": [
+      {
+        "jp": "台所で料理をする。",
+        "ko": "부엌에서 요리한다."
+      }
+    ],
+    "audioText": "だいどころ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0016",
+    "word": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "meanings": [
+      "냉장고"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "冷",
+      "蔵",
+      "庫"
+    ],
+    "relatedWordIds": [
+      "v50",
+      "v156",
+      "v157",
+      "v1150"
+    ],
+    "examples": [
+      {
+        "jp": "牛乳を冷蔵庫に入れる。",
+        "ko": "우유를 냉장고에 넣는다."
+      }
+    ],
+    "audioText": "れいぞうこ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0017",
+    "word": "家具",
+    "reading": "かぐ",
+    "meanings": [
+      "가구"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "家",
+      "具"
+    ],
+    "relatedWordIds": [
+      "v77",
+      "v565"
+    ],
+    "examples": [
+      {
+        "jp": "新しい家具を買った。",
+        "ko": "새 가구를 샀다."
+      }
+    ],
+    "audioText": "かぐ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0018",
+    "word": "布団",
+    "reading": "ふとん",
+    "meanings": [
+      "이불",
+      "침구"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "布",
+      "団"
+    ],
+    "relatedWordIds": [
+      "vx0009",
+      "v1052"
+    ],
+    "examples": [
+      {
+        "jp": "布団を干す。",
+        "ko": "이불을 널어 말린다."
+      }
+    ],
+    "audioText": "ふとん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0019",
+    "word": "片付く",
+    "reading": "かたづく",
+    "meanings": [
+      "정리되다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "생활·가사"
+    ],
+    "kanji": [
+      "片",
+      "付"
+    ],
+    "relatedWordIds": [
+      "v130",
+      "v105",
+      "v106",
+      "v178",
+      "v185",
+      "v718",
+      "v1165",
+      "vx0024"
+    ],
+    "examples": [
+      {
+        "jp": "部屋が片付いた。",
+        "ko": "방이 정리되었다."
+      }
+    ],
+    "audioText": "かたづく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0020",
+    "word": "駅",
+    "reading": "えき",
+    "meanings": [
+      "역"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "駅"
+    ],
+    "relatedWordIds": [
+      "vx0025"
+    ],
+    "examples": [
+      {
+        "jp": "駅で友達を待つ。",
+        "ko": "역에서 친구를 기다린다."
+      }
+    ],
+    "audioText": "えき",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0021",
+    "word": "改札",
+    "reading": "かいさつ",
+    "meanings": [
+      "개찰, 승차권 검사",
+      "개찰구(일상적 표현)"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "改",
+      "札"
+    ],
+    "relatedWordIds": [
+      "v383",
+      "v384",
+      "v385",
+      "v1003",
+      "v1004",
+      "v1009",
+      "v1010",
+      "v1013"
+    ],
+    "examples": [
+      {
+        "jp": "改札の前で会おう。",
+        "ko": "개찰구 앞에서 만나자."
+      }
+    ],
+    "audioText": "かいさつ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0022",
+    "word": "切符",
+    "reading": "きっぷ",
+    "meanings": [
+      "표",
+      "승차권"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "切",
+      "符"
+    ],
+    "relatedWordIds": [
+      "v5",
+      "v75",
+      "v478",
+      "v587",
+      "v614",
+      "v951",
+      "v974",
+      "vx0029"
+    ],
+    "examples": [
+      {
+        "jp": "切符を買う。",
+        "ko": "승차권을 산다."
+      }
+    ],
+    "audioText": "きっぷ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0023",
+    "word": "往復",
+    "reading": "おうふく",
+    "meanings": [
+      "왕복"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "往",
+      "復"
+    ],
+    "relatedWordIds": [
+      "vx0024",
+      "v127",
+      "v671",
+      "v672",
+      "v1008"
+    ],
+    "examples": [
+      {
+        "jp": "往復の切符を買った。",
+        "ko": "왕복 승차권을 샀다."
+      }
+    ],
+    "audioText": "おうふく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0024",
+    "word": "片道",
+    "reading": "かたみち",
+    "meanings": [
+      "편도"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "片",
+      "道"
+    ],
+    "relatedWordIds": [
+      "vx0023",
+      "v130",
+      "v187",
+      "v648",
+      "v764",
+      "v831",
+      "vx0019",
+      "vx0030"
+    ],
+    "examples": [
+      {
+        "jp": "片道で二時間かかる。",
+        "ko": "편도로 두 시간이 걸린다."
+      }
+    ],
+    "audioText": "かたみち",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0025",
+    "word": "各駅停車",
+    "reading": "かくえきていしゃ",
+    "meanings": [
+      "각 역 정차 열차"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "各",
+      "駅",
+      "停",
+      "車"
+    ],
+    "relatedWordIds": [
+      "vx0027",
+      "vx0026",
+      "vx0020",
+      "vx0028",
+      "vx0066"
+    ],
+    "examples": [
+      {
+        "jp": "各駅停車に乗る。",
+        "ko": "각 역 정차 열차를 탄다."
+      }
+    ],
+    "audioText": "かくえきていしゃ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0026",
+    "word": "急行",
+    "reading": "きゅうこう",
+    "meanings": [
+      "급행"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "急",
+      "行"
+    ],
+    "relatedWordIds": [
+      "vx0025",
+      "vx0027",
+      "v25",
+      "v37",
+      "v375",
+      "v627",
+      "v628",
+      "v629",
+      "v692",
+      "v869",
+      "v909",
+      "v918",
+      "v1043"
+    ],
+    "examples": [
+      {
+        "jp": "急行に乗り換える。",
+        "ko": "급행으로 갈아탄다."
+      }
+    ],
+    "audioText": "きゅうこう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0027",
+    "word": "特急",
+    "reading": "とっきゅう",
+    "meanings": [
+      "특급"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "特",
+      "急"
+    ],
+    "relatedWordIds": [
+      "vx0025",
+      "vx0026",
+      "v25",
+      "v846",
+      "v847",
+      "v848",
+      "v852",
+      "v853",
+      "v909",
+      "v918",
+      "v941"
+    ],
+    "examples": [
+      {
+        "jp": "特急で京都へ行く。",
+        "ko": "특급으로 교토에 간다."
+      }
+    ],
+    "audioText": "とっきゅう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0028",
+    "word": "停留所",
+    "reading": "ていりゅうじょ",
+    "meanings": [
+      "정류장"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "停",
+      "留",
+      "所"
+    ],
+    "relatedWordIds": [
+      "v815",
+      "v981",
+      "v982",
+      "v1054",
+      "vx0002",
+      "vx0015",
+      "vx0025"
+    ],
+    "examples": [
+      {
+        "jp": "バスの停留所を探す。",
+        "ko": "버스 정류장을 찾는다."
+      }
+    ],
+    "audioText": "ていりゅうじょ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0029",
+    "word": "踏切",
+    "reading": "ふみきり",
+    "meanings": [
+      "철도 건널목"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "踏",
+      "切"
+    ],
+    "relatedWordIds": [
+      "v5",
+      "v75",
+      "v478",
+      "v587",
+      "v614",
+      "v951",
+      "v974",
+      "vx0022"
+    ],
+    "examples": [
+      {
+        "jp": "踏切の前で止まる。",
+        "ko": "철도 건널목 앞에서 멈춘다."
+      }
+    ],
+    "audioText": "ふみきり",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0030",
+    "word": "横断歩道",
+    "reading": "おうだんほどう",
+    "meanings": [
+      "횡단보도"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "横",
+      "断",
+      "歩",
+      "道"
+    ],
+    "relatedWordIds": [
+      "v180",
+      "v187",
+      "v306",
+      "v461",
+      "v462",
+      "v557",
+      "v611",
+      "v618",
+      "v648",
+      "v764",
+      "v831",
+      "vx0024"
+    ],
+    "examples": [
+      {
+        "jp": "横断歩道を渡る。",
+        "ko": "횡단보도를 건넌다."
+      }
+    ],
+    "audioText": "おうだんほどう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0031",
+    "word": "曲がる",
+    "reading": "まがる",
+    "meanings": [
+      "방향을 틀다",
+      "구부러지다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "曲"
+    ],
+    "relatedWordIds": [
+      "vx0032"
+    ],
+    "examples": [
+      {
+        "jp": "角を右に曲がる。",
+        "ko": "모퉁이에서 오른쪽으로 돈다."
+      },
+      {
+        "jp": "針金が曲がっている。",
+        "ko": "철사가 구부러져 있다."
+      }
+    ],
+    "audioText": "まがる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0032",
+    "word": "曲げる",
+    "reading": "まげる",
+    "meanings": [
+      "구부리다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "曲"
+    ],
+    "relatedWordIds": [
+      "vx0031"
+    ],
+    "examples": [
+      {
+        "jp": "膝を曲げる。",
+        "ko": "무릎을 구부린다."
+      }
+    ],
+    "audioText": "まげる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0033",
+    "word": "止まる",
+    "reading": "とまる",
+    "meanings": [
+      "멈추다, 정지하다 (자동사)"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "止"
+    ],
+    "relatedWordIds": [
+      "vx0034",
+      "vx0035",
+      "v282",
+      "v378",
+      "v1169"
+    ],
+    "examples": [
+      {
+        "jp": "バスが止まった。",
+        "ko": "버스가 멈췄다."
+      }
+    ],
+    "audioText": "とまる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0034",
+    "word": "止める",
+    "reading": "とめる",
+    "meanings": [
+      "멈추게 하다, 세우다 (타동사)"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "止"
+    ],
+    "relatedWordIds": [
+      "vx0033",
+      "v282",
+      "v378",
+      "v1169"
+    ],
+    "examples": [
+      {
+        "jp": "車を止める。",
+        "ko": "차를 세운다."
+      }
+    ],
+    "audioText": "とめる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0035",
+    "word": "泊まる",
+    "reading": "とまる",
+    "meanings": [
+      "숙박하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "泊"
+    ],
+    "relatedWordIds": [
+      "vx0033",
+      "vx0036"
+    ],
+    "examples": [
+      {
+        "jp": "ホテルに泊まる。",
+        "ko": "호텔에 묵는다."
+      }
+    ],
+    "audioText": "とまる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0036",
+    "word": "宿泊",
+    "reading": "しゅくはく",
+    "meanings": [
+      "숙박"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "宿",
+      "泊"
+    ],
+    "relatedWordIds": [
+      "vx0035",
+      "vx0048"
+    ],
+    "examples": [
+      {
+        "jp": "宿泊の予約をする。",
+        "ko": "숙박 예약을 한다."
+      }
+    ],
+    "audioText": "しゅくはく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0037",
+    "word": "荷物",
+    "reading": "にもつ",
+    "meanings": [
+      "짐"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "荷",
+      "物"
+    ],
+    "relatedWordIds": [
+      "v844",
+      "v860",
+      "v1066",
+      "v1100",
+      "v1117"
+    ],
+    "examples": [
+      {
+        "jp": "荷物を預ける。",
+        "ko": "짐을 맡긴다."
+      }
+    ],
+    "audioText": "にもつ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0038",
+    "word": "土産",
+    "reading": "みやげ",
+    "meanings": [
+      "여행지에서 사 오는 선물, 기념품"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "土",
+      "産"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "家族に土産を買う。",
+        "ko": "가족에게 줄 기념품을 산다."
+      },
+      {
+        "jp": "出張のお土産を同僚に渡した。",
+        "ko": "출장 기념 선물을 동료에게 건넸다."
+      }
+    ],
+    "audioText": "みやげ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0039",
+    "word": "迷子",
+    "reading": "まいご",
+    "meanings": [
+      "미아",
+      "길을 잃은 사람"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "이동·여행"
+    ],
+    "kanji": [
+      "迷",
+      "子"
+    ],
+    "relatedWordIds": [
+      "v380",
+      "v484",
+      "v747",
+      "v1192"
+    ],
+    "examples": [
+      {
+        "jp": "子供が迷子になった。",
+        "ko": "아이가 길을 잃었다."
+      }
+    ],
+    "audioText": "まいご",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0040",
+    "word": "授業",
+    "reading": "じゅぎょう",
+    "meanings": [
+      "수업"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "授",
+      "業"
+    ],
+    "relatedWordIds": [
+      "v268",
+      "v668",
+      "vx0052"
+    ],
+    "examples": [
+      {
+        "jp": "授業に出る。",
+        "ko": "수업에 참석한다."
+      }
+    ],
+    "audioText": "じゅぎょう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0041",
+    "word": "講義",
+    "reading": "こうぎ",
+    "meanings": [
+      "강의"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "講",
+      "義"
+    ],
+    "relatedWordIds": [
+      "vx0042",
+      "v263",
+      "v805",
+      "v812",
+      "vx0043"
+    ],
+    "examples": [
+      {
+        "jp": "大学で講義を受ける。",
+        "ko": "대학에서 강의를 듣는다."
+      }
+    ],
+    "audioText": "こうぎ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0042",
+    "word": "抗議",
+    "reading": "こうぎ",
+    "meanings": [
+      "항의"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "抗",
+      "議"
+    ],
+    "relatedWordIds": [
+      "vx0041",
+      "v806",
+      "v826",
+      "v1046"
+    ],
+    "examples": [
+      {
+        "jp": "決定に抗議する。",
+        "ko": "결정에 항의한다."
+      }
+    ],
+    "audioText": "こうぎ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0043",
+    "word": "講師",
+    "reading": "こうし",
+    "meanings": [
+      "강사"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "講",
+      "師"
+    ],
+    "relatedWordIds": [
+      "v355",
+      "vx0044",
+      "vx0041"
+    ],
+    "examples": [
+      {
+        "jp": "日本語の講師になる。",
+        "ko": "일본어 강사가 된다."
+      }
+    ],
+    "audioText": "こうし",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0044",
+    "word": "教師",
+    "reading": "きょうし",
+    "meanings": [
+      "교사"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "教",
+      "師"
+    ],
+    "relatedWordIds": [
+      "vx0045",
+      "vx0043",
+      "v355",
+      "v507",
+      "v508",
+      "v509",
+      "v1120",
+      "vx0046"
+    ],
+    "examples": [
+      {
+        "jp": "教師として働く。",
+        "ko": "교사로 일한다."
+      }
+    ],
+    "audioText": "きょうし",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0045",
+    "word": "教室",
+    "reading": "きょうしつ",
+    "meanings": [
+      "교실"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "教",
+      "室"
+    ],
+    "relatedWordIds": [
+      "vx0044",
+      "v507",
+      "v508",
+      "v509",
+      "v1120",
+      "vx0046"
+    ],
+    "examples": [
+      {
+        "jp": "教室に入る。",
+        "ko": "교실에 들어간다."
+      }
+    ],
+    "audioText": "きょうしつ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0046",
+    "word": "教科書",
+    "reading": "きょうかしょ",
+    "meanings": [
+      "교과서"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "教",
+      "科",
+      "書"
+    ],
+    "relatedWordIds": [
+      "v23",
+      "v507",
+      "v508",
+      "v509",
+      "v549",
+      "v1080",
+      "v1096",
+      "v1120",
+      "vx0044",
+      "vx0045",
+      "vx0047"
+    ],
+    "examples": [
+      {
+        "jp": "教科書を開く。",
+        "ko": "교과서를 펼친다."
+      }
+    ],
+    "audioText": "きょうかしょ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0047",
+    "word": "辞書",
+    "reading": "じしょ",
+    "meanings": [
+      "사전"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "辞",
+      "書"
+    ],
+    "relatedWordIds": [
+      "v23",
+      "v549",
+      "v1080",
+      "vx0046"
+    ],
+    "examples": [
+      {
+        "jp": "辞書で意味を調べる。",
+        "ko": "사전에서 뜻을 찾아본다."
+      }
+    ],
+    "audioText": "じしょ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0048",
+    "word": "宿題",
+    "reading": "しゅくだい",
+    "meanings": [
+      "숙제"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "宿",
+      "題"
+    ],
+    "relatedWordIds": [
+      "v865",
+      "v866",
+      "vx0036"
+    ],
+    "examples": [
+      {
+        "jp": "宿題を忘れた。",
+        "ko": "숙제를 잊었다."
+      }
+    ],
+    "audioText": "しゅくだい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0049",
+    "word": "試験",
+    "reading": "しけん",
+    "meanings": [
+      "시험"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "試",
+      "験"
+    ],
+    "relatedWordIds": [
+      "v129",
+      "v621",
+      "v622",
+      "v711",
+      "v1099"
+    ],
+    "examples": [
+      {
+        "jp": "来月試験を受ける。",
+        "ko": "다음 달 시험을 본다."
+      }
+    ],
+    "audioText": "しけん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0050",
+    "word": "合格",
+    "reading": "ごうかく",
+    "meanings": [
+      "합격"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "合",
+      "格"
+    ],
+    "relatedWordIds": [
+      "vx0051",
+      "v22",
+      "v74",
+      "v178",
+      "v330",
+      "v423",
+      "v455",
+      "v595",
+      "v757",
+      "v883",
+      "v1022",
+      "v1026",
+      "v1067"
+    ],
+    "examples": [
+      {
+        "jp": "試験に合格した。",
+        "ko": "시험에 합격했다."
+      }
+    ],
+    "audioText": "ごうかく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0051",
+    "word": "不合格",
+    "reading": "ふごうかく",
+    "meanings": [
+      "불합격"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "不",
+      "合",
+      "格"
+    ],
+    "relatedWordIds": [
+      "vx0050",
+      "v22",
+      "v72",
+      "v74",
+      "v178",
+      "v212",
+      "v260",
+      "v294",
+      "v297",
+      "v330",
+      "v408",
+      "v423",
+      "v455"
+    ],
+    "examples": [
+      {
+        "jp": "残念ながら不合格だった。",
+        "ko": "안타깝게도 불합격이었다."
+      }
+    ],
+    "audioText": "ふごうかく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0052",
+    "word": "卒業",
+    "reading": "そつぎょう",
+    "meanings": [
+      "졸업"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "卒",
+      "業"
+    ],
+    "relatedWordIds": [
+      "vx0053",
+      "v268",
+      "v668",
+      "vx0040"
+    ],
+    "examples": [
+      {
+        "jp": "大学を卒業する。",
+        "ko": "대학을 졸업한다."
+      }
+    ],
+    "audioText": "そつぎょう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0053",
+    "word": "入学",
+    "reading": "にゅうがく",
+    "meanings": [
+      "입학"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "入",
+      "学"
+    ],
+    "relatedWordIds": [
+      "vx0052",
+      "v3",
+      "v4",
+      "v92",
+      "v696",
+      "v1033",
+      "v1069",
+      "v1072",
+      "v1096",
+      "v1097",
+      "v1236",
+      "vx0067"
+    ],
+    "examples": [
+      {
+        "jp": "四月に入学する。",
+        "ko": "4월에 입학한다."
+      }
+    ],
+    "audioText": "にゅうがく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0054",
+    "word": "点数",
+    "reading": "てんすう",
+    "meanings": [
+      "점수"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "点",
+      "数"
+    ],
+    "relatedWordIds": [
+      "v191",
+      "v411",
+      "v441",
+      "v712",
+      "v810",
+      "v922",
+      "v983",
+      "v984"
+    ],
+    "examples": [
+      {
+        "jp": "試験の点数が上がった。",
+        "ko": "시험 점수가 올랐다."
+      }
+    ],
+    "audioText": "てんすう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0055",
+    "word": "暗記",
+    "reading": "あんき",
+    "meanings": [
+      "암기"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "暗",
+      "記"
+    ],
+    "relatedWordIds": [
+      "v229",
+      "v230",
+      "v231",
+      "v232",
+      "v636",
+      "v637",
+      "v1181",
+      "v1182",
+      "v1183"
+    ],
+    "examples": [
+      {
+        "jp": "単語を暗記する。",
+        "ko": "단어를 암기한다."
+      }
+    ],
+    "audioText": "あんき",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0056",
+    "word": "単語",
+    "reading": "たんご",
+    "meanings": [
+      "단어"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "単",
+      "語"
+    ],
+    "relatedWordIds": [
+      "v813",
+      "v856",
+      "v857",
+      "v957",
+      "v1216"
+    ],
+    "examples": [
+      {
+        "jp": "新しい単語を覚える。",
+        "ko": "새 단어를 외운다."
+      }
+    ],
+    "audioText": "たんご",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0057",
+    "word": "発音する",
+    "reading": "はつおんする",
+    "meanings": [
+      "발음하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 3,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "発",
+      "音"
+    ],
+    "relatedWordIds": [
+      "v235",
+      "v234",
+      "v497",
+      "v498",
+      "v649",
+      "v650",
+      "v771",
+      "v996",
+      "v1088"
+    ],
+    "examples": [
+      {
+        "jp": "ゆっくり発音する。",
+        "ko": "천천히 발음한다."
+      }
+    ],
+    "audioText": "はつおんする",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0058",
+    "word": "間違える",
+    "reading": "まちがえる",
+    "meanings": [
+      "틀리다, 잘못 선택하다 (타동사)"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "학교·학습"
+    ],
+    "kanji": [
+      "間",
+      "違"
+    ],
+    "relatedWordIds": [
+      "v1103",
+      "v166",
+      "v272",
+      "v273",
+      "v581",
+      "v595",
+      "v686",
+      "v750",
+      "v993",
+      "vx0181"
+    ],
+    "examples": [
+      {
+        "jp": "答えを間違えた。",
+        "ko": "답을 잘못 골랐다."
+      }
+    ],
+    "audioText": "まちがえる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0059",
+    "word": "風邪",
+    "reading": "かぜ",
+    "meanings": [
+      "감기"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "風",
+      "邪"
+    ],
+    "relatedWordIds": [
+      "vx0060",
+      "v1104"
+    ],
+    "examples": [
+      {
+        "jp": "風邪をひいた。",
+        "ko": "감기에 걸렸다."
+      }
+    ],
+    "audioText": "かぜ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0060",
+    "word": "風",
+    "reading": "かぜ",
+    "meanings": [
+      "바람"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "風"
+    ],
+    "relatedWordIds": [
+      "vx0059",
+      "v1104"
+    ],
+    "examples": [
+      {
+        "jp": "風が強い。",
+        "ko": "바람이 세다."
+      }
+    ],
+    "audioText": "かぜ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0061",
+    "word": "咳",
+    "reading": "せき",
+    "meanings": [
+      "기침"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "咳"
+    ],
+    "relatedWordIds": [
+      "vx0062"
+    ],
+    "examples": [
+      {
+        "jp": "咳が止まらない。",
+        "ko": "기침이 멈추지 않는다."
+      }
+    ],
+    "audioText": "せき",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0062",
+    "word": "席",
+    "reading": "せき",
+    "meanings": [
+      "자리"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "席"
+    ],
+    "relatedWordIds": [
+      "v632",
+      "v631",
+      "vx0061"
+    ],
+    "examples": [
+      {
+        "jp": "席に座る。",
+        "ko": "자리에 앉는다."
+      }
+    ],
+    "audioText": "せき",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0063",
+    "word": "熱",
+    "reading": "ねつ",
+    "meanings": [
+      "열",
+      "발열"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "熱"
+    ],
+    "relatedWordIds": [
+      "v46"
+    ],
+    "examples": [
+      {
+        "jp": "熱が出た。",
+        "ko": "열이 났다."
+      }
+    ],
+    "audioText": "ねつ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0064",
+    "word": "薬",
+    "reading": "くすり",
+    "meanings": [
+      "약"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "薬"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "食後に薬を飲む。",
+        "ko": "식후에 약을 먹는다."
+      }
+    ],
+    "audioText": "くすり",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0065",
+    "word": "注射",
+    "reading": "ちゅうしゃ",
+    "meanings": [
+      "주사"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "注",
+      "射"
+    ],
+    "relatedWordIds": [
+      "vx0066",
+      "v85",
+      "v318"
+    ],
+    "examples": [
+      {
+        "jp": "病院で注射を受ける。",
+        "ko": "병원에서 주사를 맞는다."
+      }
+    ],
+    "audioText": "ちゅうしゃ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0066",
+    "word": "駐車",
+    "reading": "ちゅうしゃ",
+    "meanings": [
+      "주차"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "駐",
+      "車"
+    ],
+    "relatedWordIds": [
+      "vx0065",
+      "vx0025"
+    ],
+    "examples": [
+      {
+        "jp": "ここに駐車しないでください。",
+        "ko": "여기에 주차하지 마세요."
+      }
+    ],
+    "audioText": "ちゅうしゃ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0067",
+    "word": "入院",
+    "reading": "にゅういん",
+    "meanings": [
+      "입원"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "入",
+      "院"
+    ],
+    "relatedWordIds": [
+      "vx0068",
+      "v3",
+      "v4",
+      "v696",
+      "v1033",
+      "v1069",
+      "v1072",
+      "v1236",
+      "vx0053"
+    ],
+    "examples": [
+      {
+        "jp": "一週間入院した。",
+        "ko": "일주일간 입원했다."
+      }
+    ],
+    "audioText": "にゅういん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0068",
+    "word": "退院",
+    "reading": "たいいん",
+    "meanings": [
+      "퇴원"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "退",
+      "院"
+    ],
+    "relatedWordIds": [
+      "vx0067",
+      "v523"
+    ],
+    "examples": [
+      {
+        "jp": "明日退院する。",
+        "ko": "내일 퇴원한다."
+      }
+    ],
+    "audioText": "たいいん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0069",
+    "word": "怪我",
+    "reading": "けが",
+    "meanings": [
+      "부상"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "怪",
+      "我"
+    ],
+    "relatedWordIds": [
+      "v794"
+    ],
+    "examples": [
+      {
+        "jp": "足に怪我をした。",
+        "ko": "다리에 부상을 입었다."
+      }
+    ],
+    "audioText": "けが",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0070",
+    "word": "骨",
+    "reading": "ほね",
+    "meanings": [
+      "뼈"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "骨"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "骨が折れた。",
+        "ko": "뼈가 부러졌다."
+      }
+    ],
+    "audioText": "ほね",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0071",
+    "word": "肩",
+    "reading": "かた",
+    "meanings": [
+      "어깨"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "肩"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "肩が痛い。",
+        "ko": "어깨가 아프다."
+      }
+    ],
+    "audioText": "かた",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0072",
+    "word": "腰",
+    "reading": "こし",
+    "meanings": [
+      "허리"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "腰"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "腰を痛めた。",
+        "ko": "허리를 다쳤다."
+      }
+    ],
+    "audioText": "こし",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0073",
+    "word": "膝",
+    "reading": "ひざ",
+    "meanings": [
+      "무릎"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "膝"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "膝を伸ばす。",
+        "ko": "무릎을 편다."
+      }
+    ],
+    "audioText": "ひざ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0074",
+    "word": "歯",
+    "reading": "は",
+    "meanings": [
+      "이",
+      "치아"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "歯"
+    ],
+    "relatedWordIds": [
+      "vx0075"
+    ],
+    "examples": [
+      {
+        "jp": "歯を磨く。",
+        "ko": "이를 닦는다."
+      }
+    ],
+    "audioText": "は",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0075",
+    "word": "葉",
+    "reading": "は",
+    "meanings": [
+      "잎"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "葉"
+    ],
+    "relatedWordIds": [
+      "vx0074"
+    ],
+    "examples": [
+      {
+        "jp": "木の葉が落ちる。",
+        "ko": "나뭇잎이 떨어진다."
+      }
+    ],
+    "audioText": "は",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0076",
+    "word": "息",
+    "reading": "いき",
+    "meanings": [
+      "숨"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "息"
+    ],
+    "relatedWordIds": [
+      "vx0078",
+      "vx0077"
+    ],
+    "examples": [
+      {
+        "jp": "深く息を吸う。",
+        "ko": "깊게 숨을 들이마신다."
+      }
+    ],
+    "audioText": "いき",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0077",
+    "word": "吸う",
+    "reading": "すう",
+    "meanings": [
+      "들이마시다",
+      "빨아들이다",
+      "(담배를) 피우다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "吸"
+    ],
+    "relatedWordIds": [
+      "vx0076",
+      "vx0078"
+    ],
+    "examples": [
+      {
+        "jp": "新鮮な空気を吸う。",
+        "ko": "신선한 공기를 들이마신다."
+      },
+      {
+        "jp": "ここではタバコを吸えません。",
+        "ko": "여기에서는 담배를 피울 수 없습니다."
+      },
+      {
+        "jp": "たばこを吸わない。",
+        "ko": "담배를 피우지 않는다."
+      }
+    ],
+    "audioText": "すう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0078",
+    "word": "吐く",
+    "reading": "はく",
+    "meanings": [
+      "(숨을) 내쉬다",
+      "내뱉다",
+      "토하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "건강·신체"
+    ],
+    "kanji": [
+      "吐"
+    ],
+    "relatedWordIds": [
+      "vx0076",
+      "vx0077",
+      "vx0011",
+      "vx0012"
+    ],
+    "examples": [
+      {
+        "jp": "ゆっくり息を吐く。",
+        "ko": "천천히 숨을 내쉰다."
+      },
+      {
+        "jp": "気分が悪くて吐いた。",
+        "ko": "속이 좋지 않아 토했다."
+      }
+    ],
+    "audioText": "はく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0079",
+    "word": "味噌",
+    "reading": "みそ",
+    "meanings": [
+      "일본식 된장"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "味",
+      "噌"
+    ],
+    "relatedWordIds": [
+      "vx0080",
+      "vx0081"
+    ],
+    "examples": [
+      {
+        "jp": "味噌汁を作る。",
+        "ko": "된장국을 만든다."
+      }
+    ],
+    "audioText": "みそ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0080",
+    "word": "醤油",
+    "reading": "しょうゆ",
+    "meanings": [
+      "간장"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "醤",
+      "油"
+    ],
+    "relatedWordIds": [
+      "vx0079",
+      "vx0081"
+    ],
+    "examples": [
+      {
+        "jp": "醤油を少し入れる。",
+        "ko": "간장을 조금 넣는다."
+      }
+    ],
+    "audioText": "しょうゆ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0081",
+    "word": "酢",
+    "reading": "す",
+    "meanings": [
+      "식초"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "酢"
+    ],
+    "relatedWordIds": [
+      "vx0079",
+      "vx0080"
+    ],
+    "examples": [
+      {
+        "jp": "酢を加える。",
+        "ko": "식초를 넣는다."
+      }
+    ],
+    "audioText": "す",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0082",
+    "word": "塩辛い",
+    "reading": "しおからい",
+    "meanings": [
+      "짜다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "塩",
+      "辛"
+    ],
+    "relatedWordIds": [
+      "vx0083",
+      "vx0084"
+    ],
+    "examples": [
+      {
+        "jp": "このスープは塩辛い。",
+        "ko": "이 수프는 짜다."
+      }
+    ],
+    "audioText": "しおからい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0083",
+    "word": "酸っぱい",
+    "reading": "すっぱい",
+    "meanings": [
+      "시다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "酸"
+    ],
+    "relatedWordIds": [
+      "vx0084",
+      "vx0082"
+    ],
+    "examples": [
+      {
+        "jp": "このみかんは酸っぱい。",
+        "ko": "이 귤은 시다."
+      }
+    ],
+    "audioText": "すっぱい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0084",
+    "word": "苦い",
+    "reading": "にがい",
+    "meanings": [
+      "쓰다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "苦"
+    ],
+    "relatedWordIds": [
+      "vx0083",
+      "vx0082"
+    ],
+    "examples": [
+      {
+        "jp": "薬が苦い。",
+        "ko": "약이 쓰다."
+      }
+    ],
+    "audioText": "にがい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0085",
+    "word": "香り",
+    "reading": "かおり",
+    "meanings": [
+      "향기"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "香"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "コーヒーの香りがする。",
+        "ko": "커피 향이 난다."
+      }
+    ],
+    "audioText": "かおり",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0086",
+    "word": "味わう",
+    "reading": "あじわう",
+    "meanings": [
+      "맛보다",
+      "음미하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "味"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "料理をゆっくり味わう。",
+        "ko": "요리를 천천히 음미한다."
+      }
+    ],
+    "audioText": "あじわう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0087",
+    "word": "蒸す",
+    "reading": "むす",
+    "meanings": [
+      "찌다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "蒸"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "野菜を蒸す。",
+        "ko": "채소를 찐다."
+      }
+    ],
+    "audioText": "むす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0088",
+    "word": "揚げる",
+    "reading": "あげる",
+    "meanings": [
+      "튀기다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "揚"
+    ],
+    "relatedWordIds": [
+      "v144"
+    ],
+    "examples": [
+      {
+        "jp": "魚を油で揚げる。",
+        "ko": "생선을 기름에 튀긴다."
+      }
+    ],
+    "audioText": "あげる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0089",
+    "word": "刻む",
+    "reading": "きざむ",
+    "meanings": [
+      "잘게 썰다",
+      "새기다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "刻"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "ねぎを細かく刻む。",
+        "ko": "파를 잘게 썬다."
+      },
+      {
+        "jp": "石に名前を刻む。",
+        "ko": "돌에 이름을 새긴다."
+      }
+    ],
+    "audioText": "きざむ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0090",
+    "word": "皮",
+    "reading": "かわ",
+    "meanings": [
+      "껍질",
+      "가죽"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "皮"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "りんごの皮をむく。",
+        "ko": "사과 껍질을 벗긴다."
+      }
+    ],
+    "audioText": "かわ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0091",
+    "word": "缶詰",
+    "reading": "かんづめ",
+    "meanings": [
+      "통조림"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "缶",
+      "詰"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "缶詰を開ける。",
+        "ko": "통조림을 연다."
+      }
+    ],
+    "audioText": "かんづめ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0092",
+    "word": "冷凍",
+    "reading": "れいとう",
+    "meanings": [
+      "냉동"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "冷",
+      "凍"
+    ],
+    "relatedWordIds": [
+      "vx0128",
+      "vx0251"
+    ],
+    "examples": [
+      {
+        "jp": "肉を冷凍する。",
+        "ko": "고기를 냉동한다."
+      }
+    ],
+    "audioText": "れいとう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0093",
+    "word": "品切れ",
+    "reading": "しなぎれ",
+    "meanings": [
+      "품절"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "品",
+      "切"
+    ],
+    "relatedWordIds": [
+      "vx0094"
+    ],
+    "examples": [
+      {
+        "jp": "この商品は品切れです。",
+        "ko": "이 상품은 품절입니다."
+      }
+    ],
+    "audioText": "しなぎれ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0094",
+    "word": "売り切れる",
+    "reading": "うりきれる",
+    "meanings": [
+      "다 팔리다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "売",
+      "切"
+    ],
+    "relatedWordIds": [
+      "vx0093"
+    ],
+    "examples": [
+      {
+        "jp": "チケットが売り切れた。",
+        "ko": "표가 다 팔렸다."
+      }
+    ],
+    "audioText": "うりきれる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0095",
+    "word": "釣り銭",
+    "reading": "つりせん",
+    "meanings": [
+      "거스름돈"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "釣",
+      "銭"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "釣り銭を受け取る。",
+        "ko": "거스름돈을 받는다."
+      }
+    ],
+    "audioText": "つりせん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0096",
+    "word": "返品",
+    "reading": "へんぴん",
+    "meanings": [
+      "반품"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "返",
+      "品"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "商品を返品する。",
+        "ko": "상품을 반품한다."
+      }
+    ],
+    "audioText": "へんぴん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0097",
+    "word": "試着",
+    "reading": "しちゃく",
+    "meanings": [
+      "옷 등을 입어 봄, 시착"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "試",
+      "着"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "この服を試着したい。",
+        "ko": "이 옷을 입어 보고 싶다."
+      }
+    ],
+    "audioText": "しちゃく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0098",
+    "word": "売り場",
+    "reading": "うりば",
+    "meanings": [
+      "매장",
+      "판매 코너"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "売",
+      "場"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "靴の売り場は二階です。",
+        "ko": "신발 매장은 2층입니다."
+      }
+    ],
+    "audioText": "うりば",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0099",
+    "word": "値札",
+    "reading": "ねふだ",
+    "meanings": [
+      "가격표"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "음식·쇼핑·서비스"
+    ],
+    "kanji": [
+      "値",
+      "札"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "値札を確認する。",
+        "ko": "가격표를 확인한다."
+      }
+    ],
+    "audioText": "ねふだ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0100",
+    "word": "玄関",
+    "reading": "げんかん",
+    "meanings": [
+      "현관"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "玄",
+      "関"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "玄関で靴を脱ぐ。",
+        "ko": "현관에서 신발을 벗는다."
+      }
+    ],
+    "audioText": "げんかん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0101",
+    "word": "廊下",
+    "reading": "ろうか",
+    "meanings": [
+      "복도"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "廊",
+      "下"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "廊下を歩く。",
+        "ko": "복도를 걷는다."
+      }
+    ],
+    "audioText": "ろうか",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0102",
+    "word": "天井",
+    "reading": "てんじょう",
+    "meanings": [
+      "천장"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "天",
+      "井"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "天井が高い。",
+        "ko": "천장이 높다."
+      }
+    ],
+    "audioText": "てんじょう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0103",
+    "word": "床",
+    "reading": "ゆか",
+    "meanings": [
+      "바닥"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "床"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "床を拭く。",
+        "ko": "바닥을 닦는다."
+      }
+    ],
+    "audioText": "ゆか",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0104",
+    "word": "畳",
+    "reading": "たたみ",
+    "meanings": [
+      "다다미"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "畳"
+    ],
+    "relatedWordIds": [
+      "vx0010"
+    ],
+    "examples": [
+      {
+        "jp": "畳の上に座る。",
+        "ko": "다다미 위에 앉는다."
+      }
+    ],
+    "audioText": "たたみ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0105",
+    "word": "押し入れ",
+    "reading": "おしいれ",
+    "meanings": [
+      "벽장"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "押",
+      "入"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "布団を押し入れにしまう。",
+        "ko": "이불을 벽장에 넣는다."
+      }
+    ],
+    "audioText": "おしいれ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0106",
+    "word": "棚",
+    "reading": "たな",
+    "meanings": [
+      "선반"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "棚"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "棚に本を並べる。",
+        "ko": "선반에 책을 늘어놓는다."
+      }
+    ],
+    "audioText": "たな",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0107",
+    "word": "引き出し",
+    "reading": "ひきだし",
+    "meanings": [
+      "서랍"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "引",
+      "出"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "鍵を引き出しに入れる。",
+        "ko": "열쇠를 서랍에 넣는다."
+      }
+    ],
+    "audioText": "ひきだし",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0108",
+    "word": "蛇口",
+    "reading": "じゃぐち",
+    "meanings": [
+      "수도꼭지"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "蛇",
+      "口"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "蛇口をひねる。",
+        "ko": "수도꼭지를 돌린다."
+      }
+    ],
+    "audioText": "じゃぐち",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0109",
+    "word": "水道",
+    "reading": "すいどう",
+    "meanings": [
+      "수도"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "水",
+      "道"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "水道が止まった。",
+        "ko": "수돗물이 끊겼다."
+      }
+    ],
+    "audioText": "すいどう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0110",
+    "word": "家賃",
+    "reading": "やちん",
+    "meanings": [
+      "집세"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "家",
+      "賃"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "毎月家賃を払う。",
+        "ko": "매달 집세를 낸다."
+      }
+    ],
+    "audioText": "やちん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0111",
+    "word": "敷金",
+    "reading": "しききん",
+    "meanings": [
+      "임대차 보증금"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "敷",
+      "金"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "敷金が必要です。",
+        "ko": "임대 보증금이 필요합니다."
+      }
+    ],
+    "audioText": "しききん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0112",
+    "word": "日当たり",
+    "reading": "ひあたり",
+    "meanings": [
+      "햇볕이 드는 정도"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "日",
+      "当"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "日当たりのいい部屋を探す。",
+        "ko": "햇볕이 잘 드는 방을 찾는다."
+      }
+    ],
+    "audioText": "ひあたり",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0113",
+    "word": "間取り",
+    "reading": "まどり",
+    "meanings": [
+      "방 배치",
+      "평면 구조"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "間",
+      "取"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "間取りを確認する。",
+        "ko": "방 배치를 확인한다."
+      }
+    ],
+    "audioText": "まどり",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0114",
+    "word": "引っ越す",
+    "reading": "ひっこす",
+    "meanings": [
+      "이사하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "引",
+      "越"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "来月引っ越す。",
+        "ko": "다음 달에 이사한다."
+      }
+    ],
+    "audioText": "ひっこす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0115",
+    "word": "濡れる",
+    "reading": "ぬれる",
+    "meanings": [
+      "젖다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "濡"
+    ],
+    "relatedWordIds": [
+      "vx0116"
+    ],
+    "examples": [
+      {
+        "jp": "雨で服が濡れた。",
+        "ko": "비에 옷이 젖었다."
+      }
+    ],
+    "audioText": "ぬれる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0116",
+    "word": "濡らす",
+    "reading": "ぬらす",
+    "meanings": [
+      "적시다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "濡"
+    ],
+    "relatedWordIds": [
+      "vx0115"
+    ],
+    "examples": [
+      {
+        "jp": "布を水で濡らす。",
+        "ko": "천을 물에 적신다."
+      }
+    ],
+    "audioText": "ぬらす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0117",
+    "word": "乾く",
+    "reading": "かわく",
+    "meanings": [
+      "마르다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "乾"
+    ],
+    "relatedWordIds": [
+      "vx0118"
+    ],
+    "examples": [
+      {
+        "jp": "洗濯物が乾いた。",
+        "ko": "빨래가 말랐다."
+      }
+    ],
+    "audioText": "かわく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0118",
+    "word": "乾かす",
+    "reading": "かわかす",
+    "meanings": [
+      "말리다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "주거·시설"
+    ],
+    "kanji": [
+      "乾"
+    ],
+    "relatedWordIds": [
+      "vx0117"
+    ],
+    "examples": [
+      {
+        "jp": "髪を乾かす。",
+        "ko": "머리를 말린다."
+      }
+    ],
+    "audioText": "かわかす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0119",
+    "word": "曇る",
+    "reading": "くもる",
+    "meanings": [
+      "흐려지다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "曇"
+    ],
+    "relatedWordIds": [
+      "vx0120"
+    ],
+    "examples": [
+      {
+        "jp": "午後から空が曇った。",
+        "ko": "오후부터 하늘이 흐려졌다."
+      }
+    ],
+    "audioText": "くもる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0120",
+    "word": "晴れる",
+    "reading": "はれる",
+    "meanings": [
+      "개다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "晴"
+    ],
+    "relatedWordIds": [
+      "vx0119"
+    ],
+    "examples": [
+      {
+        "jp": "明日は晴れるだろう。",
+        "ko": "내일은 날이 개겠지."
+      }
+    ],
+    "audioText": "はれる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0121",
+    "word": "霧",
+    "reading": "きり",
+    "meanings": [
+      "안개"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "霧"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "霧で前が見えない。",
+        "ko": "안개 때문에 앞이 보이지 않는다."
+      }
+    ],
+    "audioText": "きり",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0122",
+    "word": "雷",
+    "reading": "かみなり",
+    "meanings": [
+      "천둥",
+      "번개"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "雷"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "雷が鳴っている。",
+        "ko": "천둥이 치고 있다."
+      }
+    ],
+    "audioText": "かみなり",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0123",
+    "word": "稲妻",
+    "reading": "いなずま",
+    "meanings": [
+      "번개"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "稲",
+      "妻"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "空に稲妻が走った。",
+        "ko": "하늘에 번개가 번쩍였다."
+      }
+    ],
+    "audioText": "いなずま",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0124",
+    "word": "嵐",
+    "reading": "あらし",
+    "meanings": [
+      "폭풍"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "嵐"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "嵐が近づいている。",
+        "ko": "폭풍이 다가오고 있다."
+      }
+    ],
+    "audioText": "あらし",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0125",
+    "word": "台風",
+    "reading": "たいふう",
+    "meanings": [
+      "태풍"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "台",
+      "風"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "台風が上陸した。",
+        "ko": "태풍이 상륙했다."
+      }
+    ],
+    "audioText": "たいふう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0126",
+    "word": "洪水",
+    "reading": "こうずい",
+    "meanings": [
+      "홍수"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "洪",
+      "水"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "大雨で洪水が起きた。",
+        "ko": "폭우로 홍수가 발생했다."
+      }
+    ],
+    "audioText": "こうずい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0127",
+    "word": "蒸し暑い",
+    "reading": "むしあつい",
+    "meanings": [
+      "무덥다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "蒸",
+      "暑"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "今日は蒸し暑い。",
+        "ko": "오늘은 무덥다."
+      }
+    ],
+    "audioText": "むしあつい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0128",
+    "word": "凍る",
+    "reading": "こおる",
+    "meanings": [
+      "얼다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "凍"
+    ],
+    "relatedWordIds": [
+      "vx0092"
+    ],
+    "examples": [
+      {
+        "jp": "池の水が凍った。",
+        "ko": "연못의 물이 얼었다."
+      }
+    ],
+    "audioText": "こおる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0129",
+    "word": "溶ける",
+    "reading": "とける",
+    "meanings": [
+      "녹다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "溶"
+    ],
+    "relatedWordIds": [
+      "vx0130"
+    ],
+    "examples": [
+      {
+        "jp": "氷が溶ける。",
+        "ko": "얼음이 녹는다."
+      }
+    ],
+    "audioText": "とける",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0130",
+    "word": "溶かす",
+    "reading": "とかす",
+    "meanings": [
+      "녹이다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "溶"
+    ],
+    "relatedWordIds": [
+      "vx0129"
+    ],
+    "examples": [
+      {
+        "jp": "砂糖を水に溶かす。",
+        "ko": "설탕을 물에 녹인다."
+      }
+    ],
+    "audioText": "とかす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0131",
+    "word": "積もる",
+    "reading": "つもる",
+    "meanings": [
+      "쌓이다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "積"
+    ],
+    "relatedWordIds": [
+      "vx0197",
+      "vx0198"
+    ],
+    "examples": [
+      {
+        "jp": "雪が積もった。",
+        "ko": "눈이 쌓였다."
+      }
+    ],
+    "audioText": "つもる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0132",
+    "word": "枯れる",
+    "reading": "かれる",
+    "meanings": [
+      "시들다",
+      "마르다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "枯"
+    ],
+    "relatedWordIds": [
+      "vx0133",
+      "vx0134"
+    ],
+    "examples": [
+      {
+        "jp": "花が枯れた。",
+        "ko": "꽃이 시들었다."
+      }
+    ],
+    "audioText": "かれる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0133",
+    "word": "咲く",
+    "reading": "さく",
+    "meanings": [
+      "피다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "咲"
+    ],
+    "relatedWordIds": [
+      "vx0134",
+      "vx0132"
+    ],
+    "examples": [
+      {
+        "jp": "桜が咲いた。",
+        "ko": "벚꽃이 피었다."
+      }
+    ],
+    "audioText": "さく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0134",
+    "word": "散る",
+    "reading": "ちる",
+    "meanings": [
+      "지다",
+      "흩어지다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "散"
+    ],
+    "relatedWordIds": [
+      "vx0133",
+      "vx0132"
+    ],
+    "examples": [
+      {
+        "jp": "花びらが散る。",
+        "ko": "꽃잎이 진다."
+      }
+    ],
+    "audioText": "ちる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0135",
+    "word": "岸",
+    "reading": "きし",
+    "meanings": [
+      "물가, 강가, 해안"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "岸"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "船が岸に着いた。",
+        "ko": "배가 물가에 도착했다."
+      }
+    ],
+    "audioText": "きし",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0136",
+    "word": "波",
+    "reading": "なみ",
+    "meanings": [
+      "파도"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "자연·날씨"
+    ],
+    "kanji": [
+      "波"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "今日は波が高い。",
+        "ko": "오늘은 파도가 높다."
+      }
+    ],
+    "audioText": "なみ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0137",
+    "word": "投票",
+    "reading": "とうひょう",
+    "meanings": [
+      "투표"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "사회·문화"
+    ],
+    "kanji": [
+      "投",
+      "票"
+    ],
+    "relatedWordIds": [
+      "v1047"
+    ],
+    "examples": [
+      {
+        "jp": "選挙で投票する。",
+        "ko": "선거에서 투표한다."
+      }
+    ],
+    "audioText": "とうひょう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0138",
+    "word": "募金",
+    "reading": "ぼきん",
+    "meanings": [
+      "모금, 모금에 참여함"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "사회·문화"
+    ],
+    "kanji": [
+      "募",
+      "金"
+    ],
+    "relatedWordIds": [
+      "vx0139"
+    ],
+    "examples": [
+      {
+        "jp": "被災地のために募金する。",
+        "ko": "재해 지역을 위해 모금에 참여한다."
+      },
+      {
+        "jp": "駅前で募金活動が行われていた。",
+        "ko": "역 앞에서 모금 활동이 진행되고 있었다."
+      },
+      {
+        "jp": "駅前で募金を呼びかける。",
+        "ko": "역 앞에서 모금을 호소한다."
+      }
+    ],
+    "audioText": "ぼきん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0139",
+    "word": "寄付",
+    "reading": "きふ",
+    "meanings": [
+      "기부"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "사회·문화"
+    ],
+    "kanji": [
+      "寄",
+      "付"
+    ],
+    "relatedWordIds": [
+      "vx0138"
+    ],
+    "examples": [
+      {
+        "jp": "図書館に本を寄付する。",
+        "ko": "도서관에 책을 기부한다."
+      },
+      {
+        "jp": "集めたお金を被災地に寄付した。",
+        "ko": "모은 돈을 재해 지역에 기부했다."
+      }
+    ],
+    "audioText": "きふ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0140",
+    "word": "署名",
+    "reading": "しょめい",
+    "meanings": [
+      "서명"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "사회·문화"
+    ],
+    "kanji": [
+      "署",
+      "名"
+    ],
+    "relatedWordIds": [
+      "v299"
+    ],
+    "examples": [
+      {
+        "jp": "書類に署名する。",
+        "ko": "서류에 서명한다."
+      }
+    ],
+    "audioText": "しょめい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0141",
+    "word": "犯罪",
+    "reading": "はんざい",
+    "meanings": [
+      "범죄"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "사회·문화"
+    ],
+    "kanji": [
+      "犯",
+      "罪"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "犯罪を防ぐ。",
+        "ko": "범죄를 예방한다."
+      }
+    ],
+    "audioText": "はんざい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0142",
+    "word": "警察",
+    "reading": "けいさつ",
+    "meanings": [
+      "경찰"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "사회·문화"
+    ],
+    "kanji": [
+      "警",
+      "察"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "警察に連絡する。",
+        "ko": "경찰에 연락한다."
+      }
+    ],
+    "audioText": "けいさつ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0143",
+    "word": "展覧会",
+    "reading": "てんらんかい",
+    "meanings": [
+      "전람회",
+      "전시회"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "사회·문화"
+    ],
+    "kanji": [
+      "展",
+      "覧",
+      "会"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "絵の展覧会に行く。",
+        "ko": "그림 전시회에 간다."
+      }
+    ],
+    "audioText": "てんらんかい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0144",
+    "word": "劇場",
+    "reading": "げきじょう",
+    "meanings": [
+      "극장"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "사회·문화"
+    ],
+    "kanji": [
+      "劇",
+      "場"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "劇場で芝居を見る。",
+        "ko": "극장에서 연극을 본다."
+      }
+    ],
+    "audioText": "げきじょう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0145",
+    "word": "芝居",
+    "reading": "しばい",
+    "meanings": [
+      "연극",
+      "연기"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "사회·문화"
+    ],
+    "kanji": [
+      "芝",
+      "居"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "友達と芝居を見に行く。",
+        "ko": "친구와 연극을 보러 간다."
+      }
+    ],
+    "audioText": "しばい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0146",
+    "word": "演奏",
+    "reading": "えんそう",
+    "meanings": [
+      "연주"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "사회·문화"
+    ],
+    "kanji": [
+      "演",
+      "奏"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "ピアノを演奏する。",
+        "ko": "피아노를 연주한다."
+      }
+    ],
+    "audioText": "えんそう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0147",
+    "word": "いったい",
+    "reading": "いったい",
+    "meanings": [
+      "도대체"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "いったい何が起きたのか。",
+        "ko": "도대체 무슨 일이 일어난 것인가."
+      }
+    ],
+    "audioText": "いったい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0148",
+    "word": "どうしても",
+    "reading": "どうしても",
+    "meanings": [
+      "아무리 해도",
+      "어떻게든"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "どうしても名前が思い出せない。",
+        "ko": "아무리 해도 이름이 생각나지 않는다."
+      },
+      {
+        "jp": "どうしても行きたい。",
+        "ko": "어떻게든 가고 싶다."
+      },
+      {
+        "jp": "どうしても今日中に終わらせたい。",
+        "ko": "어떻게든 오늘 안에 끝내고 싶다."
+      }
+    ],
+    "audioText": "どうしても",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0149",
+    "word": "なんとか",
+    "reading": "なんとか",
+    "meanings": [
+      "어떻게든"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "なんとか間に合った。",
+        "ko": "어떻게든 시간에 맞췄다."
+      }
+    ],
+    "audioText": "なんとか",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0150",
+    "word": "なかなか",
+    "reading": "なかなか",
+    "meanings": [
+      "좀처럼",
+      "상당히"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "なかなか返事が来ない。",
+        "ko": "좀처럼 답장이 오지 않는다."
+      },
+      {
+        "jp": "なかなかいい考えだ。",
+        "ko": "상당히 좋은 생각이다."
+      },
+      {
+        "jp": "この店の料理はなかなかおいしい。",
+        "ko": "이 가게의 요리는 꽤 맛있다."
+      }
+    ],
+    "audioText": "なかなか",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0151",
+    "word": "ますます",
+    "reading": "ますます",
+    "meanings": [
+      "더욱더"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "日本語がますます面白くなった。",
+        "ko": "일본어가 더욱 재미있어졌다."
+      }
+    ],
+    "audioText": "ますます",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0152",
+    "word": "どんどん",
+    "reading": "どんどん",
+    "meanings": [
+      "계속해서",
+      "빠르게"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "気温がどんどん上がる。",
+        "ko": "기온이 계속 올라간다."
+      }
+    ],
+    "audioText": "どんどん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0153",
+    "word": "そろそろ",
+    "reading": "そろそろ",
+    "meanings": [
+      "슬슬",
+      "이제 곧"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "そろそろ帰りましょう。",
+        "ko": "슬슬 돌아갑시다."
+      }
+    ],
+    "audioText": "そろそろ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0154",
+    "word": "とうとう",
+    "reading": "とうとう",
+    "meanings": [
+      "마침내",
+      "결국"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [
+      "v1277",
+      "v1278"
+    ],
+    "examples": [
+      {
+        "jp": "とうとう雨が降り出した。",
+        "ko": "결국 비가 내리기 시작했다."
+      }
+    ],
+    "audioText": "とうとう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0155",
+    "word": "たっぷり",
+    "reading": "たっぷり",
+    "meanings": [
+      "충분히",
+      "넉넉하게"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "時間はたっぷりある。",
+        "ko": "시간은 충분히 있다."
+      }
+    ],
+    "audioText": "たっぷり",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0156",
+    "word": "じっくり",
+    "reading": "じっくり",
+    "meanings": [
+      "찬찬히",
+      "충분히 시간을 들여"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "じっくり考えてから決める。",
+        "ko": "찬찬히 생각한 뒤 결정한다."
+      }
+    ],
+    "audioText": "じっくり",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0157",
+    "word": "ざっと",
+    "reading": "ざっと",
+    "meanings": [
+      "대략",
+      "훑어보듯"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "資料にざっと目を通した。",
+        "ko": "자료를 가볍게 훑어보았다."
+      }
+    ],
+    "audioText": "ざっと",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0158",
+    "word": "ふと",
+    "reading": "ふと",
+    "meanings": [
+      "문득"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "ふと昔のことを思い出した。",
+        "ko": "문득 옛날 일이 생각났다."
+      }
+    ],
+    "audioText": "ふと",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0159",
+    "word": "あいにく",
+    "reading": "あいにく",
+    "meanings": [
+      "공교롭게도"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "あいにく店は休みだった。",
+        "ko": "공교롭게도 가게는 쉬는 날이었다."
+      }
+    ],
+    "audioText": "あいにく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0160",
+    "word": "幸い",
+    "reading": "さいわい",
+    "meanings": [
+      "다행히",
+      "다행"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [
+      "幸"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "幸い、けがはなかった。",
+        "ko": "다행히 다친 곳은 없었다."
+      }
+    ],
+    "audioText": "さいわい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0161",
+    "word": "たちまち",
+    "reading": "たちまち",
+    "meanings": [
+      "순식간에"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "うわさはたちまち広がった。",
+        "ko": "소문은 순식간에 퍼졌다."
+      }
+    ],
+    "audioText": "たちまち",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0162",
+    "word": "いつの間にか",
+    "reading": "いつのまにか",
+    "meanings": [
+      "어느새"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [
+      "間"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "いつの間にか眠っていた。",
+        "ko": "어느새 잠들어 있었다."
+      }
+    ],
+    "audioText": "いつのまにか",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0163",
+    "word": "相変わらず",
+    "reading": "あいかわらず",
+    "meanings": [
+      "여전히",
+      "변함없이"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [
+      "相",
+      "変"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "彼は相変わらず元気だ。",
+        "ko": "그는 여전히 건강하다."
+      }
+    ],
+    "audioText": "あいかわらず",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0164",
+    "word": "せっせと",
+    "reading": "せっせと",
+    "meanings": [
+      "부지런히"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "せっせと荷物を運んだ。",
+        "ko": "부지런히 짐을 날랐다."
+      }
+    ],
+    "audioText": "せっせと",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0165",
+    "word": "いきなり",
+    "reading": "いきなり",
+    "meanings": [
+      "갑자기",
+      "느닷없이"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "いきなり電話が切れた。",
+        "ko": "갑자기 전화가 끊겼다."
+      }
+    ],
+    "audioText": "いきなり",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0166",
+    "word": "どうか",
+    "reading": "どうか",
+    "meanings": [
+      "부디",
+      "제발",
+      "어딘가 (どうかしている 등의 표현)"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "どうか無事でいてください。",
+        "ko": "부디 무사히 지내 주세요."
+      },
+      {
+        "jp": "この機械はどうかしている。",
+        "ko": "이 기계는 어딘가 이상하다."
+      }
+    ],
+    "audioText": "どうか",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0167",
+    "word": "ぜひ",
+    "reading": "ぜひ",
+    "meanings": [
+      "꼭",
+      "부디"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "ぜひ一度来てください。",
+        "ko": "꼭 한번 와 주세요."
+      }
+    ],
+    "audioText": "ぜひ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0168",
+    "word": "お互いに",
+    "reading": "おたがいに",
+    "meanings": [
+      "서로"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [
+      "互"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "お互いに助け合おう。",
+        "ko": "서로 도우며 지내자."
+      }
+    ],
+    "audioText": "おたがいに",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0169",
+    "word": "それでも",
+    "reading": "それでも",
+    "meanings": [
+      "그럼에도",
+      "그래도"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [
+      "v1261"
+    ],
+    "examples": [
+      {
+        "jp": "疲れていた。それでも歩き続けた。",
+        "ko": "피곤했다. 그래도 계속 걸었다."
+      }
+    ],
+    "audioText": "それでも",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0170",
+    "word": "そこで",
+    "reading": "そこで",
+    "meanings": [
+      "그래서",
+      "이에"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [
+      "v1262"
+    ],
+    "examples": [
+      {
+        "jp": "道に迷った。そこで地図を開いた。",
+        "ko": "길을 잃었다. 그래서 지도를 펼쳤다."
+      }
+    ],
+    "audioText": "そこで",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0171",
+    "word": "そのうえ",
+    "reading": "そのうえ",
+    "meanings": [
+      "게다가"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [
+      "v1263"
+    ],
+    "examples": [
+      {
+        "jp": "安い。そのうえ品質もいい。",
+        "ko": "저렴하다. 게다가 품질도 좋다."
+      }
+    ],
+    "audioText": "そのうえ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0172",
+    "word": "それとも",
+    "reading": "それとも",
+    "meanings": [
+      "아니면"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [
+      "vx0173"
+    ],
+    "examples": [
+      {
+        "jp": "電車で行く？それともバスで行く？",
+        "ko": "전철로 갈래? 아니면 버스로 갈래?"
+      }
+    ],
+    "audioText": "それとも",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0173",
+    "word": "あるいは",
+    "reading": "あるいは",
+    "meanings": [
+      "또는",
+      "혹은"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [
+      "vx0172"
+    ],
+    "examples": [
+      {
+        "jp": "電話あるいはメールで連絡してください。",
+        "ko": "전화 또는 이메일로 연락해 주세요."
+      }
+    ],
+    "audioText": "あるいは",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0174",
+    "word": "ちなみに",
+    "reading": "ちなみに",
+    "meanings": [
+      "참고로"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "ちなみに、明日は休みです。",
+        "ko": "참고로 내일은 휴일입니다."
+      }
+    ],
+    "audioText": "ちなみに",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0175",
+    "word": "なぜなら",
+    "reading": "なぜなら",
+    "meanings": [
+      "왜냐하면"
+    ],
+    "partOfSpeech": "other",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "필수 부사·접속사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "今日は出かけない。なぜなら雨が降っているからだ。",
+        "ko": "오늘은 외출하지 않는다. 왜냐하면 비가 오기 때문이다."
+      }
+    ],
+    "audioText": "なぜなら",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0176",
+    "word": "追う",
+    "reading": "おう",
+    "meanings": [
+      "쫓다",
+      "뒤따르다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "追"
+    ],
+    "relatedWordIds": [
+      "vx0177",
+      "vx0178",
+      "vx0179",
+      "vx0180"
+    ],
+    "examples": [
+      {
+        "jp": "犬がボールを追う。",
+        "ko": "개가 공을 쫓는다."
+      }
+    ],
+    "audioText": "おう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0177",
+    "word": "追いかける",
+    "reading": "おいかける",
+    "meanings": [
+      "뒤쫓다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "追"
+    ],
+    "relatedWordIds": [
+      "vx0176",
+      "vx0178",
+      "vx0179",
+      "vx0180"
+    ],
+    "examples": [
+      {
+        "jp": "子どもが蝶を追いかける。",
+        "ko": "아이가 나비를 뒤쫓는다."
+      }
+    ],
+    "audioText": "おいかける",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0178",
+    "word": "逃げる",
+    "reading": "にげる",
+    "meanings": [
+      "도망치다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "逃"
+    ],
+    "relatedWordIds": [
+      "vx0176",
+      "vx0177",
+      "vx0179",
+      "vx0180"
+    ],
+    "examples": [
+      {
+        "jp": "猫が逃げた。",
+        "ko": "고양이가 도망쳤다."
+      }
+    ],
+    "audioText": "にげる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0179",
+    "word": "逃す",
+    "reading": "のがす",
+    "meanings": [
+      "놓치다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "逃"
+    ],
+    "relatedWordIds": [
+      "vx0176",
+      "vx0177",
+      "vx0178",
+      "vx0180"
+    ],
+    "examples": [
+      {
+        "jp": "大切な機会を逃した。",
+        "ko": "중요한 기회를 놓쳤다."
+      }
+    ],
+    "audioText": "のがす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0180",
+    "word": "逃れる",
+    "reading": "のがれる",
+    "meanings": [
+      "벗어나다",
+      "피하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "逃"
+    ],
+    "relatedWordIds": [
+      "vx0176",
+      "vx0177",
+      "vx0178",
+      "vx0179"
+    ],
+    "examples": [
+      {
+        "jp": "危険から逃れる。",
+        "ko": "위험에서 벗어난다."
+      }
+    ],
+    "audioText": "のがれる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0181",
+    "word": "間違う",
+    "reading": "まちがう",
+    "meanings": [
+      "틀리다, 잘못되다 (자동사 용법)"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "間",
+      "違"
+    ],
+    "relatedWordIds": [
+      "vx0058"
+    ],
+    "examples": [
+      {
+        "jp": "答えが間違っている。",
+        "ko": "답이 틀렸다."
+      },
+      {
+        "jp": "住所が間違っていたので、荷物が届かなかった。",
+        "ko": "주소가 틀려서 짐이 도착하지 않았다."
+      }
+    ],
+    "audioText": "まちがう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0182",
+    "word": "間に合わせる",
+    "reading": "まにあわせる",
+    "meanings": [
+      "기한이나 시간에 맞추다",
+      "임시로 충당하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "間",
+      "合"
+    ],
+    "relatedWordIds": [
+      "v595"
+    ],
+    "examples": [
+      {
+        "jp": "提出を締め切りに間に合わせる。",
+        "ko": "마감에 맞춰 제출한다."
+      },
+      {
+        "jp": "材料が足りないので、家にあるもので間に合わせた。",
+        "ko": "재료가 부족해서 집에 있는 것으로 대신했다."
+      },
+      {
+        "jp": "昼食は残り物で間に合わせた。",
+        "ko": "점심은 남은 음식으로 때웠다."
+      }
+    ],
+    "audioText": "まにあわせる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0183",
+    "word": "引っ張る",
+    "reading": "ひっぱる",
+    "meanings": [
+      "잡아당기다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "引",
+      "張"
+    ],
+    "relatedWordIds": [
+      "vx0184",
+      "vx0185"
+    ],
+    "examples": [
+      {
+        "jp": "ロープを引っ張る。",
+        "ko": "밧줄을 잡아당긴다."
+      }
+    ],
+    "audioText": "ひっぱる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0184",
+    "word": "押す",
+    "reading": "おす",
+    "meanings": [
+      "밀다",
+      "누르다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "押"
+    ],
+    "relatedWordIds": [
+      "vx0183",
+      "vx0185"
+    ],
+    "examples": [
+      {
+        "jp": "ボタンを押す。",
+        "ko": "버튼을 누른다."
+      }
+    ],
+    "audioText": "おす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0185",
+    "word": "引く",
+    "reading": "ひく",
+    "meanings": [
+      "당기다",
+      "빼다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "引"
+    ],
+    "relatedWordIds": [
+      "vx0183",
+      "vx0184"
+    ],
+    "examples": [
+      {
+        "jp": "ドアを手前に引く。",
+        "ko": "문을 앞으로 당긴다."
+      },
+      {
+        "jp": "合計から送料を引く。",
+        "ko": "합계에서 배송비를 뺀다."
+      }
+    ],
+    "audioText": "ひく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0186",
+    "word": "挟む",
+    "reading": "はさむ",
+    "meanings": [
+      "끼우다",
+      "사이에 두다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "挟"
+    ],
+    "relatedWordIds": [
+      "vx0187"
+    ],
+    "examples": [
+      {
+        "jp": "本にしおりを挟む。",
+        "ko": "책에 책갈피를 끼운다."
+      }
+    ],
+    "audioText": "はさむ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0187",
+    "word": "挟まる",
+    "reading": "はさまる",
+    "meanings": [
+      "끼이다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "挟"
+    ],
+    "relatedWordIds": [
+      "vx0186"
+    ],
+    "examples": [
+      {
+        "jp": "紙がドアに挟まった。",
+        "ko": "종이가 문에 끼었다."
+      }
+    ],
+    "audioText": "はさまる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0188",
+    "word": "抜く",
+    "reading": "ぬく",
+    "meanings": [
+      "뽑다",
+      "빼다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "抜"
+    ],
+    "relatedWordIds": [
+      "vx0189"
+    ],
+    "examples": [
+      {
+        "jp": "コンセントからプラグを抜く。",
+        "ko": "콘센트에서 플러그를 뽑는다."
+      }
+    ],
+    "audioText": "ぬく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0189",
+    "word": "抜ける",
+    "reading": "ぬける",
+    "meanings": [
+      "빠지다",
+      "벗어나다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "抜"
+    ],
+    "relatedWordIds": [
+      "vx0188"
+    ],
+    "examples": [
+      {
+        "jp": "歯が抜けた。",
+        "ko": "이가 빠졌다."
+      }
+    ],
+    "audioText": "ぬける",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0190",
+    "word": "破る",
+    "reading": "やぶる",
+    "meanings": [
+      "찢다",
+      "어기다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "破"
+    ],
+    "relatedWordIds": [
+      "vx0191"
+    ],
+    "examples": [
+      {
+        "jp": "約束を破ってはいけない。",
+        "ko": "약속을 어기면 안 된다."
+      },
+      {
+        "jp": "紙を二つに破る。",
+        "ko": "종이를 두 조각으로 찢는다."
+      },
+      {
+        "jp": "紙を半分に破る。",
+        "ko": "종이를 반으로 찢는다."
+      }
+    ],
+    "audioText": "やぶる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0191",
+    "word": "破れる",
+    "reading": "やぶれる",
+    "meanings": [
+      "찢어지다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "破"
+    ],
+    "relatedWordIds": [
+      "vx0190"
+    ],
+    "examples": [
+      {
+        "jp": "袋が破れた。",
+        "ko": "봉투가 찢어졌다."
+      }
+    ],
+    "audioText": "やぶれる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0192",
+    "word": "倒す",
+    "reading": "たおす",
+    "meanings": [
+      "쓰러뜨리다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "倒"
+    ],
+    "relatedWordIds": [
+      "vx0193",
+      "vx0194"
+    ],
+    "examples": [
+      {
+        "jp": "うっかり自転車を倒してしまった。",
+        "ko": "실수로 자전거를 쓰러뜨리고 말았다."
+      }
+    ],
+    "audioText": "たおす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0193",
+    "word": "倒れる",
+    "reading": "たおれる",
+    "meanings": [
+      "쓰러지다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "倒"
+    ],
+    "relatedWordIds": [
+      "vx0192",
+      "vx0194"
+    ],
+    "examples": [
+      {
+        "jp": "強風で木が倒れた。",
+        "ko": "강풍에 나무가 쓰러졌다."
+      }
+    ],
+    "audioText": "たおれる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0194",
+    "word": "転ぶ",
+    "reading": "ころぶ",
+    "meanings": [
+      "넘어지다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "転"
+    ],
+    "relatedWordIds": [
+      "vx0192",
+      "vx0193"
+    ],
+    "examples": [
+      {
+        "jp": "階段で転んだ。",
+        "ko": "계단에서 넘어졌다."
+      }
+    ],
+    "audioText": "ころぶ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0195",
+    "word": "転がる",
+    "reading": "ころがる",
+    "meanings": [
+      "구르다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "転"
+    ],
+    "relatedWordIds": [
+      "vx0196"
+    ],
+    "examples": [
+      {
+        "jp": "ボールが坂を転がる。",
+        "ko": "공이 비탈길을 굴러간다."
+      }
+    ],
+    "audioText": "ころがる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0196",
+    "word": "転がす",
+    "reading": "ころがす",
+    "meanings": [
+      "굴리다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "転"
+    ],
+    "relatedWordIds": [
+      "vx0195"
+    ],
+    "examples": [
+      {
+        "jp": "ボールを床で転がす。",
+        "ko": "공을 바닥에서 굴린다."
+      }
+    ],
+    "audioText": "ころがす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0197",
+    "word": "積む",
+    "reading": "つむ",
+    "meanings": [
+      "쌓다",
+      "싣다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "積"
+    ],
+    "relatedWordIds": [
+      "vx0131",
+      "vx0198"
+    ],
+    "examples": [
+      {
+        "jp": "トラックに荷物を積む。",
+        "ko": "트럭에 짐을 싣는다."
+      }
+    ],
+    "audioText": "つむ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0198",
+    "word": "積み込む",
+    "reading": "つみこむ",
+    "meanings": [
+      "실어 넣다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "積",
+      "込"
+    ],
+    "relatedWordIds": [
+      "vx0131",
+      "vx0197"
+    ],
+    "examples": [
+      {
+        "jp": "船に荷物を積み込む。",
+        "ko": "배에 짐을 싣는다."
+      }
+    ],
+    "audioText": "つみこむ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0199",
+    "word": "こぼす",
+    "reading": "こぼす",
+    "meanings": [
+      "흘리다",
+      "쏟다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [
+      "vx0200"
+    ],
+    "examples": [
+      {
+        "jp": "水をこぼした。",
+        "ko": "물을 쏟았다."
+      }
+    ],
+    "audioText": "こぼす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0200",
+    "word": "こぼれる",
+    "reading": "こぼれる",
+    "meanings": [
+      "흘러나오다, 쏟아지다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [
+      "vx0199"
+    ],
+    "examples": [
+      {
+        "jp": "コップから水がこぼれた。",
+        "ko": "컵에서 물이 쏟아졌다."
+      }
+    ],
+    "audioText": "こぼれる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0201",
+    "word": "漏れる",
+    "reading": "もれる",
+    "meanings": [
+      "새다",
+      "누락되다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "漏"
+    ],
+    "relatedWordIds": [
+      "vx0202"
+    ],
+    "examples": [
+      {
+        "jp": "水が漏れている。",
+        "ko": "물이 새고 있다."
+      },
+      {
+        "jp": "名簿から名前が漏れていた。",
+        "ko": "명단에서 이름이 누락되어 있었다."
+      }
+    ],
+    "audioText": "もれる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0202",
+    "word": "漏らす",
+    "reading": "もらす",
+    "meanings": [
+      "누설하다",
+      "새게 하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "漏"
+    ],
+    "relatedWordIds": [
+      "vx0201"
+    ],
+    "examples": [
+      {
+        "jp": "秘密を漏らしてはいけない。",
+        "ko": "비밀을 누설하면 안 된다."
+      }
+    ],
+    "audioText": "もらす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0203",
+    "word": "済ます",
+    "reading": "すます",
+    "meanings": [
+      "끝내다",
+      "해결하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "済"
+    ],
+    "relatedWordIds": [
+      "v131",
+      "v132"
+    ],
+    "examples": [
+      {
+        "jp": "用事を済まして帰る。",
+        "ko": "볼일을 끝내고 돌아간다."
+      }
+    ],
+    "audioText": "すます",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0204",
+    "word": "追い込む",
+    "reading": "おいこむ",
+    "meanings": [
+      "몰아넣다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "追",
+      "込"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "相手を不利な状況に追い込む。",
+        "ko": "상대를 불리한 상황으로 몰아넣는다."
+      }
+    ],
+    "audioText": "おいこむ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0205",
+    "word": "見送る",
+    "reading": "みおくる",
+    "meanings": [
+      "배웅하다",
+      "보류하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "見",
+      "送"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "駅で友達を見送った。",
+        "ko": "역에서 친구를 배웅했다."
+      },
+      {
+        "jp": "今回は購入を見送る。",
+        "ko": "이번에는 구매를 보류한다."
+      },
+      {
+        "jp": "予算が足りず、購入を見送った。",
+        "ko": "예산이 부족해 구매를 보류했다."
+      },
+      {
+        "jp": "今回は購入を見送ることにした。",
+        "ko": "이번에는 구매를 보류하기로 했다."
+      }
+    ],
+    "audioText": "みおくる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0206",
+    "word": "見つかる",
+    "reading": "みつかる",
+    "meanings": [
+      "발견되다, 찾던 것이 나오다 (자동사)"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "見"
+    ],
+    "relatedWordIds": [
+      "vx0207"
+    ],
+    "examples": [
+      {
+        "jp": "なくした鍵が見つかった。",
+        "ko": "잃어버린 열쇠가 발견되었다."
+      }
+    ],
+    "audioText": "みつかる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0207",
+    "word": "見つける",
+    "reading": "みつける",
+    "meanings": [
+      "발견하다 (타동사)",
+      "찾아내다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "見"
+    ],
+    "relatedWordIds": [
+      "vx0206"
+    ],
+    "examples": [
+      {
+        "jp": "いい店を見つけた。",
+        "ko": "좋은 가게를 찾았다."
+      }
+    ],
+    "audioText": "みつける",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0208",
+    "word": "眠い",
+    "reading": "ねむい",
+    "meanings": [
+      "졸리다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "眠"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "今日はとても眠い。",
+        "ko": "오늘은 매우 졸리다."
+      }
+    ],
+    "audioText": "ねむい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0209",
+    "word": "だるい",
+    "reading": "だるい",
+    "meanings": [
+      "나른하다",
+      "몸이 무겁다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "朝から体がだるい。",
+        "ko": "아침부터 몸이 나른하다."
+      }
+    ],
+    "audioText": "だるい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0210",
+    "word": "眩しい",
+    "reading": "まぶしい",
+    "meanings": [
+      "눈부시다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "眩"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "朝日が眩しい。",
+        "ko": "아침 햇살이 눈부시다."
+      }
+    ],
+    "audioText": "まぶしい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0211",
+    "word": "鋭い",
+    "reading": "するどい",
+    "meanings": [
+      "날카롭다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "鋭"
+    ],
+    "relatedWordIds": [
+      "vx0212"
+    ],
+    "examples": [
+      {
+        "jp": "鋭い質問をされた。",
+        "ko": "날카로운 질문을 받았다."
+      }
+    ],
+    "audioText": "するどい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0212",
+    "word": "鈍い",
+    "reading": "にぶい",
+    "meanings": [
+      "둔하다",
+      "무디다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "鈍"
+    ],
+    "relatedWordIds": [
+      "vx0211"
+    ],
+    "examples": [
+      {
+        "jp": "反応が鈍い。",
+        "ko": "반응이 둔하다."
+      }
+    ],
+    "audioText": "にぶい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0213",
+    "word": "緩い",
+    "reading": "ゆるい",
+    "meanings": [
+      "느슨하다",
+      "완만하다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "緩"
+    ],
+    "relatedWordIds": [
+      "vx0214"
+    ],
+    "examples": [
+      {
+        "jp": "靴ひもが緩い。",
+        "ko": "신발 끈이 느슨하다."
+      }
+    ],
+    "audioText": "ゆるい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0214",
+    "word": "きつい",
+    "reading": "きつい",
+    "meanings": [
+      "꽉 끼다",
+      "힘들다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [],
+    "relatedWordIds": [
+      "vx0213"
+    ],
+    "examples": [
+      {
+        "jp": "この靴は少しきつい。",
+        "ko": "이 신발은 조금 꽉 낀다."
+      },
+      {
+        "jp": "この仕事は体力的にきつい。",
+        "ko": "이 일은 체력적으로 힘들다."
+      }
+    ],
+    "audioText": "きつい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0215",
+    "word": "粗い",
+    "reading": "あらい",
+    "meanings": [
+      "성기다, 입자가 굵다",
+      "정밀하지 않다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "粗"
+    ],
+    "relatedWordIds": [
+      "vx0216"
+    ],
+    "examples": [
+      {
+        "jp": "この布は目が粗い。",
+        "ko": "이 천은 짜임이 성기다."
+      },
+      {
+        "jp": "画像の解像度が低く、画質が粗い。",
+        "ko": "이미지 해상도가 낮아 화질이 거칠다."
+      }
+    ],
+    "audioText": "あらい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0216",
+    "word": "荒い",
+    "reading": "あらい",
+    "meanings": [
+      "거칠다, 격하다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "荒"
+    ],
+    "relatedWordIds": [
+      "vx0215"
+    ],
+    "examples": [
+      {
+        "jp": "息が荒い。",
+        "ko": "숨이 거칠다."
+      },
+      {
+        "jp": "彼は運転が荒い。",
+        "ko": "그는 운전이 거칠다."
+      }
+    ],
+    "audioText": "あらい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0217",
+    "word": "幼稚",
+    "reading": "ようち",
+    "meanings": [
+      "유치하다"
+    ],
+    "partOfSpeech": "na",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "幼",
+      "稚"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "幼稚な考え方だ。",
+        "ko": "유치한 사고방식이다."
+      }
+    ],
+    "audioText": "ようち",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0218",
+    "word": "器用",
+    "reading": "きよう",
+    "meanings": [
+      "손재주가 좋다",
+      "능숙하다"
+    ],
+    "partOfSpeech": "na",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "器",
+      "用"
+    ],
+    "relatedWordIds": [
+      "vx0219"
+    ],
+    "examples": [
+      {
+        "jp": "彼女は手先が器用だ。",
+        "ko": "그녀는 손재주가 좋다."
+      }
+    ],
+    "audioText": "きよう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0219",
+    "word": "不器用",
+    "reading": "ぶきよう",
+    "meanings": [
+      "서투르다"
+    ],
+    "partOfSpeech": "na",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "핵심 동사·형용사"
+    ],
+    "kanji": [
+      "不",
+      "器",
+      "用"
+    ],
+    "relatedWordIds": [
+      "vx0218"
+    ],
+    "examples": [
+      {
+        "jp": "私は手先が不器用だ。",
+        "ko": "나는 손재주가 없다."
+      }
+    ],
+    "audioText": "ぶきよう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0220",
+    "word": "生きる",
+    "reading": "いきる",
+    "meanings": [
+      "살다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "生"
+    ],
+    "relatedWordIds": [
+      "vx0221",
+      "vx0222",
+      "vx0223",
+      "vx0225",
+      "vx0226",
+      "vx0227",
+      "vx0228"
+    ],
+    "examples": [
+      {
+        "jp": "自分らしく生きたい。",
+        "ko": "나답게 살고 싶다."
+      }
+    ],
+    "audioText": "いきる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0221",
+    "word": "生まれる",
+    "reading": "うまれる",
+    "meanings": [
+      "태어나다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "生"
+    ],
+    "relatedWordIds": [
+      "vx0220",
+      "vx0222",
+      "vx0223",
+      "vx0225",
+      "vx0226",
+      "vx0227",
+      "vx0228"
+    ],
+    "examples": [
+      {
+        "jp": "妹が生まれた。",
+        "ko": "여동생이 태어났다."
+      }
+    ],
+    "audioText": "うまれる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0222",
+    "word": "生活",
+    "reading": "せいかつ",
+    "meanings": [
+      "생활"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "生",
+      "活"
+    ],
+    "relatedWordIds": [
+      "vx0220",
+      "vx0221",
+      "vx0223",
+      "vx0225",
+      "vx0226",
+      "vx0227",
+      "vx0228"
+    ],
+    "examples": [
+      {
+        "jp": "生活に慣れてきた。",
+        "ko": "생활에 익숙해졌다."
+      }
+    ],
+    "audioText": "せいかつ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0223",
+    "word": "生産",
+    "reading": "せいさん",
+    "meanings": [
+      "생산"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "生",
+      "産"
+    ],
+    "relatedWordIds": [
+      "vx0220",
+      "vx0221",
+      "vx0222",
+      "vx0225",
+      "vx0226",
+      "vx0227",
+      "vx0228"
+    ],
+    "examples": [
+      {
+        "jp": "米を生産する。",
+        "ko": "쌀을 생산한다."
+      }
+    ],
+    "audioText": "せいさん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0224",
+    "word": "精算",
+    "reading": "せいさん",
+    "meanings": [
+      "정산"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "精",
+      "算"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "交通費を精算する。",
+        "ko": "교통비를 정산한다."
+      }
+    ],
+    "audioText": "せいさん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0225",
+    "word": "生地",
+    "reading": "きじ",
+    "meanings": [
+      "천",
+      "반죽"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "生",
+      "地"
+    ],
+    "relatedWordIds": [
+      "vx0220",
+      "vx0221",
+      "vx0222",
+      "vx0223",
+      "vx0226",
+      "vx0227",
+      "vx0228"
+    ],
+    "examples": [
+      {
+        "jp": "パンの生地をこねる。",
+        "ko": "빵 반죽을 치댄다."
+      },
+      {
+        "jp": "この生地は柔らかい。",
+        "ko": "이 천은 부드럽다."
+      },
+      {
+        "jp": "この服は柔らかい生地で作られている。",
+        "ko": "이 옷은 부드러운 천으로 만들어져 있다."
+      },
+      {
+        "jp": "丈夫な生地でかばんを作る。",
+        "ko": "튼튼한 천으로 가방을 만든다."
+      }
+    ],
+    "audioText": "きじ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0226",
+    "word": "生",
+    "reading": "なま",
+    "meanings": [
+      "날것",
+      "가공하지 않은 상태"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "生"
+    ],
+    "relatedWordIds": [
+      "vx0220",
+      "vx0221",
+      "vx0222",
+      "vx0223",
+      "vx0225",
+      "vx0227",
+      "vx0228"
+    ],
+    "examples": [
+      {
+        "jp": "魚を生で食べる。",
+        "ko": "생선을 날로 먹는다."
+      }
+    ],
+    "audioText": "なま",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0227",
+    "word": "生える",
+    "reading": "はえる",
+    "meanings": [
+      "나다",
+      "자라다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "生"
+    ],
+    "relatedWordIds": [
+      "vx0220",
+      "vx0221",
+      "vx0222",
+      "vx0223",
+      "vx0225",
+      "vx0226",
+      "vx0228"
+    ],
+    "examples": [
+      {
+        "jp": "庭に草が生える。",
+        "ko": "마당에 풀이 난다."
+      }
+    ],
+    "audioText": "はえる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0228",
+    "word": "生やす",
+    "reading": "はやす",
+    "meanings": [
+      "기르다",
+      "나게 하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "生"
+    ],
+    "relatedWordIds": [
+      "vx0220",
+      "vx0221",
+      "vx0222",
+      "vx0223",
+      "vx0225",
+      "vx0226",
+      "vx0227"
+    ],
+    "examples": [
+      {
+        "jp": "ひげを生やす。",
+        "ko": "수염을 기른다."
+      }
+    ],
+    "audioText": "はやす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0229",
+    "word": "映る",
+    "reading": "うつる",
+    "meanings": [
+      "비치다",
+      "화면에 나오다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "映"
+    ],
+    "relatedWordIds": [
+      "vx0230",
+      "vx0233",
+      "vx0234"
+    ],
+    "examples": [
+      {
+        "jp": "鏡に顔が映る。",
+        "ko": "거울에 얼굴이 비친다."
+      },
+      {
+        "jp": "窓に街の明かりが映っている。",
+        "ko": "창문에 거리의 불빛이 비치고 있다."
+      }
+    ],
+    "audioText": "うつる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0230",
+    "word": "映す",
+    "reading": "うつす",
+    "meanings": [
+      "비추다",
+      "상영하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "映"
+    ],
+    "relatedWordIds": [
+      "vx0229",
+      "vx0233",
+      "vx0234"
+    ],
+    "examples": [
+      {
+        "jp": "画面に写真を映す。",
+        "ko": "화면에 사진을 띄운다."
+      }
+    ],
+    "audioText": "うつす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0231",
+    "word": "写る",
+    "reading": "うつる",
+    "meanings": [
+      "사진에 찍히다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "写"
+    ],
+    "relatedWordIds": [
+      "vx0232",
+      "vx0235"
+    ],
+    "examples": [
+      {
+        "jp": "写真に山が写っている。",
+        "ko": "사진에 산이 찍혀 있다."
+      },
+      {
+        "jp": "集合写真に私も写っている。",
+        "ko": "단체 사진에 나도 찍혀 있다."
+      }
+    ],
+    "audioText": "うつる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0232",
+    "word": "写す",
+    "reading": "うつす",
+    "meanings": [
+      "베끼다, 옮겨 적다",
+      "사진에 담다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "写"
+    ],
+    "relatedWordIds": [
+      "vx0231",
+      "vx0235"
+    ],
+    "examples": [
+      {
+        "jp": "黒板の文字をノートに写す。",
+        "ko": "칠판의 글자를 공책에 옮겨 적는다."
+      }
+    ],
+    "audioText": "うつす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0233",
+    "word": "映像",
+    "reading": "えいぞう",
+    "meanings": [
+      "영상"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "映",
+      "像"
+    ],
+    "relatedWordIds": [
+      "vx0229",
+      "vx0230",
+      "vx0234"
+    ],
+    "examples": [
+      {
+        "jp": "映像を確認する。",
+        "ko": "영상을 확인한다."
+      }
+    ],
+    "audioText": "えいぞう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0234",
+    "word": "映画",
+    "reading": "えいが",
+    "meanings": [
+      "영화"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "映",
+      "画"
+    ],
+    "relatedWordIds": [
+      "vx0229",
+      "vx0230",
+      "vx0233"
+    ],
+    "examples": [
+      {
+        "jp": "映画を見に行く。",
+        "ko": "영화를 보러 간다."
+      }
+    ],
+    "audioText": "えいが",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0235",
+    "word": "撮る",
+    "reading": "とる",
+    "meanings": [
+      "찍다",
+      "촬영하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "撮"
+    ],
+    "relatedWordIds": [
+      "vx0231",
+      "vx0232"
+    ],
+    "examples": [
+      {
+        "jp": "写真を撮る。",
+        "ko": "사진을 찍는다."
+      }
+    ],
+    "audioText": "とる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0236",
+    "word": "取る",
+    "reading": "とる",
+    "meanings": [
+      "잡다",
+      "취하다",
+      "제거하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "取"
+    ],
+    "relatedWordIds": [
+      "v329",
+      "vx0237"
+    ],
+    "examples": [
+      {
+        "jp": "棚から本を取る。",
+        "ko": "선반에서 책을 꺼낸다."
+      }
+    ],
+    "audioText": "とる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0237",
+    "word": "採る",
+    "reading": "とる",
+    "meanings": [
+      "채취하다",
+      "채택하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "採"
+    ],
+    "relatedWordIds": [
+      "v329",
+      "vx0236"
+    ],
+    "examples": [
+      {
+        "jp": "血液を採る。",
+        "ko": "혈액을 채취한다."
+      },
+      {
+        "jp": "新しい方法を採る。",
+        "ko": "새로운 방법을 채택한다."
+      }
+    ],
+    "audioText": "とる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0238",
+    "word": "収集",
+    "reading": "しゅうしゅう",
+    "meanings": [
+      "수집"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "収",
+      "集"
+    ],
+    "relatedWordIds": [
+      "v151",
+      "vx0239"
+    ],
+    "examples": [
+      {
+        "jp": "情報を収集する。",
+        "ko": "정보를 수집한다."
+      }
+    ],
+    "audioText": "しゅうしゅう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0239",
+    "word": "集中",
+    "reading": "しゅうちゅう",
+    "meanings": [
+      "집중"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "集",
+      "中"
+    ],
+    "relatedWordIds": [
+      "v151",
+      "vx0238"
+    ],
+    "examples": [
+      {
+        "jp": "勉強に集中する。",
+        "ko": "공부에 집중한다."
+      }
+    ],
+    "audioText": "しゅうちゅう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0240",
+    "word": "就職",
+    "reading": "しゅうしょく",
+    "meanings": [
+      "취직"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "就",
+      "職"
+    ],
+    "relatedWordIds": [
+      "vx0241"
+    ],
+    "examples": [
+      {
+        "jp": "卒業後に就職する。",
+        "ko": "졸업 후 취직한다."
+      }
+    ],
+    "audioText": "しゅうしょく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0241",
+    "word": "修飾",
+    "reading": "しゅうしょく",
+    "meanings": [
+      "수식"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "修",
+      "飾"
+    ],
+    "relatedWordIds": [
+      "vx0240"
+    ],
+    "examples": [
+      {
+        "jp": "名詞を修飾する。",
+        "ko": "명사를 수식한다."
+      }
+    ],
+    "audioText": "しゅうしょく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0242",
+    "word": "出張",
+    "reading": "しゅっちょう",
+    "meanings": [
+      "출장"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "出",
+      "張"
+    ],
+    "relatedWordIds": [
+      "vx0243",
+      "vx0244",
+      "vx0245",
+      "vx0246"
+    ],
+    "examples": [
+      {
+        "jp": "大阪へ出張する。",
+        "ko": "오사카로 출장 간다."
+      }
+    ],
+    "audioText": "しゅっちょう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0243",
+    "word": "出発",
+    "reading": "しゅっぱつ",
+    "meanings": [
+      "출발"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "出",
+      "発"
+    ],
+    "relatedWordIds": [
+      "vx0242",
+      "vx0244",
+      "vx0245",
+      "vx0246"
+    ],
+    "examples": [
+      {
+        "jp": "朝七時に出発する。",
+        "ko": "아침 일곱 시에 출발한다."
+      }
+    ],
+    "audioText": "しゅっぱつ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0244",
+    "word": "出入口",
+    "reading": "でいりぐち",
+    "meanings": [
+      "출입구"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "出",
+      "入",
+      "口"
+    ],
+    "relatedWordIds": [
+      "vx0242",
+      "vx0243",
+      "vx0245",
+      "vx0246"
+    ],
+    "examples": [
+      {
+        "jp": "出入口をふさがないでください。",
+        "ko": "출입구를 막지 말아 주세요."
+      }
+    ],
+    "audioText": "でいりぐち",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0245",
+    "word": "入口",
+    "reading": "いりぐち",
+    "meanings": [
+      "입구"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "入",
+      "口"
+    ],
+    "relatedWordIds": [
+      "vx0242",
+      "vx0243",
+      "vx0244",
+      "vx0246"
+    ],
+    "examples": [
+      {
+        "jp": "入口で待っている。",
+        "ko": "입구에서 기다리고 있다."
+      }
+    ],
+    "audioText": "いりぐち",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0246",
+    "word": "出口",
+    "reading": "でぐち",
+    "meanings": [
+      "출구"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "出",
+      "口"
+    ],
+    "relatedWordIds": [
+      "vx0242",
+      "vx0243",
+      "vx0244",
+      "vx0245"
+    ],
+    "examples": [
+      {
+        "jp": "出口はどこですか。",
+        "ko": "출구는 어디인가요?"
+      }
+    ],
+    "audioText": "でぐち",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0247",
+    "word": "近所",
+    "reading": "きんじょ",
+    "meanings": [
+      "근처",
+      "이웃"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "近",
+      "所"
+    ],
+    "relatedWordIds": [
+      "vx0248",
+      "vx0249",
+      "vx0250"
+    ],
+    "examples": [
+      {
+        "jp": "近所の店で買った。",
+        "ko": "근처 가게에서 샀다."
+      }
+    ],
+    "audioText": "きんじょ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0248",
+    "word": "近づく",
+    "reading": "ちかづく",
+    "meanings": [
+      "가까워지다",
+      "다가가다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "近"
+    ],
+    "relatedWordIds": [
+      "vx0247",
+      "vx0249",
+      "vx0250"
+    ],
+    "examples": [
+      {
+        "jp": "台風が近づいている。",
+        "ko": "태풍이 다가오고 있다."
+      }
+    ],
+    "audioText": "ちかづく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0249",
+    "word": "近づける",
+    "reading": "ちかづける",
+    "meanings": [
+      "가까이 가져가다, 접근시키다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "近"
+    ],
+    "relatedWordIds": [
+      "vx0247",
+      "vx0248",
+      "vx0250"
+    ],
+    "examples": [
+      {
+        "jp": "火に紙を近づけないで。",
+        "ko": "불 가까이에 종이를 가져가지 마."
+      }
+    ],
+    "audioText": "ちかづける",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0250",
+    "word": "近道",
+    "reading": "ちかみち",
+    "meanings": [
+      "지름길"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "近",
+      "道"
+    ],
+    "relatedWordIds": [
+      "vx0247",
+      "vx0248",
+      "vx0249"
+    ],
+    "examples": [
+      {
+        "jp": "近道を通って帰る。",
+        "ko": "지름길로 돌아간다."
+      }
+    ],
+    "audioText": "ちかみち",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0251",
+    "word": "解凍",
+    "reading": "かいとう",
+    "meanings": [
+      "해동"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "解",
+      "凍"
+    ],
+    "relatedWordIds": [
+      "vx0092"
+    ],
+    "examples": [
+      {
+        "jp": "冷凍肉を解凍する。",
+        "ko": "냉동 고기를 해동한다."
+      }
+    ],
+    "audioText": "かいとう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0252",
+    "word": "解散",
+    "reading": "かいさん",
+    "meanings": [
+      "해산"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "解",
+      "散"
+    ],
+    "relatedWordIds": [],
+    "examples": [
+      {
+        "jp": "会議の後で解散した。",
+        "ko": "회의 후 해산했다."
+      }
+    ],
+    "audioText": "かいさん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0253",
+    "word": "開放",
+    "reading": "かいほう",
+    "meanings": [
+      "개방"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "開",
+      "放"
+    ],
+    "relatedWordIds": [
+      "vx0254"
+    ],
+    "examples": [
+      {
+        "jp": "庭園を一般に開放する。",
+        "ko": "정원을 일반에 개방한다."
+      },
+      {
+        "jp": "休日は校庭を地域の住民に開放している。",
+        "ko": "휴일에는 운동장을 지역 주민에게 개방하고 있다."
+      }
+    ],
+    "audioText": "かいほう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0254",
+    "word": "解放",
+    "reading": "かいほう",
+    "meanings": [
+      "해방"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "解",
+      "放"
+    ],
+    "relatedWordIds": [
+      "vx0253"
+    ],
+    "examples": [
+      {
+        "jp": "緊張から解放された。",
+        "ko": "긴장에서 벗어났다."
+      },
+      {
+        "jp": "長い仕事が終わり、重圧から解放された。",
+        "ko": "긴 일이 끝나 부담감에서 벗어났다."
+      }
+    ],
+    "audioText": "かいほう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0255",
+    "word": "交際",
+    "reading": "こうさい",
+    "meanings": [
+      "교제"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "交",
+      "際"
+    ],
+    "relatedWordIds": [
+      "v191",
+      "vx0256",
+      "vx0257"
+    ],
+    "examples": [
+      {
+        "jp": "彼と交際している。",
+        "ko": "그와 교제하고 있다."
+      }
+    ],
+    "audioText": "こうさい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0256",
+    "word": "交番",
+    "reading": "こうばん",
+    "meanings": [
+      "파출소"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "交",
+      "番"
+    ],
+    "relatedWordIds": [
+      "v191",
+      "vx0255",
+      "vx0257"
+    ],
+    "examples": [
+      {
+        "jp": "交番で道を聞く。",
+        "ko": "파출소에서 길을 묻는다."
+      }
+    ],
+    "audioText": "こうばん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0257",
+    "word": "交差",
+    "reading": "こうさ",
+    "meanings": [
+      "교차"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "交",
+      "差"
+    ],
+    "relatedWordIds": [
+      "v191",
+      "vx0255",
+      "vx0256"
+    ],
+    "examples": [
+      {
+        "jp": "二つの道路が交差する。",
+        "ko": "두 도로가 교차한다."
+      }
+    ],
+    "audioText": "こうさ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0258",
+    "word": "公園",
+    "reading": "こうえん",
+    "meanings": [
+      "공원"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "公",
+      "園"
+    ],
+    "relatedWordIds": [
+      "vx0259",
+      "vx0260"
+    ],
+    "examples": [
+      {
+        "jp": "公園を散歩する。",
+        "ko": "공원을 산책한다."
+      }
+    ],
+    "audioText": "こうえん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0259",
+    "word": "講演",
+    "reading": "こうえん",
+    "meanings": [
+      "강연"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "講",
+      "演"
+    ],
+    "relatedWordIds": [
+      "vx0258",
+      "vx0260"
+    ],
+    "examples": [
+      {
+        "jp": "講演を聞きに行く。",
+        "ko": "강연을 들으러 간다."
+      }
+    ],
+    "audioText": "こうえん",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "vx0260",
+    "word": "公演",
+    "reading": "こうえん",
+    "meanings": [
+      "공연"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": null,
+    "level": "unclassified",
+    "difficulty": "medium",
+    "themes": [
+      "한자·발음 비교"
+    ],
+    "kanji": [
+      "公",
+      "演"
+    ],
+    "relatedWordIds": [
+      "vx0258",
+      "vx0259"
+    ],
+    "examples": [
+      {
+        "jp": "来月の公演を楽しみにしている。",
+        "ko": "다음 달 공연을 기대하고 있다."
+      }
+    ],
+    "audioText": "こうえん",
     "conjugationOverrides": {}
   }
 ]
