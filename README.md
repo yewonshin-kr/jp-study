@@ -75,3 +75,11 @@ Node.js 18 이상에서 `npm test` 실행. 외부 패키지 설치 불필요.
 
 ## v0.8
 - 어미 변화표 목차 및 상세 화면, 기본형 의미, 전체 커리큘럼 진입 버튼 명확화.
+
+## v0.9 개인 어휘
+어휘 노트의 + 버튼으로 개별/TSV 등록. 일본어 표기와 읽기를 NFKC 및 가나 정규화하여 중복 차단. 기본 어휘와 개인 어휘를 함께 검사합니다. 개인 어휘는 기존 백업 JSON의 personal 배열에 저장하며 학습 기록 초기화 시 보존합니다. 이전 백업을 복원하면 개인 어휘도 백업 시점으로 교체됩니다. 기본 콘텐츠 업데이트와 충돌하는 개인 어휘는 중복 표시 및 출제하지 않습니다. 사전/AI API 없음. 브라우저 UI 및 실기기 검증은 별도 필요합니다.
+
+## v0.10
+- Concept and vocabulary lessons advance directly without quiz results; completion and skip still save progress.
+- Muted dark-mode blue palette; light mode unchanged.
+- Updated service worker and asset version.
