@@ -1,4 +1,4 @@
-import {conjugate,labels} from './conjugation.js';
+import {conjugate,labels} from './conjugation.js?v=5';
 export const endings=['う','つ','る','ぬ','む','ぶ','く','ぐ','す'];
 const words=['会う','待つ','帰る','死ぬ','飲む','遊ぶ','書く','急ぐ','話す'];
 const groups=[['명사','noun',['先生','学生']],['な형용사','na',['好き','静か']],['い형용사','i',['高い','おいしい']],['1G 동사','verb',words,1],['2G 동사','verb',['食べる','見る'],2],['3G 동사','verb',['する','来る'],3]];

@@ -55,3 +55,10 @@ Node.js 18 이상에서 `npm test` 실행. 외부 패키지 설치 불필요.
 - SVG 아이콘 및 예문별 TTS 재생/정지 상태.
 - 설정 > 앱 설치 / 바로가기 추가: 지원 브라우저에서는 설치 프롬프트, 그 외에는 수동 설치 안내. iOS Safari 공유 > 홈 화면에 추가. HTTPS(GitHub Pages) 또는 localhost 필요. 기존 서비스 워커 캐시 v4.
 - 실제 기기 설치 및 음성 재생은 별도 확인 필요. 기존 localStorage 키 유지. 설치 환경에 따라 저장소가 분리될 수 있으므로 설치 전 JSON 백업 권장.
+
+## v0.5
+- Online requests bypass HTTP cache; offline requests use the app cache. Versioned entry and module URLs, worker updateViaCache none. No update dialog. Older workers may require a one-time close/reopen or unregister; do not clear localStorage.
+- Settings: removed install and voice sections; native browser PWA installation remains. Equal-width backup buttons with 12px gap.
+- Study: icon-only close, no settings, previous Lesson navigation with saved unfinished sessions. Result next button follows the current Unit order.
+- Notes: grammar category index and detail, vocabulary-only search.
+- Existing storage key and content unchanged. Browser/device UI and update transition not tested.
