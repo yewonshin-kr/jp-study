@@ -1,4 +1,4 @@
-# 일본어 노트 · N3
+# ARINOKOTOBA
 
 PRD v1.0 기반 초기 기능 검증용 정적 웹앱입니다. 전체 N3 교재가 아닙니다. 샘플 40개 어휘, 4개 문법 묶음, 5개 Unit을 포함합니다. 기존 어미 변화표 원본은 conjugation-table.html에 보존했습니다.
 
@@ -62,3 +62,13 @@ Node.js 18 이상에서 `npm test` 실행. 외부 패키지 설치 불필요.
 - Study: icon-only close, no settings, previous Lesson navigation with saved unfinished sessions. Result next button follows the current Unit order.
 - Notes: grammar category index and detail, vocabulary-only search.
 - Existing storage key and content unchanged. Browser/device UI and update transition not tested.
+
+## v0.6
+- Home shows only the current chapter; full curriculum is a separate screen via 전체 보기.
+- Unit metadata line removed; training labels unified and stacked icon rows added.
+- Settings icon has no border or background. Storage schema unchanged.
+
+## v0.7
+- ARINOKOTOBA branding and approved icon (180/192/512 px).
+- Retains v0.6 home, curriculum and training layout; storage key unchanged.
+- Existing installed shortcuts may retain the old icon/name until reinstalled. Back up learning records first.

@@ -1,5 +1,5 @@
-const CACHE='jp-study-v5';
-const ASSETS=['./','./index.html','./app.js?v=5','./notes.js?v=5','./icons.js?v=5','./conjugation.js?v=5','./style.css?v=5','./data/vocabulary.json','./data/grammar.json','./data/curriculum.json','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='jp-study-v7';
+const ASSETS=['./','./index.html','./app.js?v=7','./notes.js?v=7','./icons.js?v=7','./conjugation.js?v=7','./style.css?v=7','./data/vocabulary.json','./data/grammar.json','./data/curriculum.json','./manifest.webmanifest?v=7','./icon-180.png?v=7','./icon-192.png?v=7','./icon-512.png?v=7'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(ASSETS.map(url=>new Request(url,{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('jp-study-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin||!r.url.startsWith(self.registration.scope))return;e.respondWith((async()=>{const c=await caches.open(CACHE);try{const response=await fetch(r,{cache:'no-store'});if(response.ok)await c.put(r,response.clone());return response}catch{return await c.match(r)||(r.mode==='navigate'?await c.match('./index.html'):null)||Response.error()}})())});
