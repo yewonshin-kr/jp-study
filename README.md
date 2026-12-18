@@ -1,6 +1,7 @@
 # 일본어 노트 · N3
 
 PRD v1.0 기반 초기 기능 검증용 정적 웹앱입니다. 전체 N3 교재가 아닙니다. 샘플 40개 어휘, 4개 문법 묶음, 5개 Unit을 포함합니다. 기존 어미 변화표 원본은 conjugation-table.html에 보존했습니다.
+주소 : https://yewonshin-kr.github.io/my-schedule/
 
 ## GitHub Pages 배포
 1. GitHub에서 새 repository를 생성합니다.
