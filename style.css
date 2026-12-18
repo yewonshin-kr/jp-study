@@ -22,3 +22,21 @@ html.no-pull-refresh,html.no-pull-refresh body{overscroll-behavior-y:none}
 
 /* Consistent sans-serif typography, including translated examples and controls. */
 body, #app, nav, button, input, select, textarea, summary, small, em, i, ruby, rt { font-family: inherit; }
+/* Grammar note: content-driven sections */
+.grammar-note.structured .topic-rule{margin:24px 0;}
+.grammar-note.structured .topic-rule h3{font-size:1.12rem;line-height:1.5;margin:0 0 10px;}
+.grammar-note.structured .note-body{display:grid;gap:12px;line-height:1.75;min-width:0;}
+.note-body p{margin:0;overflow-wrap:anywhere;}
+.note-body .note-formula{padding:10px 12px;border-radius:8px;background:var(--surface2,rgba(128,128,128,.09));font-weight:650;overflow-wrap:anywhere;}
+.note-body .note-list{border:1px solid rgba(128,128,128,.23);border-radius:10px;overflow:hidden;}
+.note-body .note-line{padding:9px 12px;overflow-wrap:anywhere;}
+.note-body .note-line+.note-line{border-top:1px solid rgba(128,128,128,.19);}
+.note-body .note-change{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:12px;align-items:start;}
+.note-body .note-change>span{min-width:0;overflow-wrap:anywhere;}
+.note-body .note-change>span+span{border-left:1px solid rgba(128,128,128,.2);padding-left:10px;}
+.note-body .note-gloss{display:block;font-size:.86em;opacity:.8;font-weight:400;}
+.note-body .note-exception{border-inline-start:3px solid currentColor;padding:8px 12px;background:rgba(128,128,128,.07);border-radius:4px;}
+
+.note-comparison{border:1px solid var(--line,rgba(128,128,128,.25));border-radius:10px;overflow:hidden}.note-compare-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px;padding:12px;align-items:start}.note-compare-row+.note-compare-row{border-top:1px solid var(--line,rgba(128,128,128,.25))}.note-compare-row>div{min-width:0;overflow-wrap:anywhere}.note-compare-row small{display:block;color:var(--muted);line-height:1.5}.note-compare-row b{color:var(--accent)}@media(max-width:340px){.note-compare-row{grid-template-columns:1fr;gap:6px}}
+
+.grammar-note.structured .topic-rule h3{color:inherit}.note-compare-row b{color:var(--primary)}.dark .note-compare-row b{color:#a8baff}
