@@ -1,0 +1,94 @@
+[
+  {
+    "id": "g1",
+    "pattern": "현재형 · 정중형",
+    "meanings": [
+      "~다 / ~입니다"
+    ],
+    "category": "기초 어미 변화",
+    "connection": "명사·な형용사 + だ / です, 동사 ます형",
+    "description": "1G는 う단을 い단으로 바꾸고 ます를 붙입니다. 2G는 る를 뺍니다.",
+    "examples": [
+      {
+        "jp": "毎日、本を読みます。",
+        "ko": "매일 책을 읽습니다."
+      }
+    ],
+    "forms": [
+      "plain",
+      "polite",
+      "question"
+    ]
+  },
+  {
+    "id": "g2",
+    "pattern": "과거형 · 부정형",
+    "meanings": [
+      "~했다 / ~하지 않는다"
+    ],
+    "category": "기초 어미 변화",
+    "connection": "た형 / ない형",
+    "description": "1G의 과거형은 마지막 음절에 따라 달라집니다. 부정은 あ단 + ない (う → わ).",
+    "examples": [
+      {
+        "jp": "昨日、学校へ行かなかった。",
+        "ko": "어제 학교에 가지 않았다."
+      }
+    ],
+    "forms": [
+      "past",
+      "politePast",
+      "negative",
+      "politeNegative",
+      "negativePast",
+      "politeNegativePast"
+    ]
+  },
+  {
+    "id": "g3",
+    "pattern": "て형 · ば형",
+    "meanings": [
+      "~하고 / ~하면"
+    ],
+    "category": "테형 활용",
+    "connection": "て형 / ば형",
+    "description": "1G: う·つ·る → って, ぬ·む·ぶ → んで, く → いて, ぐ → いで, す → して. 行く는 行って.",
+    "examples": [
+      {
+        "jp": "本を読んで、寝ます。",
+        "ko": "책을 읽고 잡니다."
+      }
+    ],
+    "forms": [
+      "te",
+      "conditional",
+      "negativeConditional"
+    ]
+  },
+  {
+    "id": "g4",
+    "pattern": "가능 · 의지 · 수동 · 사역",
+    "meanings": [
+      "~할 수 있다 / ~하자 / ~하게 하다"
+    ],
+    "category": "기타 주요 문형",
+    "connection": "동사 활용",
+    "description": "1G 가능형은 え단 + る, 수동은 あ단 + れる, 사역은 あ단 + せる. 2G 가능·수동은 られる.",
+    "examples": [
+      {
+        "jp": "日本語が話せる。",
+        "ko": "일본어를 말할 수 있다."
+      }
+    ],
+    "forms": [
+      "potential",
+      "negativePotential",
+      "volitional",
+      "politeVolitional",
+      "imperative",
+      "prohibition",
+      "passive",
+      "causative"
+    ]
+  }
+]

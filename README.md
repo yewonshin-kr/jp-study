@@ -1,0 +1,40 @@
+# 일본어 노트 · N3
+
+PRD v1.0 기반 초기 기능 검증용 정적 웹앱입니다. 전체 N3 교재가 아닙니다. 샘플 40개 어휘, 4개 문법 묶음, 5개 Unit을 포함합니다. 기존 어미 변화표 원본은 conjugation-table.html에 보존했습니다.
+
+## GitHub Pages 배포
+1. GitHub에서 새 repository를 생성합니다.
+2. ZIP을 풀고 내부 파일과 폴더를 repository 루트에 업로드합니다. index.html이 루트에 있어야 합니다.
+3. Settings > Pages > Build and deployment에서 Deploy from a branch를 선택합니다.
+4. main / (root)를 선택하고 Save합니다. 배포 완료 후 표시된 URL에 접속합니다.
+
+## 로컬 실행
+Python 3가 설치된 환경에서 프로젝트 폴더로 이동하여 `python3 -m http.server 8000` 실행 후 http://localhost:8000 접속. HTML 파일을 직접 더블클릭하면 JSON fetch가 차단될 수 있습니다.
+
+## 테스트
+Node.js 18 이상에서 `npm test` 실행. 외부 패키지 설치 불필요.
+
+## 구조
+- index.html / style.css / app.js: UI 및 학습 흐름
+- conjugation.js: 활용형 규칙 및 예외 처리
+- data/vocabulary.json: 어휘, 품사, 그룹, 읽기, 의미, 예외
+- data/grammar.json: 문법, 예문, 활용형 ID
+- data/curriculum.json: Chapter/Unit/Lesson 및 콘텐츠 연결
+- conjugation-table.html: 사용자 원본 A4 참고표
+- sw.js / manifest.webmanifest: PWA 및 오프라인 캐시
+- tests/: 활용형 단위 테스트
+- PRD.md: 원본 요구사항
+
+## 콘텐츠 추가
+고유 ID를 유지하며 JSON에 추가하고 curriculum의 grammarIds/vocabularyIds에 연결합니다. verbGroup은 1/2/3, partOfSpeech는 noun/na/i/verb. conjugationOverrides는 활용형 ID를 키로, 허용 답안 문자열 배열을 값으로 사용합니다. 기존 ID를 변경하면 과거 학습 기록 연결이 끊길 수 있습니다. 새 배포에서 캐시 이름을 갱신하는 것을 권장합니다.
+
+## 구현 범위와 제한
+- 외부 의존성 없는 ES modules + JSON 방식으로 구현했습니다. React/Vite 빌드 과정은 없습니다.
+- 샘플은 기능 검증용이며 난이도 태그는 임시입니다. 전체 JLPT 범위나 실제 소요 시간은 검증되지 않았습니다.
+- 객관식, 직접 회상, 음성 문제를 구현했습니다. 매칭, 문장 조립, 문맥 빈칸, 복합 변환, 역방향 활용, 유사 문형/오류 찾기는 후속 구현입니다.
+- 오답 빈도 기반 가중치와 이전 Unit 혼합 출제를 적용했습니다. PRD의 정확한 난이도/복습 슬롯 비율 및 유형별 숙련도는 미구현입니다.
+- 활용형은 표준형을 중심으로 출제하며 회화 축약형은 별도 문제로 제공하지 않습니다. 어휘 예문/관련어 데이터는 일부 비어 있습니다.
+- Unit의 Lesson별 결과를 제공하며 전체 Unit 통합 결과는 후속 구현입니다. 랜덤 게임 중단 시 답변 기록은 유지되지만 세션 재개는 지원하지 않습니다.
+- 저장은 localStorage 기반입니다. 백업은 기존 기록을 교체합니다. 계정/서버 동기화 없음.
+- 일본어 음성 설치 여부에 따라 TTS 사용 가능 여부가 달라집니다. 실제 모바일 Safari/Chrome, PWA 설치, 오프라인 및 배포 환경 검증은 필요합니다.
+- 자동 테스트는 활용형 모듈 중심이며 전체 UI E2E 테스트는 수행하지 않았습니다.

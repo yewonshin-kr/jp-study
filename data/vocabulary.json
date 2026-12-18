@@ -1,0 +1,885 @@
+[
+  {
+    "id": "v1",
+    "word": "先生",
+    "reading": "せんせい",
+    "meanings": [
+      "선생님"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "先",
+      "生"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "せんせい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v2",
+    "word": "学生",
+    "reading": "がくせい",
+    "meanings": [
+      "학생"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "学",
+      "生"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "がくせい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v3",
+    "word": "好き",
+    "reading": "すき",
+    "meanings": [
+      "좋아함"
+    ],
+    "partOfSpeech": "na",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "好"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "すき",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v4",
+    "word": "静か",
+    "reading": "しずか",
+    "meanings": [
+      "조용하다"
+    ],
+    "partOfSpeech": "na",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "静"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "しずか",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v5",
+    "word": "おいしい",
+    "reading": "おいしい",
+    "meanings": [
+      "맛있다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "おいしい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v6",
+    "word": "忙しい",
+    "reading": "いそがしい",
+    "meanings": [
+      "바쁘다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "忙"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "いそがしい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v7",
+    "word": "会う",
+    "reading": "あう",
+    "meanings": [
+      "만나다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "会"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "あう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v8",
+    "word": "飲む",
+    "reading": "のむ",
+    "meanings": [
+      "마시다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "飲"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "のむ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v9",
+    "word": "書く",
+    "reading": "かく",
+    "meanings": [
+      "쓰다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "書"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "かく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v10",
+    "word": "話す",
+    "reading": "はなす",
+    "meanings": [
+      "말하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "話"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "はなす",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v11",
+    "word": "見る",
+    "reading": "みる",
+    "meanings": [
+      "보다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "見"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "みる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v12",
+    "word": "食べる",
+    "reading": "たべる",
+    "meanings": [
+      "먹다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "食"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "たべる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v13",
+    "word": "来る",
+    "reading": "くる",
+    "meanings": [
+      "오다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 3,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "来"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "くる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v14",
+    "word": "する",
+    "reading": "する",
+    "meanings": [
+      "하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 3,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "する",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v15",
+    "word": "行く",
+    "reading": "いく",
+    "meanings": [
+      "가다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "行"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "いく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v16",
+    "word": "急ぐ",
+    "reading": "いそぐ",
+    "meanings": [
+      "서두르다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "急"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "いそぐ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v17",
+    "word": "待つ",
+    "reading": "まつ",
+    "meanings": [
+      "기다리다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "待"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "まつ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v18",
+    "word": "帰る",
+    "reading": "かえる",
+    "meanings": [
+      "돌아가다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "帰"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "かえる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v19",
+    "word": "遊ぶ",
+    "reading": "あそぶ",
+    "meanings": [
+      "놀다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "遊"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "あそぶ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v20",
+    "word": "死ぬ",
+    "reading": "しぬ",
+    "meanings": [
+      "죽다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "死"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "しぬ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v21",
+    "word": "起きる",
+    "reading": "おきる",
+    "meanings": [
+      "일어나다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "起"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "おきる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v22",
+    "word": "寝る",
+    "reading": "ねる",
+    "meanings": [
+      "자다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "寝"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "ねる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v23",
+    "word": "勉強する",
+    "reading": "べんきょうする",
+    "meanings": [
+      "공부하다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 3,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [
+      "勉",
+      "強"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "べんきょうする",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v24",
+    "word": "いい",
+    "reading": "いい",
+    "meanings": [
+      "좋다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "일상"
+    ],
+    "kanji": [],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "いい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v25",
+    "word": "電車",
+    "reading": "でんしゃ",
+    "meanings": [
+      "전철"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "電",
+      "車"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "でんしゃ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v26",
+    "word": "駅",
+    "reading": "えき",
+    "meanings": [
+      "역"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "駅"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "えき",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v27",
+    "word": "会社",
+    "reading": "かいしゃ",
+    "meanings": [
+      "회사"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "会",
+      "社"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "かいしゃ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v28",
+    "word": "仕事",
+    "reading": "しごと",
+    "meanings": [
+      "일"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "仕",
+      "事"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "しごと",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v29",
+    "word": "便利",
+    "reading": "べんり",
+    "meanings": [
+      "편리하다"
+    ],
+    "partOfSpeech": "na",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "便",
+      "利"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "べんり",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v30",
+    "word": "難しい",
+    "reading": "むずかしい",
+    "meanings": [
+      "어렵다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "難"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "むずかしい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v31",
+    "word": "新しい",
+    "reading": "あたらしい",
+    "meanings": [
+      "새롭다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "新"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "あたらしい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v32",
+    "word": "古い",
+    "reading": "ふるい",
+    "meanings": [
+      "오래되다"
+    ],
+    "partOfSpeech": "i",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "古"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "ふるい",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v33",
+    "word": "買う",
+    "reading": "かう",
+    "meanings": [
+      "사다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "買"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "かう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v34",
+    "word": "読む",
+    "reading": "よむ",
+    "meanings": [
+      "읽다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "読"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "よむ",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v35",
+    "word": "聞く",
+    "reading": "きく",
+    "meanings": [
+      "듣다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "聞"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "きく",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v36",
+    "word": "作る",
+    "reading": "つくる",
+    "meanings": [
+      "만들다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 1,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "作"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "つくる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v37",
+    "word": "教える",
+    "reading": "おしえる",
+    "meanings": [
+      "가르치다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "教"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "おしえる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v38",
+    "word": "忘れる",
+    "reading": "わすれる",
+    "meanings": [
+      "잊다"
+    ],
+    "partOfSpeech": "verb",
+    "verbGroup": 2,
+    "level": "sample",
+    "difficulty": "medium",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "忘"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "わすれる",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v39",
+    "word": "旅行",
+    "reading": "りょこう",
+    "meanings": [
+      "여행"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "hard",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "旅",
+      "行"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "りょこう",
+    "conjugationOverrides": {}
+  },
+  {
+    "id": "v40",
+    "word": "予定",
+    "reading": "よてい",
+    "meanings": [
+      "예정"
+    ],
+    "partOfSpeech": "noun",
+    "verbGroup": 0,
+    "level": "sample",
+    "difficulty": "easy",
+    "themes": [
+      "생활·업무"
+    ],
+    "kanji": [
+      "予",
+      "定"
+    ],
+    "relatedWordIds": [],
+    "examples": [],
+    "audioText": "よてい",
+    "conjugationOverrides": {}
+  }
+]
