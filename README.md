@@ -1,7 +1,6 @@
 # 일본어 노트 · N3
 
 PRD v1.0 기반 초기 기능 검증용 정적 웹앱입니다. 전체 N3 교재가 아닙니다. 샘플 40개 어휘, 4개 문법 묶음, 5개 Unit을 포함합니다. 기존 어미 변화표 원본은 conjugation-table.html에 보존했습니다.
-주소 : [https://yewonshin-kr.github.io/my-schedule/](https://yewonshin-kr.github.io/jp-study/)
 
 ## GitHub Pages 배포
 1. GitHub에서 새 repository를 생성합니다.
@@ -39,3 +38,14 @@ Node.js 18 이상에서 `npm test` 실행. 외부 패키지 설치 불필요.
 - 저장은 localStorage 기반입니다. 백업은 기존 기록을 교체합니다. 계정/서버 동기화 없음.
 - 일본어 음성 설치 여부에 따라 TTS 사용 가능 여부가 달라집니다. 실제 모바일 Safari/Chrome, PWA 설치, 오프라인 및 배포 환경 검증은 필요합니다.
 - 자동 테스트는 활용형 모듈 중심이며 전체 UI E2E 테스트는 수행하지 않았습니다.
+
+## v0.2 변경 사항
+- 문제 지시문을 크게 표시하고 보통형/정중형 및 비종결 활용형을 구분합니다. 신규 문제는 객관식만 출제합니다. 기존 미응답 회상 문제는 객관식으로 전환합니다.
+- 느린 음성 제거, 공통 설정 아이콘, 상단 여백 및 홈 진행률 대비 개선.
+- 품사 탭 기반 활용형 노트, 40개 샘플 어휘 예문 및 4개 문법 노트 보강. A4 원본은 인쇄용으로 유지합니다.
+- 기존 localStorage 키 유지. 서비스 워커 캐시 v2. 모바일 실기기 검증은 아직 하지 않았습니다.
+
+## v0.3
+- Meaning hint toggle; no part-of-speech hint before answering.
+- Form-first conjugation notes; chapter accordion on home and records; inline example audio; calendar and navigation styling.
+- Browser/device visual QA pending.

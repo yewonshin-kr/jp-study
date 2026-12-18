@@ -18,7 +18,12 @@
       "生"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "先生に聞きます。",
+        "ko": "선생님께 묻습니다."
+      }
+    ],
     "audioText": "せんせい",
     "conjugationOverrides": {}
   },
@@ -41,7 +46,12 @@
       "生"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "学生です。",
+        "ko": "학생입니다."
+      }
+    ],
     "audioText": "がくせい",
     "conjugationOverrides": {}
   },
@@ -63,7 +73,12 @@
       "好"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "音楽が好きです。",
+        "ko": "음악을 좋아합니다."
+      }
+    ],
     "audioText": "すき",
     "conjugationOverrides": {}
   },
@@ -85,7 +100,12 @@
       "静"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "ここは静かです。",
+        "ko": "여기는 조용합니다."
+      }
+    ],
     "audioText": "しずか",
     "conjugationOverrides": {}
   },
@@ -105,7 +125,12 @@
     ],
     "kanji": [],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "この料理はおいしいです。",
+        "ko": "이 요리는 맛있습니다."
+      }
+    ],
     "audioText": "おいしい",
     "conjugationOverrides": {}
   },
@@ -127,7 +152,12 @@
       "忙"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "今日は忙しいです。",
+        "ko": "오늘은 바쁩니다."
+      }
+    ],
     "audioText": "いそがしい",
     "conjugationOverrides": {}
   },
@@ -149,7 +179,12 @@
       "会"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "友達に会います。",
+        "ko": "친구를 만납니다."
+      }
+    ],
     "audioText": "あう",
     "conjugationOverrides": {}
   },
@@ -171,7 +206,12 @@
       "飲"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "水を飲みます。",
+        "ko": "물을 마십니다."
+      }
+    ],
     "audioText": "のむ",
     "conjugationOverrides": {}
   },
@@ -193,7 +233,12 @@
       "書"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "手紙を書きます。",
+        "ko": "편지를 씁니다."
+      }
+    ],
     "audioText": "かく",
     "conjugationOverrides": {}
   },
@@ -215,7 +260,12 @@
       "話"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "日本語で話します。",
+        "ko": "일본어로 이야기합니다."
+      }
+    ],
     "audioText": "はなす",
     "conjugationOverrides": {}
   },
@@ -237,7 +287,12 @@
       "見"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "映画を見ます。",
+        "ko": "영화를 봅니다."
+      }
+    ],
     "audioText": "みる",
     "conjugationOverrides": {}
   },
@@ -259,7 +314,12 @@
       "食"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "朝ご飯を食べます。",
+        "ko": "아침을 먹습니다."
+      }
+    ],
     "audioText": "たべる",
     "conjugationOverrides": {}
   },
@@ -281,7 +341,12 @@
       "来"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "明日、友達が来ます。",
+        "ko": "내일 친구가 옵니다."
+      }
+    ],
     "audioText": "くる",
     "conjugationOverrides": {}
   },
@@ -301,7 +366,12 @@
     ],
     "kanji": [],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "運動をします。",
+        "ko": "운동을 합니다."
+      }
+    ],
     "audioText": "する",
     "conjugationOverrides": {}
   },
@@ -323,7 +393,12 @@
       "行"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "学校へ行きます。",
+        "ko": "학교에 갑니다."
+      }
+    ],
     "audioText": "いく",
     "conjugationOverrides": {}
   },
@@ -345,7 +420,12 @@
       "急"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "駅まで急ぎます。",
+        "ko": "역까지 서둘러 갑니다."
+      }
+    ],
     "audioText": "いそぐ",
     "conjugationOverrides": {}
   },
@@ -367,7 +447,12 @@
       "待"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "バスを待ちます。",
+        "ko": "버스를 기다립니다."
+      }
+    ],
     "audioText": "まつ",
     "conjugationOverrides": {}
   },
@@ -389,7 +474,12 @@
       "帰"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "家に帰ります。",
+        "ko": "집에 돌아갑니다."
+      }
+    ],
     "audioText": "かえる",
     "conjugationOverrides": {}
   },
@@ -411,7 +501,12 @@
       "遊"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "公園で遊びます。",
+        "ko": "공원에서 놉니다."
+      }
+    ],
     "audioText": "あそぶ",
     "conjugationOverrides": {}
   },
@@ -433,7 +528,12 @@
       "死"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "花が枯れて虫が死んだ。",
+        "ko": "꽃이 시들고 벌레가 죽었다."
+      }
+    ],
     "audioText": "しぬ",
     "conjugationOverrides": {}
   },
@@ -455,7 +555,12 @@
       "起"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "朝六時に起きます。",
+        "ko": "아침 여섯 시에 일어납니다."
+      }
+    ],
     "audioText": "おきる",
     "conjugationOverrides": {}
   },
@@ -477,7 +582,12 @@
       "寝"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "早く寝ます。",
+        "ko": "일찍 잡니다."
+      }
+    ],
     "audioText": "ねる",
     "conjugationOverrides": {}
   },
@@ -500,7 +610,12 @@
       "強"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "日本語を勉強します。",
+        "ko": "일본어를 공부합니다."
+      }
+    ],
     "audioText": "べんきょうする",
     "conjugationOverrides": {}
   },
@@ -520,7 +635,12 @@
     ],
     "kanji": [],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "今日は天気がいいです。",
+        "ko": "오늘은 날씨가 좋습니다."
+      }
+    ],
     "audioText": "いい",
     "conjugationOverrides": {}
   },
@@ -543,7 +663,12 @@
       "車"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "電車に乗ります。",
+        "ko": "전철을 탑니다."
+      }
+    ],
     "audioText": "でんしゃ",
     "conjugationOverrides": {}
   },
@@ -565,7 +690,12 @@
       "駅"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "駅で会いましょう。",
+        "ko": "역에서 만납시다."
+      }
+    ],
     "audioText": "えき",
     "conjugationOverrides": {}
   },
@@ -588,7 +718,12 @@
       "社"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "会社で働きます。",
+        "ko": "회사에서 일합니다."
+      }
+    ],
     "audioText": "かいしゃ",
     "conjugationOverrides": {}
   },
@@ -611,7 +746,12 @@
       "事"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "仕事が終わりました。",
+        "ko": "일이 끝났습니다."
+      }
+    ],
     "audioText": "しごと",
     "conjugationOverrides": {}
   },
@@ -634,7 +774,12 @@
       "利"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "この店は便利です。",
+        "ko": "이 가게는 편리합니다."
+      }
+    ],
     "audioText": "べんり",
     "conjugationOverrides": {}
   },
@@ -656,7 +801,12 @@
       "難"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "この問題は難しいです。",
+        "ko": "이 문제는 어렵습니다."
+      }
+    ],
     "audioText": "むずかしい",
     "conjugationOverrides": {}
   },
@@ -678,7 +828,12 @@
       "新"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "新しい本を買いました。",
+        "ko": "새 책을 샀습니다."
+      }
+    ],
     "audioText": "あたらしい",
     "conjugationOverrides": {}
   },
@@ -700,7 +855,12 @@
       "古"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "古い写真を見ました。",
+        "ko": "오래된 사진을 봤습니다."
+      }
+    ],
     "audioText": "ふるい",
     "conjugationOverrides": {}
   },
@@ -722,7 +882,12 @@
       "買"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "パンを買います。",
+        "ko": "빵을 삽니다."
+      }
+    ],
     "audioText": "かう",
     "conjugationOverrides": {}
   },
@@ -744,7 +909,12 @@
       "読"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "本を読みます。",
+        "ko": "책을 읽습니다."
+      }
+    ],
     "audioText": "よむ",
     "conjugationOverrides": {}
   },
@@ -766,7 +936,12 @@
       "聞"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "音楽を聞きます。",
+        "ko": "음악을 듣습니다."
+      }
+    ],
     "audioText": "きく",
     "conjugationOverrides": {}
   },
@@ -788,7 +963,12 @@
       "作"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "料理を作ります。",
+        "ko": "요리를 만듭니다."
+      }
+    ],
     "audioText": "つくる",
     "conjugationOverrides": {}
   },
@@ -810,7 +990,12 @@
       "教"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "日本語を教えます。",
+        "ko": "일본어를 가르칩니다."
+      }
+    ],
     "audioText": "おしえる",
     "conjugationOverrides": {}
   },
@@ -832,7 +1017,12 @@
       "忘"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "名前を忘れました。",
+        "ko": "이름을 잊었습니다."
+      }
+    ],
     "audioText": "わすれる",
     "conjugationOverrides": {}
   },
@@ -855,7 +1045,12 @@
       "行"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "旅行に行きます。",
+        "ko": "여행을 갑니다."
+      }
+    ],
     "audioText": "りょこう",
     "conjugationOverrides": {}
   },
@@ -878,7 +1073,12 @@
       "定"
     ],
     "relatedWordIds": [],
-    "examples": [],
+    "examples": [
+      {
+        "jp": "明日の予定を確認します。",
+        "ko": "내일 일정을 확인합니다."
+      }
+    ],
     "audioText": "よてい",
     "conjugationOverrides": {}
   }
