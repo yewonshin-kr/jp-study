@@ -65,11 +65,11 @@ body, #app, nav, button, input, select, textarea, summary, small, em, i, ruby, r
 .grammar-note[data-grammar="g3"] .note-body>p,.grammar-note[data-grammar="g3"] .note-exception{margin-top:10px}
 .adjective-parts{display:flex;align-items:center;gap:10px;margin-bottom:12px}.adjective-parts>div{flex:1;text-align:center;background:rgba(128,128,128,.08);border-radius:8px;padding:12px}.adjective-parts b{display:block;font-size:28px}.adjective-parts small{display:block;color:var(--muted)}.adjective-parts>div:last-child{background:rgba(82,120,186,.12)}
 
-/* Hanamaru stamp and radial fireworks, one shot per completion render. */
+/* Hanamaru stamp, one shot per completion render. */
 .hanamaru-art{position:relative;display:grid;place-items:center;height:150px;margin:0 auto 12px;max-width:360px;isolation:isolate}
-.hanamaru-stamp{width:128px;height:128px;color:#e34c50;transform:rotate(-8deg);animation:hanamaru-stamp-in 580ms ease-out both;z-index:1}
-.hanamaru-bursts{position:absolute;inset:0;pointer-events:none;z-index:2}
-.hanamaru-bursts i{position:absolute;left:var(--x);top:var(--y);width:4px;height:9px;border-radius:2px;background:hsl(var(--hue) 78% 58%);opacity:0;animation:hanamaru-burst 850ms var(--delay) cubic-bezier(.12,.65,.3,1) both}
+.hanamaru-stamp{width:128px;height:128px;color:#d92d40;transform:rotate(-8deg);animation:hanamaru-stamp-in 580ms ease-out both;z-index:1}
 @keyframes hanamaru-stamp-in{0%{transform:scale(2.6) rotate(-19deg);opacity:0}48%{transform:scale(.88) rotate(-8deg);opacity:1}73%{transform:scale(1.09) rotate(-8deg)}100%{transform:scale(1) rotate(-8deg);opacity:1}}
-@keyframes hanamaru-burst{0%{transform:rotate(var(--angle)) translateY(0);opacity:0}12%{opacity:1}70%{opacity:1}100%{transform:rotate(var(--angle)) translateY(var(--distance)) rotate(90deg);opacity:0}}
-@media(prefers-reduced-motion:reduce){.hanamaru-stamp{animation:none}.hanamaru-bursts{display:none}}
+@media(prefers-reduced-motion:reduce){.hanamaru-stamp{animation:none}}
+
+.celebration.hero{background:var(--card,#fff);color:inherit;border:1px solid var(--line,#e2e5ed)}
+.celebration .hanamaru-art{background:#fff;border-radius:50%;width:150px;height:150px}
